@@ -1,6 +1,6 @@
 Welcome to the Logos wiki!
 
-[General Principles]
+[[General Principles]]
 
 ## Goals
 
