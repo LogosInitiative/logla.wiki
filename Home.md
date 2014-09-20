@@ -1,6 +1,13 @@
 Welcome to the Logos wiki!
 
-[[General Principles]]
+## General Principles
+
+While still a work in progress...
+
+1. Strive for perfection in human communication.
+2. Seek concision without complexity to expend expressiveness.
+3. Seek greater simplicity to ease learning and promote productive usage.
+4. Use common patterns within the language's design wherever possible.
 
 ## Goals
 
