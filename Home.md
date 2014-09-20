@@ -1,5 +1,7 @@
 Welcome to the Logos wiki!
 
+[General Principles]
+
 ## Goals
 
 This is a list of *potential* goals.
