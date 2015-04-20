@@ -34,6 +34,22 @@ This idea is very powerful, in that it allows logla words to be very productive 
 2. That the auxiliary syllable occurs on the end of the word necessitates that the inflection on this syllable be emphasized more than might ordinarily be required in order to reduce ambiguity in speech. For example, if someone were to say, "the author wrote a booklet about the library" we might get quite the alliteration, "*bokse bokla bokma cu bokfa*". (Completely fictional example, obviously, but it makes the point clear.)
 Our example might be a bit of an exaggeration. While there are few synonyms in the language (by design) there are still some. So it need be quite so blatant.
 
+The real question of this discriminator lies in the consonants meaning. We can not just allow the meaning to be completely arbitrary b/c in that case it would become integral to the meaning of the root, and yet it seems impossible to create a *univesralis categoricae* to adequately augment any core word whatsoever. I have amde an attempt just to see how far I could get, 
+
+* cause/creator of (author of book, parent of child)
+* lesser of (booklet, baby)
+* greater of (tomb, teenager)
+* time/place for (library, school or nursery)
+* essential nature (childhood)
+* essential aspect (words, youth)
+* essential component (paper, childishness?)
+* consumer of (reader)
+
+And that is about as far as I get. As much as these seem universal, it also seems impossible to know if they represent the full range of possibilities. And they certainly aren't equally applicable. What's the time/place for a kumquat?
+
+An obvious alternative would be pluralities, e.g. one, pair, more than one, many organized, many chaotic, many unified, etc. (One can actually get quite detailed in the concept of plurality). Yet number is largely orthogonal to the prior set, so unless we limited the discriminator to number, or only allowed the choice distinction between one and many, as in English, it quickly gets too numerous for a single constant to codify.
+
+
 ## Syllabic Word Forms
 
 Instead of defining legal words forms based purely on constant and vowel sequences, we can define what is permissible by syllables. A gismu then is simply a two syllable word where the the second syllable is *simple syllable* in the form of `CV` and the first syllable is any sequence of letters starting with a consonant containing a vowel and another consonant and follows the rules of legal letter clusters.
