@@ -1,6 +1,7 @@
 In [[Simplified Morphology]] I discuss the idea of using the final `CV` syllable of a word to act as a fusional case ending such that the vowel indicates the predicate slot, and the constant indicates a case tag. 
 
-...
+
+One of the goals is to remove allomporphs, such that there is only one *rafsi* per *gismu*. Without upsetting the most basic rules of morphology, to do this the rafsi of any gismu must be its core syllable. Any auxiliary syllable therefore must play the role of a *discriminator* (better word?). In other words it must not be integral to the root semantic, but only a modifier. To do this for loglan/lojban, we can take the first syllable (e.g. `CVC` and `CVV`) to convey the meaning, and the ending to be this auxiliary. There are two ways to handle the auxiliary.
 
 The other options is to keep the word forms essentially as they are, but have the last constant provide some refinement to the basic concept. For example, if `bok` means book, then `bokla` might mean booklet. In this example the `l` is *diminutive*. However it might be possible that `l` would not mean the same thing in all cases -- it could be contextual and thus vary in meaning in accordance with the particular rafsi. This idea is very powerful, in that it allows logla words to be very productive in practice while also being more concise.  Of course, as with anything so powerful there some issues as well.
 
