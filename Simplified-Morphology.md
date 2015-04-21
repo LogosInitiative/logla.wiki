@@ -57,7 +57,7 @@ An obvious alternative would be pluralities, e.g. one, pair, more than one, many
 
 However, it occurs to me that my list is actually quite similar to Loglan's [optional case tags](http://www.loglan.org/Loglan1/chap4.html#sec4.31)!
 
-
+|---|-----|-------|--------------|-----------|-----------------------------------------------|
 | B | beu | Bekti | (object)	 | '-/in'    | Patients, Parts, Properties                   |
 | C | cau | Canli | (quantity)   | 'by/for'  | Quantities, Amounts, Values                   |
 | D | dio | Dirco | (direction)  | 'to/for'  | Recipients, Beneficiaries, Destinations       |
