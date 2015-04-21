@@ -45,15 +45,19 @@ This is the official list of Loglan's [Optional Case Tags]().
 | C | cau | Canli | (quantity)   | 'by/for'  | Quantities, Amounts, Values                   |
 | D | dio | Dirco | (direction)  | 'to/for'  | Recipients, Beneficiaries, Destinations       |
 | F | foa | Folma | (full)	 | 'in/of'   | Wholes, Sets, Collectivities                  |
+| G | goa | Groda | (big)        | 'than'    | Greaters in greater/lesser than relations     |
 | J | jui | Junti | (young)	 | 'than'    | Lessers in greater/lesser than relations      |
 | K | kao | Kakto | (act)        | '-/by'    | Actors, Agents, Doers                         |
+| L |     |       |              |           |                                               |
+| M |     |       |              |           | Place, Location                               |
 | N | neu | Nerbi | (necessary)	 | 'under'   | Conditions, Fields, Circumstances             |
 | P | pou | Proju | (produce)	 | '-'       | Products, Outputs, Purposes                   |
-| G | goa | Groda | (big)        | 'than'    | Greaters in greater/lesser than relations     |
 | S | sau | Satci | (start)      | 'from'    | Sources, Origins, Reasons, Causes             |
+| T |     |       |              |           |                                               |
 | V | veu | Vetci | (event)      | 'by/via'  | Events, States, Deeds, Means, Routes, Effects |
+| Z |     |       |              |           |                                               |
 
-Before I realized the relationship I was search for a *characteristica univeralalis* to serve the purpose and came up with this list.
+Before I realized the relationship I was searching for my own *characteristica univeralalis* to serve the purpose and came up with this list.
 
 * cause/creator of (author of book, parent of child)
 * lesser of (booklet, baby)
