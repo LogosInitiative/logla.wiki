@@ -69,3 +69,5 @@ Before I realized the relationship I was searching for my own *characteristica u
 * consumer of (reader)
 
 And that is about as far as I get. As much as these seem universal, it also seems impossible to know if they represent the full range of possibilities. And they certainly aren't equally applicable. What's the time/place for a kumquat?
+
+http://www.loglan.org/Articles/case-tag-theory.html
