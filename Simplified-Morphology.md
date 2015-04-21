@@ -25,6 +25,10 @@ A small set of additional constant clusters are allowed, namely, `tc dj tl td`. 
 
 A gismu (using the Lojban term) is formed by any two syllables each starting with a constant, where the first syllable contains at least two constants, and the second has only one.
 
+
+Instead of defining legal words forms based purely on constant and vowel sequences, we can define what is permissible by syllables. A gismu then is simply a two syllable word where the the second syllable is *simple syllable* in the form of `CV` and the first syllable is any sequence of letters starting with a consonant containing a vowel and another consonant and follows the rules of legal letter clusters.
+
+
 ## Discriminator
 
 One of the goals is to remove allomporphs, such that there is only one *rafsi* per *gismu*. To do this the rafsi of any gismu must be its core syllable. Any auxiliary syllable therefore must play the role of a *discriminator* (better word?). In other words it must not be integral to the root semantic, but only a modifier. To do this for loglan/lojban, we can take the first syllable (e.g. `CVC` and `CVV`) to convey the meaning, and the ending (`CV`) to this auxiliary, of which the constant would provide some refinement to the basic concept. For example, if `bok` means book, then bokla might mean booklet, so in this case the `l` is a *diminutive* modality. But `l` might not mean the same thing in all cases. The mode is contextual and thus can vary in meaning in accordance with the particular rafsi. The vowel, on the other hand, simply determines the particular predicate slot. The most common being `a`, the first slot. So, for example, if `bok` means *x is a book written by y* then *bokla* is a booklet and *bokle* is an author of a booklet.
@@ -54,22 +58,17 @@ An obvious alternative would be pluralities, e.g. one, pair, more than one, many
 However, it occurs to me that my list is actually quite similar to Loglan's [optional case tags](http://www.loglan.org/Loglan1/chap4.html#sec4.31)!
 
 
-    B	beu	Bekti	(object)	'-/in'	Patients, Parts, Properties
-    C	cau	Canli	(quantity)	'by/for'	Quantities, Amounts, Values
-    D	dio	Dirco	(direction)	'to/for'	Recipients, Beneficiaries, Destinations
-    F	foa	Folma	(full)	'in/of'	Wholes, Sets, Collectivities
-    J	jui	Junti	(young)	'than'	Lessers in greater/lesser than relations
-    K	kao	Kakto	(act)	'-/by'	Actors, Agents, Doers
-    N	neu	Nerbi	(necessary)	'under'	Conditions, Fields, Circumstances
-    P	pou	Proju	(produce)	'-'	Products, Outputs, Purposes
-    G	goa	Groda	(big)	'than'	Greaters in greater/lesser than relations
-    S	sau	Satci	(start)	'from'	Sources, Origins, Reasons, Causes
-    V	veu	Vetci	(event)	'by/via'	Events, States, Deeds, Means, Routes, Effects
-
-
-## Syllabic Word Forms
-
-Instead of defining legal words forms based purely on constant and vowel sequences, we can define what is permissible by syllables. A gismu then is simply a two syllable word where the the second syllable is *simple syllable* in the form of `CV` and the first syllable is any sequence of letters starting with a consonant containing a vowel and another consonant and follows the rules of legal letter clusters.
+| B | beu | Bekti | (object)	 | '-/in'    | Patients, Parts, Properties                   |
+| C | cau | Canli | (quantity)   | 'by/for'  | Quantities, Amounts, Values                   |
+| D | dio | Dirco | (direction)  | 'to/for'  | Recipients, Beneficiaries, Destinations       |
+| F | foa | Folma | (full)	 | 'in/of'   | Wholes, Sets, Collectivities                  |
+| J | jui | Junti | (young)	 | 'than'    | Lessers in greater/lesser than relations      |
+| K | kao | Kakto | (act)        | '-/by'    | Actors, Agents, Doers                         |
+| N | neu | Nerbi | (necessary)	 | 'under'   | Conditions, Fields, Circumstances             |
+| P | pou | Proju | (produce)	 | '-'       | Products, Outputs, Purposes                   |
+| G | goa | Groda | (big)        | 'than'    | Greaters in greater/lesser than relations     |
+| S | sau | Satci | (start)      | 'from'    | Sources, Origins, Reasons, Causes             |
+| V | veu | Vetci | (event)      | 'by/via'  | Events, States, Deeds, Means, Routes, Effects |
 
 ## Impermissible Clusters
 
