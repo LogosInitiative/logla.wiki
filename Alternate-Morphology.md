@@ -2,10 +2,10 @@ In this document I want to consider a radically different morphology. The idea i
 
 We will make this division very simple, using six vowels. Three short and three long. Short vowels are used within words and long vowels are used to end them.
 
-   Short  Long
-     y      a
-     e      i
-     o      u
+    Short  Long
+      y      a
+      e      i
+      o      u
 
 It maybe be possible to add another pair if we treat `r` as a vowel, but these six will suffice for studying the concept.
 
