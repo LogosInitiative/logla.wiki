@@ -27,7 +27,7 @@ Given a definition of a morpheme, each slot should also be given a corresponding
 
 When forming a word from the morpheme, if one of the cases is used that occurs with-in the definition, that slot is moved to the front. So, for instance, `biln` has the definition:
 
-    biln - symptoms; x1 (neu) are the symptoms from illness of x2 (beu) from disease x3 (sau)
+    biln - symptoms; x1 (neu) are the symptoms of x2 (beu) from disease/illness x3 (sau)
 
 If the morpheme does not have a corresponding slot, then it creates a new meaning, equivalent to addin our own slot using ... construct and placing it at the fore.
 
