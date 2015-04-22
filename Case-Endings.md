@@ -1,10 +1,25 @@
-In [[Simplified Morphology]] the idea of case endings is discussed, the idea being that all brivla word end in common fusional cases.
+In [[Simplified Morphology]] the idea of case endings is discussed, the idea that one way to simplify the language is to use aggulnative case endings to build words fro rafsi/djifoa stems.
 
-Given a definition of a morpheme, each slot should also be given a corresponding case, if applicable. For example,
+The heart of this new revelation is that a gismu can be defined as:
+
+    gismu = rafsi + cmavo
+
+You might be wondering how a cmavo acts as a case ending. The idea started with the notion of using the trailing vowel of a gismu (which has no semantic significance) as a predicate slot indicator. For example, `tavla` would mean talker and `tavle` would mean the one talked to. That seemed very nice, but it turned out to be insufficient. In attempting to simplify the morphology, it become clear that the entire final syllable needed to become aggulanatve, not just the final vowel. So the question of what the final consonant would detail came to the fore. Initially a fitting character universalis was sought, when it was realized that Loglan's optional case tags were just that. After further consideration, it was realized that the vowels as slot indicators was made redundant by the case tags, and the cmavo for the case tags worked perfectly as the whole case.
+
+Given a definition of a gismu, each slot should also be given a corresponding cmavo *case*, if possible. For example the definition of the rafsi `bil`.
 
     bil - ill; x1 (beu) is ill/sick/diseased with symptoms x2 (neu) from disease x3 (sau)
 
-So `bilbeu` means a person who is ill, `bilneu` means symptoms, and `bilsau` means disease. We are however, not limited to these slots.
+So `bilbeu` means a person who is ill, `bilneu` means symptoms, and `bilsau` means disease. We are however, not limited to these slots! Any cmavo can be used to indicate a variant meaning. For example, `bilcau` would mean the degree of illness.
+
+To make this work well two adjustments need to be made to the morphology. 
+
+1) No two rafsi can be otherwise identical but differing solely in voice of their final consonant. In other words, `lib` and `lip` can't both be rafsi. Only one or the other is permitted. This is a tough restriction, but it prevents a common difficulty of creating luvjo.
+
+2) Double consonants are permitted and are pronounced with aspiration. e.g. `lutto` is pronounced *lut<sup>h</sup>o*.
+
+In additional, a number of new cmavo will probably need to be added. And some current camvo will likely have to change. In general the definition of any cmavo with have two meanings. What it means standing alone, and what it means when used as a case ending. In most cases there will strongly related, but in some case difference might be more stark, particularly with cmavo that serve a grammatical purpose rather than a semantic one.
+
 
 |   |     |       |              |           |                                               |
 |---|-----|-------|--------------|-----------|-----------------------------------------------|
