@@ -9,18 +9,15 @@ Firstly, since the auxiliary constant no long effects the root semantic there ar
 The more difficult issue is the auxiliary consonant's meaning. We can not just allow the meaning to be completely arbitrary because then it would become integral to the meaning of the root, and yet it seems impossible to create a [characteristica universalis](https://en.wikipedia.org/wiki/Characteristica_universalis) to adequately augment any root word whatsoever. Another option for the consonant would be plurality, e.g. one, pair, more than one, many organized, many chaotic, many unified, etc. (One can actually get quite detailed in the concept of plurality). Yet I feel augulative plurality might go too far against the spirit of the original Loglan ideals. Of course, some will argue the whole notion of the auxiliary goes against Loglan's ideal, but it occurs to me that my list is actually quite similar to Loglan's [optional case tags](http://www.loglan.org/Loglan1/chap4.html#sec4.31)!
 Which is really quite an awesome bit of synergy. It may just be that the work that others have done on refining the idea of case tags may well be applicable here. Moreover the idea of *case schemas* correspond directly my idea of contextual meanings, so even that may prove doable.
 
-There is one glaring oddity however. The slot vowel and the case tag overlap in their application. For example, if `lib` means `x is a book written by y` then `libke` would indicate both an agent (k for kao) and author (e for slot *y*). How can we make any sense of this?
+There is one glaring oddity however. 
 
-
- If we apply the agent first, which is what I expect to be the case, then the `e` applies to a different word that means an "agent of a book", i.e. a book writer, but that word may not have any `e` slot at all or it would simply be a rearrangement of arguments of the original, i.e. `x is a writer of book y`. In that case `libke` is the same as `libla` (where `l` is a nominal case). This redundancy is liable to be extremely common. A use for such redundancy might be in emphasis, but that doesn't seem very assuring. On the other hand, if the `e` is applied fist then we have an "agent of the author of a book". In this particular case that might make sense, i.e. a publisher. But for many others it is likely to be unfruitful. For instance if the third slot were the subject of the book, what would `bokki` mean? Literally "the agent of the subject of a book"? And worse still it makes lexicon entries rather unusual, since such definitions would have to be made clear, but they would not be predicates.
-
-Case tags and predicate slots largely serve the same purpose, although case tags can often extend beyond what position arguments can provide, nonetheless, using both can cause conflicting interpretation. But there is a systematic solution.
+Case tags and predicate slots largely serve the same purpose, although case tags can often extend beyond what position arguments can provide, nonetheless, using both can cause conflicting interpretation. The slot vowel and the case tag overlap in their application. For example, if `lib` means `x is a book written by y` then `libke` would indicate both an agent (k for kao) and author (e for slot *y*). How can we make any sense of this? But there is a systematic solution.
 
 Given a definition of a morpheme, each slot should also be given a corresponding case, if applicable. For example,
 
     bil - ill; x1 (beu) is ill/sick/diseased with symptoms x2 (neu) from disease x3 (sau)
 
-When forming a word from the morpheme, if one of the cases is used that occurs with-in the definition, that slot is moved to the front. So, for instance, `biln` has the definition:
+When forming a word from the morpheme, if one of the cases is used that occurs with-in the definition, that slot is moved to the front. So, `biln` has the definition:
 
     biln - symptoms; x1 (neu) are the symptoms of x2 (beu) from disease/illness x3 (sau)
 
@@ -28,9 +25,11 @@ If the morpheme does not have a corresponding slot, then it creates a new meanin
 
     bilk - illness vector; x1 (kao) gives/caused x2 (beu) to have symptoms x3 (neu) from disease x4 (sau)
 
-So `blile`, `blina` and `bilki` all have essentially the same meaning. The only distinction we can draw between them is a subtle difference in reference frame. In the first case, `blile` are symptoms of an *illness*. In the second, `blina` are simply *symptoms* irrespective of who has them or from what disease they arise. In the last case, `bilki` are symptoms that arose due to a *disease vector*. So they all mean "symptoms", but each draws out a particular sub-emphasis from within the meaning of the morpheme `bil`.
+So `bilbe`, `bilna` and `bilki` all have essentially the same meaning. The only distinction we can draw between them is a subtle difference in reference. In the first case, `bilbe` are symptoms of an *illness*. In the second, `bilna` are simply *symptoms* irrespective of who has them or from what disease they arise. In the last case, `bilki` are symptoms that arose due to a *disease vector*. So they all mean "symptoms", but each makes a particular emphasis drawn from the meaning of the root morpheme `bil`.
 
-We are left to wonder if this is too much subtly, and too much wasted semantic space. 
+Another, perhaps better example, is `libla` vs `libme`. Both mean book. But the later means more specifically, a library book.
+
+We are left to wonder if this is too much subtly and too much wasted semantic space. Or whether this subtly might prove exceptionally useful -- can we imagine a logical language also revered for its poetry?
 
 
 ### Case Tag Chart
