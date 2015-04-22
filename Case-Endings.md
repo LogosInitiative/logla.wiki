@@ -1,4 +1,10 @@
-In [[Simplified Morphology]] I discuss the idea of using the final `CV` syllable of a word to act as a fusional case ending such that the vowel indicates the predicate slot, and the consonant indicates a case tag. 
+In [[Simplified Morphology]] the idea of case endings is discussed, the idea being that all brivla word end in common fusional cases.
+
+Given a definition of a morpheme, each slot should also be given a corresponding case, if applicable. For example,
+
+    bil - ill; x1 (beu) is ill/sick/diseased with symptoms x2 (neu) from disease x3 (sau)
+
+So `bilbeu` means a person who is ill, `bilneu` means symptoms, and `bilsau` means disease. We are however, not limited to these slots.
 
 |   |     |       |              |           |                                               |
 |---|-----|-------|--------------|-----------|-----------------------------------------------|
@@ -17,6 +23,10 @@ In [[Simplified Morphology]] I discuss the idea of using the final `CV` syllable
 |   |     |       |              |           |                                               |
 |   | veu | Vetci | (event)      | 'by/via'  | Events, States, Deeds, Means, Routes, Effects |
 |   |     |       |              |           |                                               |
+
+This list is highly general and therefore limited. Instead we can make a very extensive glossary of case endings.
+
+General case endings are also cmavo. But most only have their meaning in the context of being the ending of a word. So for instance `mi` by itself means "I", but as a case-ending on a word it might mean private or personal.
 
 ### Agent
 
