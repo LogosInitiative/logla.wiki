@@ -1,5 +1,73 @@
 In [[Simplified Morphology]] I discuss the idea of using the final `CV` syllable of a word to act as a fusional case ending such that the vowel indicates the predicate slot, and the consonant indicates a case tag. 
 
+|   |     |       |              |           |                                               |
+|---|-----|-------|--------------|-----------|-----------------------------------------------|
+|   | beu | Bekti | (object)	 | '-/in'    | Patients, Parts, Properties                   |
+|   | cau | Canli | (quantity)   | 'by/for'  | Quantities, Amounts, Values                   |
+|   | dio | Dirco | (direction)  | 'to/for'  | Recipients, Beneficiaries, Destinations       |
+|   | foa | Folma | (full)	 | 'in/of'   | Wholes, Sets, Collectivities                  |
+|   | goa | Groda | (big)        | 'than'    | Greaters in greater/lesser than relations     |
+|   | jui | Junti | (young)	 | 'than'    | Lessers in greater/lesser than relations      |
+|   | kao | Kakto | (act)        | '-/by'    | Actors, Agents, Doers                         |
+|   |     |       |              |           |                                               |
+|   |     |       |              |           | Place, Location                               |
+|   | neu | Nerbi | (necessary)	 | 'under'   | Conditions, Fields, Circumstances             |
+|   | pou | Proju | (produce)	 | '-'       | Products, Outputs, Purposes                   |
+|   | sau | Satci | (start)      | 'from'    | Sources, Origins, Reasons, Causes             |
+|   |     |       |              |           |                                               |
+|   | veu | Vetci | (event)      | 'by/via'  | Events, States, Deeds, Means, Routes, Effects |
+|   |     |       |              |           |                                               |
+
+### Agent
+
+|    | Intentional Agent                | 
+|    | Incidental  Agent                | 
+|    | Patient                          |
+|    | Agent-Patient                    |
+
+|    | Means                            |
+|    | Purpose                          |
+
+
+|    | Nature, Essence  (e.g. childhood)  |
+|    |
+
+
+### Qualitative
+
+|    | Value of
+|    | Greater 
+|    | Lesser
+
+### Spacial
+
+| ma | Place      (e.g. libma, library) |
+|    | At                               |
+|    | Origin                           |
+|    | Destination                      |
+|    | Above                            |
+|    | Below                            | 
+|    | Front, Bow                       |
+|    | Behind, Aft                      |
+|    | Left, Starboard                  |
+|    | Right, Portside                  |
+|    | Inside, Within                   |
+|    | Outside                          |
+|    | Via, Route                       |
+
+### Temporal
+
+|    | Event                            |
+|    | Time of                          |
+|    | Starting                         |
+|    | Ending                           |
+|    | Before                           |
+|    | After                            |
+
+
+----
+
+2015-04-21
 One of the goals of simplifying the language is to remove allomporphs. Ideally there only needs to be one *rafsi/djifoa* per *gismu*. Without upsetting the most basic patterns of current morphology, this requires the root morpheme be a single syllable. Any auxiliary syllable therefore must play the role of a *modifier* and must not be essential to the core meaning. To do this for Loglan/Lojban, we can take the first syllable (e.g. `CVC` and `CVV`) as the morpheme, and make the ending this auxiliary. The vowel this auxiliary would simple identify the predicate slot, in order `a e i o u`. The consonant of the auxiliary would provide some refinement to the basic concept. For example, if `lib` means book, then `libja` might mean booklet. In this example the `j` is a *diminutive* case. However it might be possible that `j` would not mean the same thing for other words -- it could be contextual and thus vary in meaning in accordance with the particular rafsi/djifoa. This idea is very powerful, in that it allows Logla words to be very productive in practice while also being more concise. Of course, as with anything so powerful there are some issues as well.
 
 Since the auxiliary consonant no longer effects the root semantic there are about an order of magnitude fewer possible root words. This sucks with regard to the available word space. On the other hand it means there is less to learn to become a true master of the language. Moreover there is still a fair amount of space. Just in the `CCV` and `CVC` forms there are almost 3,000 possibilities. If need be, as will be explained elsewhere, we could add `CCVC`, `CVCC` and `CCVCC` root forms, in which case all worries of word space subside.
