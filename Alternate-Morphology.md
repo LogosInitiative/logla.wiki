@@ -1,15 +1,21 @@
-In this document I want to consider a radically different morphology. The idea is that, rather than use constant clusters to differentiate words, instead vowels are segregated into two groups such that one group can be used with words and the other to end them.
+In this document I want to consider a radically different morphology. The primary idea is that, rather than use consonant clusters to differentiate words, vowels are instead segregated into two groups such that one group can be used within words and the other to end them.
 
-We will make this division very simple, using six vowels. Three short and three long. Short vowels are used within words and long vowels are used to end them.
+The reason for this radical departure from Loglan/Lojban's consonant-cluster method of word separation is due to the complexities of the consequent morphology, particularly when constructing compound words. Consider the lojban words `bibka` and `grama`. To create a compound from these, it is not possible simply to fuse the two morphemes `bilk` and `gram` into `bibkgram` -- the fusion is not pronounceable. At best we can use a `y` hyphen, a special vowel used in Lojban for this purpose and this purpose only. But, `bibkygram` is a bit long in that it entails an additional syllable, while other shorter words such as `bibgram` will go unused because simple fusion rules for `CVCC` and `CCVC` roots could never produce it.
 
-    Short  Long
-      y      a
-      e      i
-      o      u
+The solution devised for this conundrum is know as the Great Morphological Revolution. It entailed that every root word (gismu) be assigned a set of three-letter short-forms called *rafsi* in Lojban and *djifoa* in Loglan. Some words, which are subjectively considered to not be likely to be used to form compound words will are not assigned any rafsi/djifoa, while others that seem more than likely to form compounds can have two or three. In this way, compound words that cover all the permissible word-formation space are made possible. While this revolutionary design often made it easier to form compounds, there are still frequent cases where special rules must be applied, e.g. the `y` hyphen, in order to form a compound. While clearly and improvement in the respect of word formation, on average the language became considerable more complexity and added hefty price in terms of vocabulary memorization for the learner.
 
-It maybe be possible to add another pair if we treat `r` as a vowel, but these six will suffice for studying the concept.
+We will make this division very simple, using six vowels. Three short and three long. Short vowels are used within words and long vowels are used to end them. It maybe be possible to add another pair if we treat `r` as a vowel, but these six will suffice for studying the concept.
 
-In addition to this I want to add the use of positional vowel endings. A word is thus formed by taking a rafsi/dijfoa and appending a vowel to it. In this way short words (cmavo) are easily distinguished from long words simply by the number of syllables. The nice thing about this is that it allows cmavo to formed with initial constant clusters, e.g. `stu`, because cmavo have only one vowel sound.
+    Short   Long
+      y       a
+      e       i
+      o       u
+
+Using this system, a gismu becomes very simply to identify. It is any two syllable word ending in a vowel. This means words like `locu` or `beba` become legal gismu. All prior Loglan/Lojban words can be reused as well once their vowels are adjusted, but many of them will be reduced to a simpler form using their rafsi/djifoa because it is with these simpler forms that compound words become much easier to create.
+
+To ensure this simplicity even more so, I propose we add one additional rule -- that the last constant of a word can be voiced or unvoiced but two words cannot exist that are the same it every letter except by contrast of the voice of the last constant. In other words `beba` and `bepa` cannot both exist. Only one or the other is allowed.
+
+In addition to this I want to add one other adjustment. This is not a necessary change. the use of positional vowel endings. A word is thus formed by taking a rafsi/dijfoa and appending a vowel to it. In this way short words (cmavo) are easily distinguished from long words simply by the number of syllables. The nice thing about this is that it allows cmavo to formed with initial constant clusters, e.g. `stu`, because cmavo have only one vowel sound.
 
 Using this system a refasi/dijfa can be essentially any syllable. We could require the syllable end in a consonant to prevent any pauses in the speech stream, e.g. `sto -> sto.a`, but even that is not necessary (Lojban handles it, Lojban inserts an `h` sound). However, we do need to prevent diphthongs from forming, otherwise brivla might be confused with a cmavo, e.g. `se -> sei`. We can address this by 1) changing vowels such that ending vowels are the ones that can't form diphthongs, (`a e o`) or 2) simply restrict the use of vowels that can start diphthongs from ending rafsi/djifoa, or require they end in `h`.
 
