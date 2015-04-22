@@ -20,27 +20,37 @@ In [[Simplified Morphology]] I discuss the idea of using the final `CV` syllable
 
 ### Agent
 
+|    |                                  |
+|----|----------------------------------|
 |    | Intentional Agent                | 
 |    | Incidental  Agent                | 
 |    | Patient                          |
 |    | Agent-Patient                    |
 
+|    |                                  |
+|----|----------------------------------|
 |    | Means                            |
 |    | Purpose                          |
 
 
-|    | Nature, Essence  (e.g. childhood)  |
-|    |
+|    |                                   |
+|----|-----------------------------------|
+|    | Nature, Essence  (e.g. childhood) |
+|    |                                   |
 
 
 ### Qualitative
 
+|    |                                  |
+|----|----------------------------------|
 |    | Value of
 |    | Greater 
 |    | Lesser
 
 ### Spacial
 
+|    |                                  |
+|----|----------------------------------|
 | ma | Place      (e.g. libma, library) |
 |    | At                               |
 |    | Origin                           |
@@ -57,6 +67,8 @@ In [[Simplified Morphology]] I discuss the idea of using the final `CV` syllable
 
 ### Temporal
 
+|    |                                  |
+|----|----------------------------------|
 |    | Event                            |
 |    | Time of                          |
 |    | Starting                         |
@@ -68,6 +80,9 @@ In [[Simplified Morphology]] I discuss the idea of using the final `CV` syllable
 ----
 
 2015-04-21
+
+**Below is described the originating idea. It has been deprecated for the above due to the *subtlety* issue.**
+
 One of the goals of simplifying the language is to remove allomporphs. Ideally there only needs to be one *rafsi/djifoa* per *gismu*. Without upsetting the most basic patterns of current morphology, this requires the root morpheme be a single syllable. Any auxiliary syllable therefore must play the role of a *modifier* and must not be essential to the core meaning. To do this for Loglan/Lojban, we can take the first syllable (e.g. `CVC` and `CVV`) as the morpheme, and make the ending this auxiliary. The vowel this auxiliary would simple identify the predicate slot, in order `a e i o u`. The consonant of the auxiliary would provide some refinement to the basic concept. For example, if `lib` means book, then `libja` might mean booklet. In this example the `j` is a *diminutive* case. However it might be possible that `j` would not mean the same thing for other words -- it could be contextual and thus vary in meaning in accordance with the particular rafsi/djifoa. This idea is very powerful, in that it allows Logla words to be very productive in practice while also being more concise. Of course, as with anything so powerful there are some issues as well.
 
 Since the auxiliary consonant no longer effects the root semantic there are about an order of magnitude fewer possible root words. This sucks with regard to the available word space. On the other hand it means there is less to learn to become a true master of the language. Moreover there is still a fair amount of space. Just in the `CCV` and `CVC` forms there are almost 3,000 possibilities. If need be, as will be explained elsewhere, we could add `CCVC`, `CVCC` and `CCVCC` root forms, in which case all worries of word space subside.
