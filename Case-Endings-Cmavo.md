@@ -1,3 +1,7 @@
+2015-04-22
+
+**This idea is a progression of thought deriving from [[Case Endings Tag and Slot]] and leading to [[The Holy Grail of Simplified Morphology]]. It is not here to be consider as a true proposal, but rather for historical insight into the progression of thought.**
+
 In [[Simplified Morphology]] one of the three proposals listed entails the idea of case endings. The idea is to simplify the language by using agglutinative case endings to build words from rafsi/djifoa stems. The heart of this new revelation is that a gismu can be defined as:
 
     gismu = rafsi + cmavo
