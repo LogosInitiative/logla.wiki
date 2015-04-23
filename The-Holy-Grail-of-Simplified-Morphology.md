@@ -21,13 +21,13 @@ The are only four rules that these compositions can violate, as listed in Chapte
 
 With those out of the way, the rules for creating lujvo become essentially trivial.
 
-The most significant issue these new rules present is the reduction in the root word space, as we have lost the third consonant from the old gismu forms. However, this is less of a problem than it might seem on two counts: 1) There are still over a thousand possible roots (18*5*10*2 = 1,800) and 2) the triviality of making two-syllable compounds (consider how Chinese works). Also we can further mitigate the loss quite considerably by allowing the use of *diphthongs* making a `CVVC` form (18*4*10 = 720), and/or *initial consonant pairs* on a `CCVC` form (69*5*10 == 3,450). (In fact, initial consonant pairs are so plentiful, I would even argue in favor of a slight reduction in their number to ease enunciation.) If that isn't enough, even a limited set of *final constant pairs* are possible providing a `CVCC` and even `CCVCC` form. Final pairs, which include possibilities such `nk/ng` and `lt/ld`, are similar to initial pairs in that the same criteria applies -- that they effectively form a single sound and preserve the syllable to which they belong. Because of this criteria, compound formations would be no more complicated with initial and final consonant pairs then they are with the primary forms. The only added complexity is enunciation. 
+The most significant issue these new rules present is the reduction in the root word space, as we have lost the third consonant from the old gismu forms. However, this is less of a problem than it might seem on two counts: 1) There are still over a thousand possible roots (18x5x10x2 = 1,800) and 2) the triviality of making two-syllable compounds (consider how Chinese works). Also we can further mitigate the loss quite considerably by allowing the use of *diphthongs* making a `CVVC` form (18x4x10 = 720), and/or *initial consonant pairs* on a `CCVC` form (69x5x10 == 3,450). (In fact, initial consonant pairs are so plentiful, I would even argue in favor of a slight reduction in their number to ease enunciation.) If that isn't enough, even a limited set of *final constant pairs* are possible providing a `CVCC` and even `CCVCC` form. Final pairs, which include possibilities such `nk/ng` and `lt/ld`, are similar to initial pairs in that the same criteria applies -- that they effectively form a single sound and preserve the syllable to which they belong. Because of this criteria, compound formations would be no more complicated with initial and final consonant pairs then they are with the primary forms. The only added complexity is enunciation. 
 
 But what about this Arabic thing? Well, that's the last piece of the puzzle. If we were just to drop `rafsi/djifoa` into sentence as they are we would discover a bit of a problem. Let's look at an example.
 
     bil vla cu tav
 
-When speaking, how are we to know if `bil vla` is a tanru or the lujvo `bilvla`? It's ambiguous. So the trick is that a rafsi/djfoa has to be transformed into a gismu by adding a cmavo. In this example we will use `fa`, which is probably the most innocuous of cmavo becuase it simply refers to the first predicate slot.
+When speaking, how are we to know if `bil vla` is a tanru or the lujvo `bilvla`? It's ambiguous. So the trick is that a rafsi/djfoa has to be transformed into a gismu by adding a cmavo. In this example we will use `fa`, which is probably the most innocuous of cmavo becuase it simply refers to the first predicate slot. (To be clear it refers to slot of sumti it suffixes, not the selbri.)
 
     bil fa vla fa cu tav fa
 
@@ -39,6 +39,6 @@ However it's not necessary to do that, and seeing them for the separate words th
 
     bil fa vla cu tav
 
-Because both the `cu` and the end of the sentence allow us to make this demarcating cmavo optional.
+Because both the `cu` and the end of the sentence (could) allow us to make the demarcating cmavo optional.
 
-We are not limited to `fa`, of course. A vast selection of cmavo already exist that can be used, including Loglan's case tags! And we can create more for the purpose should some become obviously wanting.
+We are not limited to `fa`, of course. A vast selection of cmavo already exist that can be used, including Loglan's case tags. And we can create more for the purpose should some become obviously wanting.
