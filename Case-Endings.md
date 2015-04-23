@@ -1,12 +1,12 @@
-In [[Simplified Morphology]] the idea of case endings is discussed, the idea that one way to simplify the language is to use aggulnative case endings to build words fro rafsi/djifoa stems.
-
-The heart of this new revelation is that a gismu can be defined as:
+In [[Simplified Morphology]] one of the three proposals listed entails the idea of case endings. The idea is to simplify the language by using agglutinative case endings to build words from rafsi/djifoa stems. The heart of this new revelation is that a gismu can be defined as:
 
     gismu = rafsi + cmavo
 
-You might be wondering how a cmavo acts as a case ending. The idea started with the notion of using the trailing vowel of a gismu (which has no semantic significance) as a predicate slot indicator. For example, `tavla` would mean talker and `tavle` would mean the one talked to. That seemed very nice, but it turned out to be insufficient. In attempting to simplify the morphology, it become clear that the entire final syllable needed to become aggulanatve, not just the final vowel. So the question of what the final consonant would detail came to the fore. Initially a fitting character universalis was sought, when it was realized that Loglan's optional case tags were just that. After further consideration, it was realized that the vowels as slot indicators was made redundant by the case tags, and the cmavo for the case tags worked perfectly as the whole case.
+You might be wondering how a cmavo acts as a case ending. The idea started with the notion of using the trailing vowel of a gismu (which has no semantic significance) as a predicate slot indicator. For example, `tavla` would mean talker and `tavle` would mean the one talked to. That seemed very nice, but it turned out to be insufficient. In attempting to simplify the morphology, it become clear that the entire final syllable needed to become agglutinative, not just the final vowel. So the question of what the final consonant would detail came to the fore. Initially a fitting *characteristica universalis* was sought, when it was realized that Loglan's optional case tags were just that. After further consideration, it became clear that keeping vowels as slot indicators was made redundant by the case tags, and the cmavo for the case tags worked perfectly well as the case endings.
 
-Given a definition of a gismu, each slot should also be given a corresponding cmavo *case*, if possible. For example the definition of the rafsi `bil`.
+This is how it works.
+
+Given a definition of a gismu, each slot is also given a corresponding cmavo case, if possible. For example the definition of the rafsi `bil`.
 
     bil - ill; x1 (beu) is ill/sick/diseased with symptoms x2 (neu) from disease x3 (sau)
 
@@ -14,12 +14,13 @@ So `bilbeu` means a person who is ill, `bilneu` means symptoms, and `bilsau` mea
 
 To make this work well two adjustments need to be made to the morphology. 
 
-1) No two rafsi can be otherwise identical but differing solely in voice of their final consonant. In other words, `lib` and `lip` can't both be rafsi. Only one or the other is permitted. This is a tough restriction, but it prevents a common difficulty of creating luvjo.
+1) No two rafsi can be otherwise identical but differing solely in voice of their final consonant. In other words, `lib` and `lip` can't both be rafsi. Only one or the other is permitted. This is a tough restriction, but it prevents a common difficulty of creating compunds.
 
 2) Double consonants are permitted and are pronounced with aspiration. e.g. `lutto` is pronounced *lut<sup>h</sup>o*.
 
-In additional, a number of new cmavo will probably need to be added. And some current camvo will likely have to change. In general the definition of any cmavo with have two meanings. What it means standing alone, and what it means when used as a case ending. In most cases there will strongly related, but in some case difference might be more stark, particularly with cmavo that serve a grammatical purpose rather than a semantic one.
+In addition, a number of new cmavo will probably need to be added. And some current camvo will likely have to change. In general the definition of any cmavo with have two meanings -- what it means standing alone, and what it means when used as a case ending. In most cases the meanings will be strongly related, but in some cases difference might be stark, particularly with cmavo that serve a grammatical purpose rather than a semantic one.
 
+Here are the original Loglan case tags.
 
 |   |     |       |              |           |                                               |
 |---|-----|-------|--------------|-----------|-----------------------------------------------|
@@ -30,65 +31,61 @@ In additional, a number of new cmavo will probably need to be added. And some cu
 |   | goa | Groda | (big)        | 'than'    | Greaters in greater/lesser than relations     |
 |   | jui | Junti | (young)	 | 'than'    | Lessers in greater/lesser than relations      |
 |   | kao | Kakto | (act)        | '-/by'    | Actors, Agents, Doers                         |
-|   |     |       |              |           |                                               |
-|   |     |       |              |           | Place, Location                               |
 |   | neu | Nerbi | (necessary)	 | 'under'   | Conditions, Fields, Circumstances             |
 |   | pou | Proju | (produce)	 | '-'       | Products, Outputs, Purposes                   |
 |   | sau | Satci | (start)      | 'from'    | Sources, Origins, Reasons, Causes             |
-|   |     |       |              |           |                                               |
 |   | veu | Vetci | (event)      | 'by/via'  | Events, States, Deeds, Means, Routes, Effects |
-|   |     |       |              |           |                                               |
 
-This list is highly general and therefore limited. Instead we can make a very extensive glossary of case endings.
+This list is very general, as was intended, but for our purposes this makes it too limited. Instead we will want a more extensive and nuanced glossary of case tags.
 
 General case endings are also cmavo. But most only have their meaning in the context of being the ending of a word. So for instance `mi` by itself means "I", but as a case-ending on a word it might mean private or personal.
 
-### Agent
 
-|    |                                  |
-|----|----------------------------------|
-|    | Intentional Agent                | 
-|    | Incidental  Agent                | 
-|    | Patient                          |
-|    | Agent-Patient                    |
-
-|    |                                  |
-|----|----------------------------------|
-|    | Means                            |
-|    | Purpose                          |
-
+### Existential
 
 |    |                                   |
 |----|-----------------------------------|
 |    | Nature, Essence  (e.g. childhood) |
+|    | Spirit of                         |
+
+### Casual
+
 |    |                                   |
-
-
-### Qualitative
-
-|    |                                  |
-|----|----------------------------------|
-|    | Value of
-|    | Greater 
-|    | Lesser
+|----|-----------------------------------|
+|    | Intentional Agent, Doer           | 
+|    | Instigator, Incidental Agent      | 
+|    | Patient                           |
+|    | Recipient                         |
+|    | Agent & Patient, Reflexive Agent  |
+|    | Conceptual Creator (e.g. author)  |
+|    | Material Creator (e.g. publisher) |
+|    | Material Parts, Composition       |
+|    | Means, Tool                       |
+|    | Purpose, Goal                     |
+|    | Circumstance                      |
 
 ### Spacial
 
-|    |                                  |
-|----|----------------------------------|
-| ma | Place      (e.g. libma, library) |
-|    | At                               |
-|    | Origin                           |
-|    | Destination                      |
-|    | Above                            |
-|    | Below                            | 
-|    | Front, Bow                       |
-|    | Behind, Aft                      |
-|    | Left, Starboard                  |
-|    | Right, Portside                  |
-|    | Inside, Within                   |
-|    | Outside                          |
-|    | Via, Route                       |
+|    |                                     |
+|----|-------------------------------------|
+| ma | Place  (e.g. book place = library)  |
+|    | At, Coinciding                      |
+|    | Origin                              |
+|    | Destination                         |
+|    | Above                               |
+|    | Below                               | 
+|    | Front, Bow                          |
+|    | Behind, Aft                         |
+|    | Left, Starboard                     |
+|    | Right, Portside                     |
+|    | Inside, Within                      |
+|    | Outside                             |
+|    | Via, Route                          |
+|    | Contact, Touching                   |
+|    | Near                                |
+|    | Within Range                        |
+|    | Out of Range                        |
+|    | Far Away                            |
 
 ### Temporal
 
@@ -100,6 +97,18 @@ General case endings are also cmavo. But most only have their meaning in the con
 |    | Ending                           |
 |    | Before                           |
 |    | After                            |
+|    | Just Before                      |
+|    | Just After                       |
+|    | Long Before                      |
+|    | Long After                       |
+
+### Qualitative
+
+|    |                                  |
+|----|----------------------------------|
+|    | Value of                         |
+|    | Greater                          |
+|    | Lesser                           |
 
 
 ----
