@@ -77,26 +77,26 @@ General case endings are also cmavo. But most only have their meaning in the con
 
 ### Spacial
 
-|    |                                     |
-|----|-------------------------------------|
-| ma | Place  (e.g. book place = library)  |
-|    | At, Coinciding                      |
-|    | Origin                              |
-|    | Destination                         |
-|    | Above                               |
-|    | Below                               | 
-|    | Front, Bow                          |
-|    | Behind, Aft                         |
-|    | Left, Starboard                     |
-|    | Right, Portside                     |
-|    | Inside, Within                      |
-|    | Outside                             |
-|    | Via, Route                          |
-|    | Contact, Touching                   |
-|    | Near                                |
-|    | Within Range                        |
-|    | Out of Range                        |
-|    | Far Away                            |
+|    |       |                                     |
+|----|-------|-------------------------------------|
+| si | sitfa | Place  (e.g. book place = library)  |
+|    |       | At, Coinciding                      |
+|    |       | Origin                              |
+|    |       | Destination                         |
+|    |       | Above                               |
+|    |       | Below                               | 
+|    |       | Front, Bow                          |
+|    |       | Behind, Aft                         |
+|    |       | Left, Starboard                     |
+|    |       | Right, Portside                     |
+|    |       | Inside, Within                      |
+|    |       | Outside                             |
+|    |       | Via, Route                          |
+|    |       | Contact, Touching                   |
+|    |       | Near                                |
+|    |       | Within Range                        |
+|    |       | Out of Range                        |
+|    |       | Far Away                            |
 
 ### Temporal
 
