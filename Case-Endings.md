@@ -18,7 +18,9 @@ To make this work well two adjustments need to be made to the morphology.
 
 2) Double consonants are permitted and are pronounced with aspiration. e.g. `lutto` is pronounced *lut<sup>h</sup>o*.
 
-In addition, a number of new cmavo will probably need to be added. And some current camvo will likely have to change. In general the definition of any cmavo with have two meanings -- what it means standing alone, and what it means when used as a case ending. In most cases the meanings will be strongly related, but in some cases difference might be stark, particularly with cmavo that serve a grammatical purpose rather than a semantic one.
+In addition, a number of new cmavo will probably need to be added. And some current camvo will likely have to change. In general the definition of any cmavo will have two meanings -- what it means standing alone, and what it means when used as a case ending. When those meanings are essentially the same the cmavo can be used as a case tag as well as a case ending. In some cases the case ending could have a very distinct meaning, particularly with cmavo that serve a grammatical purpose rather than a semantic one. In a few cases cmavo won't have a case ending definition, and therefore are never used as such.
+
+If a `rafsi + cmavo` combination is not defined in the dictionary, then the meaning is considered general, very similar to the meaning of a tanru composed of the two in a nominal case. For other gismu, they take on a *gestalt* meaning and will be in the dictionary. For example if `lib` means book and `ma` is the cmavo for place. Then `libma` generally means "book place", but it has a gestalt meaning of `library`.
 
 Here are the original Loglan case tags.
 
@@ -36,10 +38,19 @@ Here are the original Loglan case tags.
 |   | sau | Satci | (start)      | 'from'    | Sources, Origins, Reasons, Causes             |
 |   | veu | Vetci | (event)      | 'by/via'  | Events, States, Deeds, Means, Routes, Effects |
 
-This list is very general, as was intended, but for our purposes this makes it too limited. Instead we will want a more extensive and nuanced glossary of case tags.
+This list is very general, as was intended, but for our purposes this makes it too limited. Instead we will want a more extensive and nuanced set of case tags.
 
-General case endings are also cmavo. But most only have their meaning in the context of being the ending of a word. So for instance `mi` by itself means "I", but as a case-ending on a word it might mean private or personal.
+General case endings are also cmavo. But most only have their meaning in the context of being the ending of a word. So for instance `mi` by itself means "I", but as a case-ending on a word it might mean "mine" or "personal".
 
+### Nominal
+
+|    |                                   |
+|----|-----------------------------------|
+|    | 1st Slot                          |
+|    | 2nd Slot                          |
+|    | 3rd Slot                          |
+|    | 4th Slot                          |
+|    | 5th Slot                          |
 
 ### Existential
 
