@@ -1,4 +1,11 @@
-# Case Tags
+## General Cases
+
+General case tags group many more specific cases into one tag. This is essentially how natural language work. Words like *by* can have many different connotations dependent wholly on context.
+
+
+## Special Cases
+
+Specific case tags allow a speaker to be more clear in meaning than general case tags. In fact, a speaker can even be redundant since most of the special cases derive from root words by using the root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla Prime let us assume the root is `gas`, then `gas gau` would be rather redundant way to say "doer", literally "the doer of doing".
 
 Most of the Lojban terms come from the BAI selma'o listed in Chapter 9, Section 17 of the CLL. Of course, Lojban did not intend these as case tags per se, but rather as relational connectives. But, as it turns out, they are more or less the same thing.
 
