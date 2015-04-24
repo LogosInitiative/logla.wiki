@@ -2,6 +2,23 @@
 
 General case tags group many more specific cases into one tag. This is essentially how natural language work. Words like *by* can have many different connotations dependent wholly on context.
 
+Here is the list of general tags, for now mostly pulled straight from Loglan. Over time of course, this list will refined, probably quite significantly.
+
+| Logla' | Loglan | Lojban | English  | Meaning                                        |
+|--------|--------|--------|----------|------------------------------------------------|
+|        | beu    |        | in       | Patients, Parts, Properties                    |
+|        | cau    |        | by,for   | Quantities, Amounts, Values                    |
+|        | dio    |        | to,for   | Recipients, Beneficiaries, Destinations        |
+|        | foa    |        | in,of    | Wholes, Sets, Collectivities                   |
+|        | goa    |        | than     | Greaters in greater/lesser than relations      |
+|        | jui    |        | than     | Lessers in greater/lesser than relations       |
+|        | kao    |        | by       | Actors, Agents, Doers                          |
+|        |        |        | at       | Place, Location                                |
+|        | neu    |        | under    | Conditions, Fields, Circumstances              |
+|        | pou    |        |          | Products, Outputs, Purposes                    |
+|        | sau    |        | from     | Start, Sources, Origins, Reasons, Causes       |
+|        | veu    |        | by,via   | Events, States, Deeds, Means, Routes, Effects  |
+
 
 ## Special Cases
 
