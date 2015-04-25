@@ -25,6 +25,8 @@ Here is the list of the general tags, for now mostly pulled straight from Loglan
 
 Special case tags allow a speaker to be more specific in meaning than general case tags. In fact, since most of the special cases derive from root words, a speaker can even be redundant by using the root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla Prime let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
 
+When a root word is joined with a special tag it can take on a *gestalt* meaning. These are defined in the dictionary. For instance, "lib si" (book + place) has the specific meaning "library". Since people aren't prefect and often speak loosely using context to clarify, it can still mean  "book place" in casual conversation, but to be precise that would require a general tag instead, or the use of a metaphor, e.g. `libfa stufa`.
+
 Most of the Lojban terms come from the BAI selma'o listed in Chapter 9, Section 17 of the CLL. Of course, Lojban did not intend these as case tags per se, but rather as relational connectives. But, as it turns out, they are more or less the same thing.
 
 Note that if a word has a `-` before or after it is intended to be used as a prefix or suffix on related words, but it can still be used alone.
