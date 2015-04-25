@@ -115,5 +115,10 @@ Most of the Lojban terms come from the BAI selma'o listed in Chapter 9, Section 
 |        |        | me'a   | Lesser                                    |
 |        |        | sedu'i | Equal                                     |
 
+### Other
 
-----
+| Logla' | Loglan | Lojban | Meaning                                   |
+|--------|--------|--------|-------------------------------------------|
+|        | pua    |        | Word, Grammatical term                    |
+|        |        |        |                                           |
+
