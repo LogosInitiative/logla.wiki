@@ -1,3 +1,15 @@
+## What are Case Tags?
+
+Case Tags are structured words that are derivations of root words. One a very limited set of root words have derived case tag. These are the words considered most useful in the creation of compounds. In the grammar of Logla', a root word cannot be used without an accompanying tag.
+
+## Conversion
+
+Any root can be converted into a *nonce case tag* by adding `xu` (word?).
+
+    lib [fa] stu xu - book place
+
+Notice that the nominal case tag of `lib` becomes optional.
+
 ## General Case Tags
 
 General cases combine many special cases into one tag. This is essentially how natural language works -- words like "by" can have many different connotations dependent wholly on context.
@@ -21,7 +33,7 @@ Here is the list of the general tags, for now mostly pulled straight from Loglan
 
 
 
-## Special Cases
+## Special Case Tags
 
 Special case tags allow a speaker to be more specific in meaning than general case tags. In fact, since most of the special cases derive from root words, a speaker can even be redundant by using the root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla Prime let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
 
@@ -125,10 +137,3 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |--------|--------|--------|-------------------------------------------|
 |        | pua    |        | Word, Grammatical term                    |
 |        |        |        |                                           |
-
-
-## Conversion
-
-A root can be converted into a special case tag by adding `xu` (word?).
-
-    lib [fa] stu xu - book place
