@@ -1,8 +1,8 @@
-## General Cases
+## General Case Tags
 
-General case tags group many more specific cases into one tag. This is essentially how natural language work. Words like *by* can have many different connotations dependent wholly on context.
+General cases combine many special cases into one tag. This is essentially how natural language works -- words like "by" can have many different connotations dependent wholly on context.
 
-Here is the list of general tags, for now mostly pulled straight from Loglan. Over time of course, this list will refined, probably quite significantly.
+Here is the list of the general tags, for now mostly pulled straight from Loglan. Over time of course, this list will refined, probably quite significantly. For the time being I have marked additions with a `*`.
 
 | Logla' | Loglan | Lojban | English  | Meaning                                        |
 |--------|--------|--------|----------|------------------------------------------------|
@@ -13,18 +13,21 @@ Here is the list of general tags, for now mostly pulled straight from Loglan. Ov
 |        | goa    |        | than     | Greaters in greater/lesser than relations      |
 |        | jui    |        | than     | Lessers in greater/lesser than relations       |
 |        | kao    |        | by       | Actors, Agents, Doers                          |
-|        |        |        | at       | Place, Location                                |
+|        | si     |        | at       | Place, Location  (e.g. book place = library) * |
 |        | neu    |        | under    | Conditions, Fields, Circumstances              |
 |        | pou    |        |          | Products, Outputs, Purposes                    |
 |        | sau    |        | from     | Start, Sources, Origins, Reasons, Causes       |
 |        | veu    |        | by,via   | Events, States, Deeds, Means, Routes, Effects  |
 
 
+
 ## Special Cases
 
-Specific case tags allow a speaker to be more clear in meaning than general case tags. In fact, a speaker can even be redundant since most of the special cases derive from root words by using the root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla Prime let us assume the root is `gas`, then `gas gau` would be rather redundant way to say "doer", literally "the doer of doing".
+Special case tags allow a speaker to be more specific in meaning than general case tags. In fact, since most of the special cases derive from root words, a speaker can even be redundant by using the root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla Prime let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
 
 Most of the Lojban terms come from the BAI selma'o listed in Chapter 9, Section 17 of the CLL. Of course, Lojban did not intend these as case tags per se, but rather as relational connectives. But, as it turns out, they are more or less the same thing.
+
+Note that if a word has a `-` before or after it is intended to be used as a prefix or suffix on related words, but it can still be used alone.
 
 ### Nominal
 
@@ -66,8 +69,7 @@ Most of the Lojban terms come from the BAI selma'o listed in Chapter 9, Section 
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
-|        | si     | setu'i | Place  (e.g. book place = library)        |
-|        |        | setu'i | At, Coinciding                            |
+|        | si     | setu'i | Coinciding, Same place as                 |
 |        |        |        | Origin                                    |
 |        |        | seka'a | Destination                               |
 |        |        | ga'u   | Above                                     |
@@ -93,17 +95,17 @@ Most of the Lojban terms come from the BAI selma'o listed in Chapter 9, Section 
 
 ### Temporal
 
-| Logla' | Loglan | Lojban | Meaning                                   |
-|--------|--------|--------|-------------------------------------------|
-|        |        | fau    | Event                                     |
-|        |        | ca/seti'u | Time of                                   |
-|        |        |        | Starting                                  |
-|        |        |        | Ending                                    |
-|        |        | pu     | Before                                    |
-|        |        | ba     | After                                     |
-|        |        | -zi    | Just Before/After                         |
-|        |        | -za    | Mid Before/After                          |
-|        |        | -zu    | Long Before/After                         |
+| Logla' | Loglan | Lojban     | Meaning                                   |
+|--------|--------|------------|-------------------------------------------|
+|        |        | fau        | Event                                     |
+|        |        | ca, seti'u | Time of                                   |
+|        |        |            | Starting                                  |
+|        |        |            | Ending                                    |
+|        |        | pu         | Before                                    |
+|        |        | ba         | After                                     |
+|        |        | -zi        | Just Before/After                         |
+|        |        | -za        | Mid Before/After                          |
+|        |        | -zu        | Long Before/After                         |
 
 
 ### Qualitative
