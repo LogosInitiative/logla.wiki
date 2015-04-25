@@ -126,3 +126,9 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |        | pua    |        | Word, Grammatical term                    |
 |        |        |        |                                           |
 
+
+## Conversion
+
+A root can be converted into a special case tag by adding `xu` (word?).
+
+    lib [fa] stu xu - book place
