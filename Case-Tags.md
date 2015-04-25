@@ -25,7 +25,7 @@ Here is the list of the general tags, for now mostly pulled straight from Loglan
 |        | goa    |        | than     | Greaters in greater/lesser than relations      |
 |        | jui    |        | than     | Lessers in greater/lesser than relations       |
 |        | kao    |        | by       | Actors, Agents, Doers                          |
-|        | si     |        | at       | Place, Location  (e.g. book place = library) * |
+|        | si     |        | at       | Place, Location  (e.g. book place) *           |
 |        | neu    |        | under    | Conditions, Fields, Circumstances              |
 |        | pou    |        |          | Products, Outputs, Purposes                    |
 |        | sau    |        | from     | Start, Sources, Origins, Reasons, Causes       |
