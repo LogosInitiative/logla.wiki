@@ -1,3 +1,4 @@
+Note that this chart is not yet complete and subject to change on the Logla` column.
 
 | Letter  | Logla'    | Loglan     | Lojban    |
 |---------|-----------|------------|-----------|
