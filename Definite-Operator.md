@@ -18,20 +18,17 @@ With this framework in place we are ready to define `le` in terms of a simple al
 
 If one were to say `le P` where P is some predicate, and C is the conversational context, it simply means, if 
 
-  for each x in C
-    if P(x) && S = P
-  end
-  C << P(x)
+    for each x in C
+      if P(x) && S = P
+    end
+    C << P(x)
 
 
-  ¬(x ∈ C ∧ P(x)) → x ∈ C ∧ P(x)
-  x ∈ C ∧ P(x) → x
+    ¬(x ∈ C ∧ P(x)) → x ∈ C ∧ P(x)
+    x ∈ C ∧ P(x) → x
 
  `∃x: P(x) ⇒ T ∧ P(x) → x`. In plain terms, *there exists some x such the P(x) is unconditionally true and thus implies x*. This may seems impossibly simple in light of the complex dialogues of major philosophers, but their consternation all derive from presupposing that the reference is in the realm of *Reality*. It is not. It is simply a presupposition added to the collective conceptual realm of conversation. Veridical evaluation of any such reference is left strictly for a separate process of consideration. We could of course state it terms of Reality by adding the conversation context into equation, it would be something like:
 
     (∃x: P(x) ⇒ T) ∈ C
-
-
-
 
 [1]: https://en.wikipedia.org/wiki/Definite_description
