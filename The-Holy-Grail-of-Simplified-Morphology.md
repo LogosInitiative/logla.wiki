@@ -15,14 +15,14 @@ The are only four rules that these compositions can violate, as listed in Chapte
 
 1. No two rafsi/djifoa can be otherwise identical but differing solely in voice of their final consonant. In other words, `lib` and `lip` cannot both be rafsi -- only one or the other is permitted. This restriction prevents the most common difficulty of creating compounds by opening up the morphology to previously impermissible clusters, such as `ds`. Instead the second constant in the pair dictates the voice and no ambiguity occurs, e.g. with `tz`. While this restriction is quite limiting, the effects are minimal because, it turns out, most Lojban gismu were already designed to avoid this clash.
 
-2. The phoneme `x` is removed and becomes an allophone with `h`. (Applies on to Lojban.)
-
-3. Double consonants are permitted and are pronounced with an emphasis to ensure they are clearly recognized in the stream of speech. At this point I am not sure the best approach to use. So far the options are:
+2. Double consonants are permitted and are pronounced with an emphasis to ensure they are clearly recognized in the stream of speech. So far the options are:
 
   1. Gemination. Simply lengthening the sound to be noticeably longer.
-  2. As in Japanese, a slight pause is inserted between the two consonants. Apparently this pause ends up sounding a bit like an `s`, e.g. matto sounds like matsto. Clearly that would have differ for sibilants.
+  2. As in Japanese, a slight pause is inserted between the two consonants. Apparently this pause ends up sounding a bit like an `s`, e.g. matto sounds like matsto. Clearly that would have to differ for sibilants.
   3. Aspiration/Pharyngealization. For example, `lutto` is pronounced *lut<sup>h</sup>o* or *lut<sup>x</sup>o*. However, this can't be done to nasals, so they must use another method.
   4. Some combination or mixture of the above.
+
+3. A clear distinction must be drawn between the clusters, `sc cs zj jz xk kx`. Some of the same rules as used above may work, such as an added aspiration.
 
 With those worked out, the rules for creating lujvo become effectively trivial.
 
