@@ -1,6 +1,6 @@
 ## What are Case Tags?
 
-Case Tags are structured words that are derivations of root words. One a very limited set of root words have derived case tag. These are the words considered most useful in the creation of compounds. In the grammar of Logla', a root word cannot be used without an accompanying tag.
+Case Tags are structured words that are derivations of root words. Only a very limited set of root words have a derived case tag. These are the words considered most useful in the creation of compounds. In the grammar of Logla', a root word typically cannot be used without an accompanying tag.
 
 ## Conversion
 
@@ -14,7 +14,7 @@ Notice that the nominal case tag of `lib` becomes optional.
 
 General cases combine many special cases into one tag. This is essentially how natural language works -- words like "by" can have many different connotations dependent wholly on context.
 
-Here is the list of the general tags, for now mostly pulled straight from Loglan. Over time of course, this list will refined, probably quite significantly. For the time being I have marked additions with a `*`.
+Here is the list of the general tags, for now mostly pulled straight from Loglan. Over time of course, this list will refined, probably quite significantly. For the time being I have marked additions with an asterisk. (`*`).
 
 | Logla' | Loglan | Lojban | English  | Meaning                                        |
 |--------|--------|--------|----------|------------------------------------------------|
@@ -25,7 +25,7 @@ Here is the list of the general tags, for now mostly pulled straight from Loglan
 |        | goa    |        | than     | Greaters in greater/lesser than relations      |
 |        | jui    |        | than     | Lessers in greater/lesser than relations       |
 |        | kao    |        | by       | Actors, Agents, Doers                          |
-|        | si     |        | at       | Place, Location  (e.g. book place) *           |
+|        |        | si ?   | at       | Place, Location  (e.g. book place) *           |
 |        | neu    |        | under    | Conditions, Fields, Circumstances              |
 |        | pou    |        |          | Products, Outputs, Purposes                    |
 |        | sau    |        | from     | Start, Sources, Origins, Reasons, Causes       |
