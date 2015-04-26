@@ -13,15 +13,23 @@ How it works is quite simple. Instead of gismu being the root words, rafsi/djifo
 
 The are only four rules that these compositions can violate, as listed in Chapter 3, Section 6 of the CLL. But all four can be eliminated with these additional provisions:
 
-1) No two rafsi/djifoa can be otherwise identical but differing solely in voice of their final consonant. In other words, `lib` and `lip` cannot both be rafsi -- only one or the other is permitted. This restriction prevents the most common difficulty of creating compounds by opening up the morphology to previously impermissible clusters, such as `ds`. Instead the second constant in the pair dictates the voice and no ambiguity occurs, e.g. with `tz`. While this restriction is quite limiting, the effects are minimal because, it turns out, most Lojban gismu were already designed to avoid this clash.
+1. No two rafsi/djifoa can be otherwise identical but differing solely in voice of their final consonant. In other words, `lib` and `lip` cannot both be rafsi -- only one or the other is permitted. This restriction prevents the most common difficulty of creating compounds by opening up the morphology to previously impermissible clusters, such as `ds`. Instead the second constant in the pair dictates the voice and no ambiguity occurs, e.g. with `tz`. While this restriction is quite limiting, the effects are minimal because, it turns out, most Lojban gismu were already designed to avoid this clash.
 
-2) Double consonants are permitted and are pronounced with aspiration. For example, `lutto` is pronounced *lut<sup>h</sup>o*. In addition any pair of sibilants (`c j s z`) also must be aspirated. (In fairness, any means of distinguishing these constants coudl be used, just so long as they are distinguishable. The aspiration method seemed the best balance between concision and enunciation.)
+2. The phoneme `x` is removed and becomes an allophone with `h`. (Applies on to Lojban.)
 
-3) The phoneme `x` is removed. (NOTE: Possibly to be replaced with a cluster, e.g. `x'`.)
+3. Double consonants are permitted and are pronounced with an emphasis to ensure they are clearly recognized in the stream of speech. At this point I am not sure the best approach to use. So far the options are:
 
-With those out of the way, the rules for creating lujvo become essentially trivial.
+  1. Gemination. Simply lengthening the sound to be noticeably longer.
+  2. As in Japanese, a slight pause is inserted between the two consonants. Apparently this pause ends up sounding a bit like an `s`, e.g. matto sounds like matsto. Clearly that would have differ for sibilants.
+  3. Aspiration/Pharyngealization. For example, `lutto` is pronounced *lut<sup>h</sup>o* or *lut<sup>x</sup>o*. However, this can't be done to nasals, so they must use another method.
+  4. Some combination or mixture of the above.
 
-The most significant issue these new rules present is the reduction in the root word space, as we have lost the third consonant from the old gismu forms. However, this is less of a problem than it might seem on two counts: 1) There are still over a thousand possible roots (18x5x10x2 = 1,800) and 2) the triviality of making two-syllable compounds (consider how Chinese works). Also we can further mitigate the loss quite considerably by allowing the use of *diphthongs* making a `CVVC` form (18x4x10 = 720), and/or *initial consonant pairs* on a `CCVC` form (69x5x10 == 3,450). (In fact, initial consonant pairs are so plentiful, I would even argue in favor of a slight reduction in their number to ease enunciation.) If that isn't enough, even a limited set of *final constant pairs* are possible providing a `CVCC` and even `CCVCC` form. Final pairs, which include possibilities such `nk/ng` and `lt/ld`, are similar to initial pairs in that the same criteria applies -- that they effectively form a single sound and preserve the syllable to which they belong. Because of this criteria, compound formations would be no more complicated with initial and final consonant pairs then they are with the primary forms. The only added complexity is enunciation. 
+With those worked out, the rules for creating lujvo become effectively trivial.
+
+The most significant issue these new rules present is the reduction in the root word space, as we have lost the third consonant from the old forms. This leaves us with only 800 (16x5x10) CVC and 240 (48x5) CCV possibilities. 1,040 roots, even with numerous gestalt combinations this number is pushing the boundaries.
+Of course, the new triviality of making two-syllable compounds might mitigate this to some degree at least (consider how Chinese works). Moreover, one could argue that a *logical* language would have a small well thought out set or roots to combine with a well thought our small set of modifiers to produce a strong corpus of most the words anyone would need. Combining CVC|CCV + CV (1,040 x 80) provides for 83,200 possibilities. However, the vast majority will not form gestalt meanings. I suspect we will be lucky to reach even 10,000. While I have no doubt that with great effort and enough time the gestalt level can reach such a potential, it is questionable if it quite enough.
+
+I have developed a possible solution to this limitation, but it entails a somewhat unorthodox adjustment to the phonology. If we allow *initial consonant pairs* in the form of `CCVC` this would give us an additional 2,400 roots (48 x 5 x 10). This is ten times the number just `CCV` provides. We can drop that form as a small cost. In exchange there will be no ambiguity in compounds, e.g. `CCVCCVC` can only be `CCVC CVC`. However, rules of stress will have to change to distinguish structure words, e.g. `CV CCVC,CV` could be construed as `CVC,CVC,CV` if the structure word isn't always stressed. This is the opposite of current rules. But (as if the wasn't enough already), I have never been found of the necessity of stress as the only means of word separation, and I am considering an interesting alternative of rounding a vowel that proceeds a consonant cluster. So `CV CCVC CV` would be `CV: CCVC,CV`. (And this just might make it possible to have `CCV` cmavo.)
 
 But what about this Arabic thing? Well, that's the last piece of the puzzle. If we were just to drop `rafsi/djifoa` into sentence as they are we would discover a bit of a problem. Let's look at an example.
 
@@ -42,3 +50,8 @@ However it's not necessary to do that, and seeing them for the separate words th
 Because both the `cu` and the end of the sentence (could) allow us to make the demarcating cmavo optional.
 
 We are not limited to `fa`, of course. A vast selection of cmavo already exist that can be used, including Loglan's case tags. And we can create more for the purpose should some become obviously wanting.
+
+----
+
+
+ca cai ccacccac stam cal spid
