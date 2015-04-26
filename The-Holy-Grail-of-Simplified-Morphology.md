@@ -17,12 +17,12 @@ The are only four rules that these compositions can violate, as listed in Chapte
 
 2. Double consonants are permitted and are pronounced with an emphasis to ensure they are clearly recognized in the stream of speech. So far the options are:
 
-  1. Gemination. Simply lengthening the sound to be noticeably longer.
-  2. As in Japanese, a slight pause is inserted between the two consonants. Apparently this pause ends up sounding a bit like an `s`, e.g. matto sounds like matsto. Clearly that would have to differ for sibilants.
-  3. Aspiration/Pharyngealization. For example, `lutto` is pronounced *lut<sup>h</sup>o* or *lut<sup>x</sup>o*. However, this can't be done to nasals, so they must use another method.
+  1. As in Italian, use gemination which is simply the lengthening the sound to be noticeably longer.
+  2. As in Japanese, a slight pause is inserted between the two consonants. Sometimes this pause ends up sounding a bit like another letter, e.g. matto sounds like matsto.
+  3. Aspiration/Pharyngealization. For example, `lutto` is pronounced *lut<sup>h</sup>o* or *lut<sup>x</sup>o*.
   4. Some combination or mixture of the above.
 
-3. A clear distinction must be drawn between the clusters, `sc cs zj jz xk kx`. Some of the same rules as used above may work, such as an added aspiration.
+3. A clear distinction must be drawn between the clusters, `sc cs zj jz xk kx`. Some of the same rules as used above may work.
 
 With those worked out, the rules for creating lujvo become effectively trivial.
 
