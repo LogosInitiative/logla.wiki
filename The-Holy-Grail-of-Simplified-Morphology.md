@@ -50,8 +50,3 @@ However it's not necessary to do that, and seeing them for the separate words th
 Because both the `cu` and the end of the sentence (could) allow us to make the demarcating cmavo optional.
 
 We are not limited to `fa`, of course. A vast selection of cmavo already exist that can be used, including Loglan's case tags. And we can create more for the purpose should some become obviously wanting.
-
-----
-
-
-ca cai ccacccac stam cal spid
