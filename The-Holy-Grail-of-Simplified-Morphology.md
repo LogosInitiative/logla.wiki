@@ -50,3 +50,27 @@ However it's not necessary to do that, and seeing them for the separate words th
 Because both the `cu` and the end of the sentence (could) allow us to make the demarcating cmavo optional.
 
 We are not limited to `fa`, of course. A vast selection of cmavo already exist that can be used, including Loglan's case tags. And we can create more for the purpose should some become obviously wanting.
+
+
+-----
+## NOTES
+
+We will us this Lojban sentence as for our example.
+
+    mi cu klama la baston. la atlantas. le dargu le karce
+    I go to Boston from Alanta via the road using the car
+
+These are the definitions of Lojban words with added case tags. The tags are no where near exact, but thye suffice for the demonstration.
+
+    klama - x1 (kao) goes to x2 (dio) from x3 (sau) via x4 (veu) using mode of transportation x5 (beu).
+    dargu - x1 (beu) is a road or highway to x2 (dio) from x3 (sau) via x4 (veu)
+    karce - x1 (beu) is a car or other vehicle for carrying x2 (pou) propelled by x3 (neu).
+    barda - x1 (dio) is big in property or dimension x2 (beu) as compared to x3 (jui).
+
+Now to fit the Logla' morphology lets reduce the words to the rafsi `kla`, `kar` and `bar` respectively.
+
+    mi kla-cu dio la baston. sau la atlantas. veu le dar-beu kao le kar-beu bar-dio
+
+Note sure how to handle `cu`. The predicate (selbri) needs a tag, but what should it be? Does it make sense for verbs to have direct and indirect articles? `mi le kla-cu` -- "the run" vs "a run"?
+
+Another question is the placement of the case tag. Would it be more useful if it were after the article? `le veu dar-beu` instead of `veu le dar-beu`? Or would that cause issues? (Remember in Logla' the tanru modifiers come after not before the head term.)
