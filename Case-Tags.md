@@ -1,20 +1,12 @@
 ## What are Case Tags?
 
-Case Tags are structured words that are derivations of root words. Only a very limited set of root words have a derived case tag. These are the words considered most useful in the creation of compounds. In the grammar of Logla', a root word typically cannot be used without an accompanying tag.
+Case Tags are structure words that give names to the arguments of *archetypal predicates*. All predicates belong to an archetype. If you know the archetype of a word than you know its case tags. 
 
-## Conversion
+In addition to a word's specific archetype, all words share a common *ordinal* archetype. This archetype simply assigns a number to the most significant arguments of the predicate. In Lojban these are named `fa fe fi fo fu`.
 
-Any root can be converted into a *nonce case tag* by adding `xu` (word?).
+Natural languages tend to lump multiple cases into connotations of the same words. Words like the English "by" can have many different connotations dependent wholly on context.
 
-    lib [fa] stu xu - book place
-
-Notice that the nominal case tag of `lib` becomes optional.
-
-## General Case Tags
-
-General cases combine many special cases into one tag. This is essentially how natural language works -- words like "by" can have many different connotations dependent wholly on context.
-
-Here is the list of the general tags, for now mostly pulled straight from Loglan. Over time of course, this list will refined, probably quite significantly. For the time being I have marked additions with an asterisk. (`*`).
+Loglan has a set of case tags, largely patterned after natural language.
 
 | Logla' | Loglan | Lojban | English  | Meaning                                        |
 |--------|--------|--------|----------|------------------------------------------------|
@@ -25,21 +17,37 @@ Here is the list of the general tags, for now mostly pulled straight from Loglan
 |        | goa    |        | than     | Greaters in greater/lesser than relations      |
 |        | jui    |        | than     | Lessers in greater/lesser than relations       |
 |        | kao    |        | by       | Actors, Agents, Doers                          |
-|        |        | si ?   | at       | Place, Location  (e.g. book place) *           |
 |        | neu    |        | under    | Conditions, Fields, Circumstances              |
 |        | pou    |        |          | Products, Outputs, Purposes                    |
 |        | sau    |        | from     | Start, Sources, Origins, Reasons, Causes       |
 |        | veu    |        | by,via   | Events, States, Deeds, Means, Routes, Effects  |
 
+Having a clear understanding of case tags and a theory of archetypal predications, Logla' has a larger and more refined set of case tags.
 
+| Logla' | English   | Meaning                                        |
+|--------|-----------|------------------------------------------------|
+|        | by        | Agent, Doer                                    |
+|        |           | Agent + Origin (give)                          |
+|        |           | Agent + Destination (take)                     |
+|        | in        | Patients, Parts, Properties                    |
+|        | to,for    | Recipients, Beneficiaries, Destinations        |
+|        | to        | Destination of transference                    |
+|        | from      | Origin of transference                         |
+|        | via       | Route of transference                          |
+|        |           | Property                                       |
+|        | by,for    | Degree, Quantity, Amount, Value                |
+|        | in,of     | Wholes, Sets, Collectivities                   |
+|        | more than | Greater in greater/lesser than relations       |
+|        | less than | Lesser in greater/lesser than relations        |
+|        | under     | Conditions, Fields, Circumstances              |
+|        |           | Products, Outputs, Purposes                    |
+|        | from      | Start, Sources, Origins, Reasons, Causes       |
+|        | by,via    | Events, States, Deeds, Means, Effects          |
+|        | with      | Tool, Instrument                               |
 
-## Special Case Tags
+Since most cases derive from root words, a speaker can be redundant by using a root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla' let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
 
-Special case tags allow a speaker to be more specific in meaning than general case tags. In fact, since most of the special cases derive from root words, a speaker can even be redundant by using the root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla Prime let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
-
-When a root word is joined with a special tag it can take on a *gestalt* meaning. These are defined in the dictionary. For instance, "lib si" (book + place) has the specific meaning "library". Since people aren't prefect and often speak loosely using context to clarify, it can still mean  "book place" in casual conversation, but to be precise that would require a general tag instead, or the use of a metaphor, e.g. `libfa stufa`.
-
-Most of the Lojban terms come from the BAI selma'o listed in Chapter 9, Section 17 of the CLL. Lojban calls them *Modal Tags*.
+Lojban has *Modal Tags*. As it turns out this is a rather confused mismash of actual case tags and a select set of predicates, simplified and converted to structure words for convenience of speech. Grammatically, they are used as if they were case tags, but in fact they are not. Most of these modal tags are the BAI selma'o listed in Chapter 9, Section 17 of the CLL.
 
 Note that if a word has a `-` before or after it is intended to be used as a prefix or suffix on related words, but it can still be used alone.
 
@@ -137,3 +145,51 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |--------|--------|--------|-------------------------------------------|
 |        | pua    |        | Word, Grammatical term                    |
 |        |        |        |                                           |
+
+
+-----
+
+## Reconsideration
+
+Something is not sitting quite right with me with regards with case tags. Trying to put me finger on it...
+
+If we have a sentence.
+
+    mi cu klama 
+    I go
+
+And we add a modal tag,
+
+    mi cu klama gu'a le dargu
+    I go above the road
+
+What are we really saying? The problem here is we tend to read this like it English, but it is not. This is **not** saying the place I am going is above the road. To do that would require using a *destination* tag. rather this is simple saying that the act of going as a whole was above the road. This is more obvious if we add add a destination.
+
+    mi cu klama la baston. gu'a le dargu
+    I go to Boston above the road.
+
+If we were to write this out in functional predicate style it would be like this:
+
+    gu'a(klama(mi, la baston), dargu).
+
+Does it seem odd that `gu'a` is a predicate? It should, because somehow gu'a in this sentence is acting as both a tag and it's own predication. When we use case tags, we are essentially assigning places of the predicate by name, a type of pronoun assignment. But when we add a tag that is not part of the predicates definition, we are effectively adding a predication that takes the original predicate as an argument.
+
+This is what concerns me, because it means that the special tags might not be very necessary. Rather we simply need a predicate that means the same and a pronoun to refer to prior predication, e.g. lets say `du` refers to the last predicate and `gutta` is a predicate that means `x is above y`.
+
+    mi cu klama la baston. .e du gutta le dargu
+    I go to Boston and the going is above the road.
+
+No doubt this could be done with a relative clause too, something like
+
+    mi cu klama po gutta le dargu poi la baston.
+
+Bring the Logla style tags into is we realize what we are essentially doing is laying down a set of predicates, and assigning the named argument slots, pronouns of sorts, to one another.
+
+    mi = kla-kao
+    gut-jui = kla-cu
+    gut-goa = dur-?
+    kla-dio = la baston
+
+    kla gut cu kao mi dio gao da jui la dur
+
+    
