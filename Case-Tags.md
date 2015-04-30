@@ -175,6 +175,16 @@ Ridiculously simple grammar:
 
 -----
 
+### Down with the Modal Tags
+
+After careful consideration, I have realized that most of Lojban's modal tags are not case tags. Rather they are a short-hand for abstract predicates -- a way to more concisely add a secondary fact to a sentence. For example, `sepu'a` in-order-to-please, is just a way to say `se pluka` on an event abstraction of the rest of a sentence.
+
+Consequently I have realized there are far fewer case tags then I realized. Still considerably more then Loglan's mere eleven -- we can be more precise than that, but nothing in the range of the hundred or two that I expected. Now I expect there will be no more than a few dozen. That might seem like a good thing, but it has a serious downside in that the semantic space is far less utilized. The same case tags will be repeated frequently, only out-done by the reiterations of `le` and `lo`.
+
+I want to given an example, just to be clear about what I mean. Take the word `kam` as the root for `come/go`, than `kamdio` can mean place-that-is-gone-to. That makes perfect sense because `dio` is the tag of the first argument of `kam`. However, if one said `kamni'a`, literally `go down`, one might think that means place-below-that-is -gone-*to*. But it does not, because no where in that word is the idea of *to* actually mentioned. It could just as well be *from*, or *via*. In other words, strictly as given, it is non-nonsensical.
+
+### Issues with the Grammar 
+
 I have been trying to work out a modified grammar that works in case tags, both in identifying the arguments of the selbri and the internal positions of the sumti. It is not proving easy.
 
     mi kam cu la run fe la spein.
@@ -188,7 +198,7 @@ Technically it is still decipherable, but just barely. It only works if the end-
 
     kao mi kam cu dio la run dio sau la spein.
 
-It may suffice, but it get worse trying to complete more information about `la run`. A complete relative clause does the trick,
+It may suffice, but it gets worse trying to complete more information about `la run`. A complete relative clause does the trick,
 
     kao mi kam cu dio la run poi dio ke'a sau lo pak ko'u sau la spein.
 
