@@ -55,6 +55,24 @@ This is not longer than our original example, and yet the grammar is an order of
 
 So, is this grammar perhaps *too easy*? Too regular for human usage? Can we keep track of the many pronouns well enough? And are we loosing anything significant in the design?
 
+With regard to tracking too many pronouns. If it really is a problem then we could compromise, still allowing for direct insertion of predicates as sumti, while still banishing the notion of relative clauses. This largely defeats the purpose however.
 
-We could also arrive a compromise, still allowing for direct insertion of predicates as sumti, but banishing the notion of relative clauses.
+Another question is how to handle "meta-predicates". How, for instance, do we say "I made it green." It is easy enough to say "I caused it." and "It is green." But how do we fuse them into an casual relation?
 
+    crino da rinka mi da
+    
+The simplest way is via logical connective. There is an implied AND between the separate statements. There is no reason we cannot change that.
+
+    crino da .ijo rinka mi da
+    it is green if-and-only-if I caused it
+
+That's close to our intended meaning, but it still lacks a direct predication of causality of becoming green. What we need is a way to take about a predicate as a whole. For this Lojban has *abstractors*. There a few different kinds -- perhaps more than is really necessary. We will leave those details for later, and simply provide a single term for *predicate abstraction*. For our example let's call it `ca ce ci ...` Like other pronouns we have more than one should we need to reference more than one predicate in a sentence. Now we can say,
+
+    crino ca da rinka mi ca
+    it is green and I caused `it is green`
+
+There is a way we could to do this without resorting to another pronoun, but it is not quite as versatile. Even so it might be sufficient. Lojban has words like `go'i` which refers to the prior bridi. So we could say,
+
+    crino da rinka mi go'i
+
+And it would mean the same thing.
