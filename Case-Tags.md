@@ -2,9 +2,9 @@
 
 Case Tags are structure words that give names to the arguments of *archetypal predicates*. All predicates belong to an archetype. If you know the archetype of a word than you know its case tags. 
 
-In addition to a word's specific archetype, all words share a common *ordinal* archetype. This archetype simply assigns a number to the most significant arguments of the predicate. In Lojban these are named `fa fe fi fo fu`.
+In addition to a word's specific archetype, all words share a common *ordinal* archetype. This archetype simply assigns a number to the most significant arguments of a predicate. In Lojban these are named `fa fe fi fo fu`.
 
-Natural languages tend to lump multiple cases into connotations of the same words. Words like the English "by" can have many different connotations dependent wholly on context.
+Natural languages typically use prepositions as case tags and tend to lump multiple cases into the connotations of the same words. Words like the English "by" can have many different connotations dependent wholly on context.
 
 Loglan has a set of case tags, largely patterned after natural language.
 
@@ -22,30 +22,30 @@ Loglan has a set of case tags, largely patterned after natural language.
 |        | sau    |        | from     | Start, Sources, Origins, Reasons, Causes       |
 |        | veu    |        | by,via   | Events, States, Deeds, Means, Routes, Effects  |
 
-Having a clear understanding of case tags and a theory of archetypal predications, Logla' has a larger and more refined set of case tags.
+Having a clear understanding of case tags and a theory of archetypal predicates, Logla' has a larger and more refined set of case tags.
 
 | Logla' | English   | Meaning                                        |
 |--------|-----------|------------------------------------------------|
 |        | by        | Agent, Doer                                    |
 |        |           | Agent + Origin (give)                          |
 |        |           | Agent + Destination (take)                     |
-|        | in        | Patients, Parts, Properties                    |
+|        | in        | Patients, Parts                                |
 |        | to,for    | Recipients, Beneficiaries, Destinations        |
 |        | to        | Destination of transference                    |
 |        | from      | Origin of transference                         |
 |        | via       | Route of transference                          |
-|        |           | Property                                       |
+|        | in        | Property                                       |
 |        | by,for    | Degree, Quantity, Amount, Value                |
 |        | in,of     | Wholes, Sets, Collectivities                   |
 |        | more than | Greater in greater/lesser than relations       |
 |        | less than | Lesser in greater/lesser than relations        |
 |        | under     | Conditions, Fields, Circumstances              |
 |        |           | Products, Outputs, Purposes                    |
-|        | from      | Start, Sources, Origins, Reasons, Causes       |
+|        | from      | Start, Sources, Reasons, Causes                |
 |        | by,via    | Events, States, Deeds, Means, Effects          |
 |        | with      | Tool, Instrument                               |
 
-Since most cases derive from root words, a speaker can be redundant by using a root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla' let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
+Since case tags derive from root words, a speaker can be redundant by using a root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla' let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
 
 Lojban has *Modal Tags*. As it turns out this is a rather confused mismash of actual case tags and a select set of predicates, simplified and converted to structure words for convenience of speech. Grammatically, they are used as if they were case tags, but in fact they are not. Most of these modal tags are the BAI selma'o listed in Chapter 9, Section 17 of the CLL.
 
@@ -190,6 +190,19 @@ Bring the Logla style tags into is we realize what we are essentially doing is l
     gut-goa = dur-?
     kla-dio = la baston
 
-    kla gut cu kao mi dio gao da jui la dur
+    kla gut, kao mi, dio gao, jui la dur
 
+    kla hit cu kao dio mi sekao beu do
     
+    kam le bov goa jui la kao kam dio spein.
+
+    kam kao mi dio la bov gao je jui la spein.
+
+    mi kam la bov je la park
+
+Ridiculously simple grammar:
+
+    kam mi la bov la le park le
+
+    kam kao mi sau la bov goa la jui le park beu le
+
