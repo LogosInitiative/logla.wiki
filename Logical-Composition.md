@@ -35,6 +35,26 @@ I rearranged the order of the logic example to line up better with the original.
 
 So why do we not use the much simpler logical form? The counter suite is the difficulty the human minds  has tracking multiple variables. In our examples we have no more than two: `da` and `de` in the first, `tu` and `da` in the second. The human mind can easily track *four* items without effort. Scientific studies show that beyond this we begin to loose track. Yet, this limitation is not a necessary deterrent because it provides a natural limit on the complexity of sentences. Once saturated, it simply means we have to restate our references. In addition there a "tricks" we can play that extend our capability. While we have difficulty tracking more than a handful of items, we do not find it so difficult to do if the items are partitioned into a few separate sets. For instance, one set could be solely for use withing a sentence, while another set is used between sentences.
 
+I realize these example do not have precisely the same meanings. The use of `le` versus `lo` and `poi` versus `noi` being the significant reasons. However the examples could be made precise if there were suitable words that could be used in the logical form that provided for these meanings.
+
+There is another option, one that is uniquely suited to predicate logic. Instead of the articles acting as separator between the sumti, imagine that they are a type of pronoun. In the case `la le li lo lu` are all *definite pronouns*. Then we simple make predicate statements one after the other using these definite pronouns in the applicable slots. Where two slot contain the same pronoun, they are the same object. For example:
+
+    kam mi la spein.
+    run zi la le
+    pak le
+
+Putting the three together in one sentence is trivial. We know where each clause begins simply because it always starts with the predicate.
+
+    kam mi la spein. run zi la le pak le
+
+(Note, that `spein` will probably need a special word to segregate it but we'll leave it out for this example.) Since `mi` is a pronoun and not a predicate it can be used directly in slot, as can a proper noun. This example uses ordinal identification of slots, but case tags are easy enough to add.
+
+    kam mi dio la sau spein. run zi dio la sau le pak fa le
+
+This is not longer than our original example, and yet the grammar is an order of magnitude simpler. In fact, relative clauses become complete unnecessary. Instead all the power lies in the various type of pronouns. Not only can there be *definite pronouns* and obviously *indefinite pronouns*, but there can also be *restrictive* and *incidental* association pronouns. I am not completely sure how possession would work in this but it may be possible as well, and if it is then I don't see there is anything this grammar can't do.
+
+So, is this grammar perhaps *too easy*? Too regular for human usage? Can we keep track of the many pronouns well enough? And are we loosing anything significant in the design?
+
+
 We could also arrive a compromise, still allowing for direct insertion of predicates as sumti, but banishing the notion of relative clauses.
 
-NOTE: I realize these example do not have precisely the same meanings. The use of `le` versus `lo` and `poi` versus `noi` being the significant reasons. However the examples could be made precise if there were suitable words that could be used in the logical form that provided for these meanings.
