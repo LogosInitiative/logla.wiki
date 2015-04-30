@@ -65,24 +65,27 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
+|        |        |        | Identity                                  |
+|        |        |        | Same, Alike                               |
 |        |        |        | Nature, Essence  (e.g. childhood)         |
-|        |        |        | Spirit of                                 |
+|        |        |        | Spirit                                    |
 
 ### Casual
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
-|        |        | ri'a   | Cause (general)                           | 
-|        |        | gau    | Intentional Agent, Doer                   | 
-|        |        |        | Instigator, Incidental Agent              | 
+|        |        | ri'a   | Agent                                     |
+|        |        | gau    | - Intentional Agent, Doer                 | 
+|        |        |        | - Indirect Agent, Instigator              |
+|        |        |        | - Incidental Agent                        | 
 |        |        |        | Patient                                   |
-|        |        | va'u   | Recipient, Beneficiary                    |
-|        |        |        | Agent & Patient, Reflexive Agent          |
-|        |        |        | Conceptual Creator (e.g. author)          |
-|        |        | fe'e   | Material Creator (e.g. publisher)         |
+|        |        | va'u   | Recipient                                 |
+|        |        |        | - Incidental Recipient, Beneficiary       |
+|        |        |        | Agent = Patient, Reflexive Agent          |
+|        |        |        |                                           |
 |        |        | sema'e | Material Composition                      |
 |        |        | sepa'u | Part                                      |
-|        |        | sepi'o | Tool                                      |
+|        |        | sepi'o | Means, Tool , Instrument                  |
 |        |        | ki'u   | Purpose, Goal                             |
 |        |        |        | Circumstance                              |
 |        |        | ja'e   | Result                                    |
@@ -91,9 +94,11 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
-|        | si     | setu'i | Coinciding, Same place as                 |
+|        | si     | setu'i | At, Coinciding, Same-place-as             |
 |        |        |        | Origin                                    |
 |        |        | seka'a | Destination                               |
+|        |        |        | Via, Route                                |
+|        |        |        |                                           |
 |        |        | ga'u   | Above                                     |
 |        |        | ni'a   | Below                                     | 
 |        |        | ca'u   | Front, Bow                                |
@@ -102,7 +107,6 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |        |        | ri'u   | Right, Portside                           |
 |        |        | ne'i   | Inside, Within                            |
 |        |        |        | Outside                                   |
-|        |        |        | Via, Route                                |
 |        |        |        | Contact, Touching                         |
 |        |        |        | Near                                      |
 |        |        |        | Within Range                              |
@@ -119,10 +123,11 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 
 | Logla' | Loglan | Lojban     | Meaning                                   |
 |--------|--------|------------|-------------------------------------------|
-|        |        | fau        | Event                                     |
+|        |        | fau        | Event, Same-time-as                       |
 |        |        | ca, seti'u | Time of                                   |
 |        |        |            | Starting                                  |
 |        |        |            | Ending                                    |
+|        |        |            |                                           |
 |        |        | pu         | Before                                    |
 |        |        | ba         | After                                     |
 |        |        | -zi        | Just Before/After                         |
@@ -130,11 +135,11 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |        |        | -zu        | Long Before/After                         |
 
 
-### Qualitative
+### Quantitative
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
-|        |        | la'u   | Value of                                  |
+|        |        | la'u   | Value, Degree                             |
 |        |        | mau    | Greater                                   |
 |        |        | me'a   | Lesser                                    |
 |        |        | sedu'i | Equal                                     |
