@@ -206,3 +206,35 @@ Ridiculously simple grammar:
 
     kam kao mi sau la bov goa la jui le park beu le
 
+
+-----
+
+I have been trying to work out a modified grammar that works in case tags, both in identifying the arguments of the selbri and the internal positions of the sumti. It is not proving easy.
+
+    mi kam cu la run fe la spein.
+    I come/go to the running destination from Spain.
+
+Notice that if we change `fe` to the case tag `dio` ambiguity ensues.
+
+    mi kam cu la run dio la spein.
+
+Technically it is still decipherable, but just barely. It only works if the end-tags are mandatory. If we all the other tags we can see why more easily.
+
+    kao mi kam cu dio la run dio sau la spein.
+
+It may suffice, but it get worse trying to complete more information about `la run`. A complete relative clause does the trick,
+
+    kao mi kam cu dio la run poi dio ke'a sau lo pak ko'u sau la spein.
+
+But using the Loglan je/jue short-cuts gets even hairier. Should the clause go between `run` and `dio` or after `dio`?
+
+    kao mi kam cu dio le run je sau le pak fa dio sau la spein.
+    kao mi kam cu dio le run dio je sau le pak fa sau la spein.
+
+It would seem that the second it would have to be the first least the second `dio` be thought an additional term in the relative clause. 
+
+    kao mi kam cu dio le run dio je sau le pak fa sau la spein.
+
+It's not as bad to *see* if the end-tags are join with the word they modify.
+
+    kao mi kam cu dio le rundio je sau le pakfa sau la spein.
