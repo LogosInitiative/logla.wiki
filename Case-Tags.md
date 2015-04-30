@@ -149,40 +149,6 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 
 -----
 
-## Reconsideration
-
-Something is not sitting quite right with me with regards with case tags. Trying to put me finger on it...
-
-If we have a sentence.
-
-    mi cu klama 
-    I go
-
-And we add a modal tag,
-
-    mi cu klama gu'a le dargu
-    I go above the road
-
-What are we really saying? The problem here is we tend to read this like it English, but it is not. This is **not** saying the place I am going is above the road. To do that would require using a *destination* tag. rather this is simple saying that the act of going as a whole was above the road. This is more obvious if we add add a destination.
-
-    mi cu klama la baston. gu'a le dargu
-    I go to Boston above the road.
-
-If we were to write this out in functional predicate style it would be like this:
-
-    gu'a(klama(mi, la baston), dargu).
-
-Does it seem odd that `gu'a` is a predicate? It should, because somehow gu'a in this sentence is acting as both a tag and it's own predication. When we use case tags, we are essentially assigning places of the predicate by name, a type of pronoun assignment. But when we add a tag that is not part of the predicates definition, we are effectively adding a predication that takes the original predicate as an argument.
-
-This is what concerns me, because it means that the special tags might not be very necessary. Rather we simply need a predicate that means the same and a pronoun to refer to prior predication, e.g. lets say `du` refers to the last predicate and `gutta` is a predicate that means `x is above y`.
-
-    mi cu klama la baston. .e du gutta le dargu
-    I go to Boston and the going is above the road.
-
-No doubt this could be done with a relative clause too, something like
-
-    mi cu klama po gutta le dargu poi la baston.
-
 Bring the Logla style tags into is we realize what we are essentially doing is laying down a set of predicates, and assigning the named argument slots, pronouns of sorts, to one another.
 
     mi = kla-kao
