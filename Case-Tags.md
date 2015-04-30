@@ -183,6 +183,13 @@ Consequently I have realized there are far fewer case tags then I realized. Stil
 
 I want to given an example, just to be clear about what I mean. Take the word `kam` as the root for `come/go`, than `kamdio` can mean place-that-is-gone-to. That makes perfect sense because `dio` is the tag of the first argument of `kam`. However, if one said `kamni'a`, literally `go down`, one might think that means place-below-that-is -gone-*to*. But it does not, because no where in that word is the idea of *to* actually mentioned. It could just as well be *from*, or *via*. In other words, strictly as given, it is non-nonsensical.
 
+On the other hand, perhaps there is an opportunity here to solve the following issue with the grammar. Because the case tags when used to mark off a sumit are the same as the tags appended to root words, it can at times be a little daunting to decipher what is being said.
+
+    mi kam-cu dio bajkam-dio ti.
+    I go to the-place-run-to from here.
+
+Notice the two uses of `dio`. While technically correct, one can see how a slight mishearing could lead one to think `mi kam-cu dio ti` -- I was coming here. If there were perhaps some additional dimension applicable to end-tags, e.g. `dia` and `diu` as meaningful variants of `dio`, then this (albeit minor) issue would be moot as would the issue of a such a limited set of case tags. That's kind of putting the cart before the horse, but it's worth consideration.
+
 ### Issues with the Grammar 
 
 I have been trying to work out a modified grammar that works in case tags, both in identifying the arguments of the selbri and the internal positions of the sumti. It is not proving easy.
