@@ -226,3 +226,38 @@ It would seem that the second it would have to be the first least the second `di
 It's not as bad to *see* if the end-tags are join with the word they modify.
 
     kao mi kam cu dio le rundio je sau le pakfa sau la spein.
+
+-----
+
+
+* Agent - (e.g. **He** does.)
+* Agent + Origin - (e.g. **He** gives.)
+* Agent + Destination - (**He** takes.)
+* Object - (e.g. He gives **it**.)
+* Destination - (e.g. He gives it to **me**.)
+* Location - Place at which (He stayed **here**.)
+* Location + Origin (e.g. He came from the **store**.)
+* Location + Destination (e.g. He went **home**.)
+* Route (e.g. He traveled via the **road**.)
+* Instrument (e.g. He hit it with his **hand**.)
+* Circumstance (e.g. He did it because of the **heat**.)
+* Result - (e.g. He molded it into a **house**.)
+* Purpose - (e.g. He did it to **win**.)
+* Composition - Material cause or property (e.g. He made it of **wood**.)
+* Comparative Greater
+* Comparative Lesser
+* Comparative Equal
+* Value - The degree, level, quantity or amount. (e.g. it cost a **dollar**).
+* Comparative Standard
+
+|        | by,for    | Degree, Quantity, Amount, Value                |
+|        | in,of     | Wholes, Sets, Collectivities                   |
+|        | from      | Start, Sources, Reasons, Causes                |
+|        | by,via    | Events, States, Deeds, Means, Effects          |
+
+
+* Causative
+  * Nominative - Form
+
+* Comparative
+  * Standard
