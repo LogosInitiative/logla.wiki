@@ -161,7 +161,8 @@ It's not as bad to *see* if the end-tags are join with the word they modify.
 
     kao mi kam cu dio le rundio je sau le pakfa sau la spein.
 
------
+
+## Tag Modifiers, The New Modals
 
 Note that if a word has a `-` before or after it is intended to be used as a prefix or suffix on related words, but it can still be used alone.
 
@@ -195,15 +196,12 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |        |        |        | Circumstance                              |
 |        |        | ja'e   | Result                                    |
 
-### Spacial
+### Spacial Modifiers
+
+If use alone, they imply a Locative Tag.
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
-|        | si     | setu'i | At, Coinciding, Same-place-as             |
-|        |        |        | Origin                                    |
-|        |        | seka'a | Destination                               |
-|        |        |        | Via, Route                                |
-|        |        |        |                                           |
 |        |        | ga'u   | Above                                     |
 |        |        | ni'a   | Below                                     | 
 |        |        | ca'u   | Front, Bow                                |
@@ -220,31 +218,27 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |        |        |        | West                                      |
 |        |        |        | East                                      |
 |        |        |        | South                                     |
-|        |        | -vi    | Near                                      |
-|        |        | -va    | Midway                                    |
-|        |        | -vu    | Far Away                                  |
 
-### Temporal
+### Temporal Modifiers
 
 | Logla' | Loglan | Lojban     | Meaning                                   |
 |--------|--------|------------|-------------------------------------------|
-|        |        | fau        | Event, Same-time-as                       |
-|        |        | ca, seti'u | Time of                                   |
-|        |        |            | Starting                                  |
-|        |        |            | Ending                                    |
-|        |        |            |                                           |
 |        |        | pu         | Before                                    |
 |        |        | ba         | After                                     |
-|        |        | -zi        | Just Before/After                         |
-|        |        | -za        | Mid Before/After                          |
-|        |        | -zu        | Long Before/After                         |
 
+### 
+
+Lojban has separate modifiers for space vs time.
+
+|        |        |         | Touching                                  |
+|        |        | -vi,-zi | Near                                      |
+|        |        | -va,-za | Midway                                    |
+|        |        | -vu,-zu | Far                                       |
 
 ### Quantitative
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
-|        |        | la'u   | Value, Degree                             |
 |        |        | mau    | Greater                                   |
 |        |        | me'a   | Lesser                                    |
 |        |        | sedu'i | Equal                                     |
