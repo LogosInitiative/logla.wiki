@@ -152,34 +152,6 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 |        |        |        |                                           |
 
 
------
-
-Bring the Logla style tags into is we realize what we are essentially doing is laying down a set of predicates, and assigning the named argument slots, pronouns of sorts, to one another.
-
-    mi = kla-kao
-    gut-jui = kla-cu
-    gut-goa = dur-?
-    kla-dio = la baston
-
-    kla gut, kao mi, dio gao, jui la dur
-
-    kla hit cu kao dio mi sekao beu do
-    
-    kam le bov goa jui la kao kam dio spein.
-
-    kam kao mi dio la bov gao je jui la spein.
-
-    mi kam la bov je la park
-
-Ridiculously simple grammar:
-
-    kam mi la bov la le park le
-
-    kam kao mi sau la bov goa la jui le park beu le
-
-
------
-
 ### Down with the Modal Tags
 
 After careful consideration, I have realized that most of Lojban's modal tags are not case tags. Rather they are a short-hand for abstract predicates -- a way to more concisely add a secondary fact to a sentence. For example, `sepu'a` in-order-to-please, is just a way to say `se pluka` on an event abstraction of the rest of a sentence.
@@ -229,35 +201,37 @@ It's not as bad to *see* if the end-tags are join with the word they modify.
 
 -----
 
+1. Agent - (e.g. **He** does.)
+2. Agent + Origin - (e.g. **He** gives.)
+3. Agent + Destination - (**He** takes.)
+4. Object - (e.g. He gives **it** to me.)
+5. Destination - (e.g. He gives it to **me**.)
+6. Location - Place at which (He stayed **here**.)
+7. Location + Origin (e.g. He came from the **store**.)
+8. Location + Destination (e.g. He went **home**.)
+9. Time - (e.g. We ate **early**.)
+10. Time + Origin - (e.g. We begin in the **morning**.)
+11. Time + Destination - (e.g. He arrived a **dawn**.)
+12. Route - (e.g. He traveled via the **road**.)
+13. Instrument - (e.g. He hit it with his **hand**.)
+14. Method - (e.g. He fixed it with the **instructions**.)
+15. Circumstance - (e.g. He did it because of the **heat**.)
+16. Result - (e.g. He molded it into a **house**.)
+17. Purpose - (e.g. He did it to **win**.)
+18. Composition - Material cause or property (e.g. He made it of **wood**.)
+19. Comparative Greater - (e.g. **This** weighs more than that.)
+20. Comparative Lesser - (e.g. This weighs more than **that**.)
+21. Comparative Equality Reference - (e.g. Dogs are similar to **wolves**.)
+22. Comparative Equality Target - (e.g. **Dogs** are similar to wolves.)
+23. Comparative Standard -
+24. Value - The degree, level, quantity or amount. (e.g. It costs a **dollar**).
+25. Patient - (e.g. **I** feel great.)
+26. State - (e.g. I feel **great**.)
+27. Whole - (e.g. The cub belongs to that **pride**.)
+28. Part - (e.g. The **cub** belongs to that pride.)
+29. Form - (e.g. It appeared **spherical**.)
+30. Manner - (e.g. He ran **hard**.)
 
-* Agent - (e.g. **He** does.)
-* Agent + Origin - (e.g. **He** gives.)
-* Agent + Destination - (**He** takes.)
-* Object - (e.g. He gives **it**.)
-* Destination - (e.g. He gives it to **me**.)
-* Location - Place at which (He stayed **here**.)
-* Location + Origin (e.g. He came from the **store**.)
-* Location + Destination (e.g. He went **home**.)
-* Route (e.g. He traveled via the **road**.)
-* Instrument (e.g. He hit it with his **hand**.)
-* Circumstance (e.g. He did it because of the **heat**.)
-* Result - (e.g. He molded it into a **house**.)
-* Purpose - (e.g. He did it to **win**.)
-* Composition - Material cause or property (e.g. He made it of **wood**.)
-* Comparative Greater
-* Comparative Lesser
-* Comparative Equal
-* Value - The degree, level, quantity or amount. (e.g. it cost a **dollar**).
-* Comparative Standard
 
-|        | by,for    | Degree, Quantity, Amount, Value                |
-|        | in,of     | Wholes, Sets, Collectivities                   |
-|        | from      | Start, Sources, Reasons, Causes                |
-|        | by,via    | Events, States, Deeds, Means, Effects          |
-
-
-* Causative
-  * Nominative - Form
-
-* Comparative
-  * Standard
+Events, Deeds, Means, Effects (by,via)?
+Possession ?
