@@ -49,9 +49,23 @@ Notice the two uses of `dio`. While technically correct, one can see how a sligh
 
 ## Predicate Archetypes
 
-Having a clear understanding of case tags and a theory of archetypal predicates, Logla' has a larger and more refined set of case tags.
+All Predicates deal with state and changes of state. Thus all archetypes are topical translations of the basic factors for describing states and their changes. 
 
-### Nominal
+    State
+
+    Patient  - The medium of change.
+    Origin
+    Destination
+    Route/Method
+    Means/Tool
+
+    Agent
+    Agent-Patient        Agent and patient are the same. (e.g. )
+    Agent-Origin         Agent and origin are the same. (e.g. give)
+    Agent-Destination    Agent and destination are the same. (e.g. take)
+
+
+Having a clear understanding of case tags and a theory of archetypal predicates, Logla' has a larger and more refined set of case tags.
 
 ### Ordinal Archetype
 
@@ -72,6 +86,11 @@ Having a clear understanding of case tags and a theory of archetypal predicates,
 * Reference
 * ? Target
 
+### Qualitative Archetype
+
+* Patient -
+* Quality -
+
 ### Comparative Archetype
 
 * Greater - The greater of the two things being compared. (e.g. **This** weighs more than that.)
@@ -84,6 +103,18 @@ Having a clear understanding of case tags and a theory of archetypal predicates,
 * Patient - One who experiences a state of being.
 * State - A state of being.
 
+### Transference Archetype
+
+* Patient
+* Origin
+* Destination
+
+There a four sub-types of the transference archetype, one for each possible pairing with an agent. The agent may be an additional tag, or the agent may be the same as the patient, origin or destination. These can be referred to as the *Agent Transference Archetype*, the *Agent-Patient Transference Archetype*, the *Agent-Origin Transference Archetype* and the *Agent-Destination Transference Archetype*, respectively.
+
+### Exchange Archetype
+
+The exchange archetype is similar to the transference archetype. It differs only by having a second object (patient) with is transferred back from the destination to the origin. The quintessential example of this is the act of purchasing a product. 
+
 This is not a complete list of archetypes. There are still a wide variety of less common possibilities.
 
 In addition, some tags are universal. They apply as well to any, or almost any, archetype. For example, the Result tag is useful in nearly any context. These tags are thus left out of the archetype listing as they are inconsequential to their distinction.
@@ -94,8 +125,12 @@ In addition, some tags are universal. They apply as well to any, or almost any, 
 1. Agent - (e.g. **He** does.)
 2. Agent + Origin - (e.g. **He** gives.)
 3. Agent + Destination - (**He** takes.)
+
 4. Object - (e.g. He gives **it** to me.)
+
+7. Origin (e.g. He came from the **store**.)
 5. Destination - (e.g. He gives it to **me**.)
+
 6. Location - Place at which (He stayed **here**.)
 7. Location + Origin (e.g. He came from the **store**.)
 8. Location + Destination (e.g. He went **home**.)
