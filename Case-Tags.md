@@ -47,118 +47,100 @@ On the other hand, perhaps there is an opportunity here to solve the following i
 
 Notice the two uses of `dio`. While technically correct, one can see how a slight mishearing could lead one to think `mi kam-cu dio ti` -- I was coming here. If there were perhaps some additional dimension applicable to end-tags, e.g. `dia` and `diu` as meaningful variants of `dio`, then this (albeit minor) issue would be moot as would the issue of a such a limited set of case tags. That's kind of putting the cart before the horse, but it's worth consideration.
 
-## Predicate Archetypes
 
-All Predicates deal with state and changes of state. Thus all archetypes are topical translations of the basic factors for describing states and their changes. 
+## Case Tags
 
-    State
+Logla Prime's case tags are derived bottom-up from [[Predicate Archetypes]], rather then a theoretical top-down approach.
 
-    Patient  - The medium of change.
-    Origin
-    Destination
-    Route/Method
-    Means/Tool
-
-    Agent
-    Agent-Patient        Agent and patient are the same. (e.g. )
-    Agent-Origin         Agent and origin are the same. (e.g. give)
-    Agent-Destination    Agent and destination are the same. (e.g. take)
-
-
-Having a clear understanding of case tags and a theory of archetypal predicates, Logla' has a larger and more refined set of case tags.
-
-### Ordinal Archetype
-
-| Logla' | Loglan | Lojban  | Meaning                                   |
-|--------|--------|---------|-------------------------------------------|
-|        |        | fa      | 1st Slot                                  |
-|        |        | fe (se) | 2nd Slot                                  |
-|        |        | fi (te) | 3rd Slot                                  |
-|        |        | fo (ve) | 4th Slot                                  |
-|        |        | fu (xe) | 5th Slot                                  |
-
-### Identity Archetype
-
-* Identity - There is only one identity tag, use any number of times to identity two distinctly named things as one and the same.
-
-### Similarity Archetype
-
-* Reference
-* ? Target
-
-### Qualitative Archetype
-
-* Patient -
-* Quality -
-
-### Comparative Archetype
-
-* Greater - The greater of the two things being compared. (e.g. **This** weighs more than that.)
-* Lesser - The lesser of the two things being compared. (e.g. This weighs more than **that**.)
-* Value - The relative value of the comparison. (e.g. He is taller by **two feet**.)
-* Standard - The standard or reference frame by which a comparison is made.
-
-### Patient-State Archetype
-
-* Patient - One who experiences a state of being.
-* State - A state of being.
-
-### Transference Archetype
-
-* Patient
-* Origin
-* Destination
-
-There a four sub-types of the transference archetype, one for each possible pairing with an agent. The agent may be an additional tag, or the agent may be the same as the patient, origin or destination. These can be referred to as the *Agent Transference Archetype*, the *Agent-Patient Transference Archetype*, the *Agent-Origin Transference Archetype* and the *Agent-Destination Transference Archetype*, respectively.
-
-### Exchange Archetype
-
-The exchange archetype is similar to the transference archetype. It differs only by having a second object (patient) with is transferred back from the destination to the origin. The quintessential example of this is the act of purchasing a product. 
-
-This is not a complete list of archetypes. There are still a wide variety of less common possibilities.
-
-In addition, some tags are universal. They apply as well to any, or almost any, archetype. For example, the Result tag is useful in nearly any context. These tags are thus left out of the archetype listing as they are inconsequential to their distinction.
+| Logla' | Term                |
+|--------|---------------------|
+|        | Identity            |
+|        | Origin              |
+|        | Destination         |
+|        | Patient             |
+|        | Agent               |
+|        | Agent + Patient     |
+|        | Agent + Origin      |
+|        | Agent + Destination |
+|        |                     |
 
 
-## List of Tags
+* **Nominal** Simple reference by name. If no other tag seems to fit, this is probably the tag you want. (e.g. The **cat** is calico.)
 
-1. Agent - (e.g. **He** does.)
-2. Agent + Origin - (e.g. **He** gives.)
-3. Agent + Destination - (**He** takes.)
+* **Agent** The causal agent of an action. (e.g. **He** does.)
 
-4. Object - (e.g. He gives **it** to me.)
+* **Agent + Patient** The causal agent that is also the patient. (e.g. **He** jumps.)
 
-7. Origin (e.g. He came from the **store**.)
-5. Destination - (e.g. He gives it to **me**.)
+* **Agent + Origin** The causal agent that is also the origin. e.g. **He** gives.
 
-6. Location - Place at which (He stayed **here**.)
-7. Location + Origin (e.g. He came from the **store**.)
-8. Location + Destination (e.g. He went **home**.)
-9. Time - (e.g. We ate **early**.)
-10. Time + Origin - (e.g. We begin in the **morning**.)
-11. Time + Destination - (e.g. He arrived a **dawn**.)
-12. Route - (e.g. He traveled via the **road**.)
-13. Instrument - (e.g. He hit it with his **hand**.)
-14. Method - (e.g. He fixed it with the **instructions**.)
-15. Circumstance - (e.g. He did it because of the **heat**.)
-16. Result - (e.g. He molded it into a **house**.)
-17. Purpose - (e.g. He did it to **win**.)
-18. Composition - Material cause or property (e.g. He made it of **wood**.)
-19. Comparative Greater - (e.g. **This** weighs more than that.)
-20. Comparative Lesser - (e.g. This weighs more than **that**.)
-21. Comparative Equality Reference - (e.g. Dogs are similar to **wolves**.)
-22. Comparative Equality Target - (e.g. **Dogs** are similar to wolves.)
-23. Comparative Standard -
-24. Value - The degree, level, quantity or amount. (e.g. It costs a **dollar**).
-25. Patient - (e.g. **I** feel great.)
-26. State - (e.g. I feel **great**.)
-27. Whole - (e.g. The cub belongs to that **pride**.)
-28. Part - (e.g. The **cub** belongs to that pride.)
-29. Form - (e.g. It appeared **spherical**.)
-30. Manner - (e.g. He ran **hard**.)
+* **Agent + Destination** The causal agent that is also the destination. (**He** takes.)
 
-Events, Deeds, Means, Effects (by,via)?
-Possession ?
+* **Patient** The medium of change. (e.g. He gives **it** to me.)
+
+* **Origin** The source of the patient. (e.g. He came from the **store**.)
+
+* **Destination** The destination (e.g. He gives it to **me**.)
+
+* **Identity** Symmetrical identity, can be used multiple times in a single predication. (**He** is the **crook**).
+
+* **Referent** The object of reference in a link, or non-quantitative comparison. (e.g. Dogs are similar to **wolves**.)
+
+* **Target** The target object of a link or non-quantitative comparison. (e.g. **Dogs** are similar to wolves.)
+
+* **Quality** State of being or property. (e.g. I feel **great**.)
+
+* **Greater** The greater of a quantitative comparison. (e.g. **This** weighs more than that.)
+
+* **Lesser**  The lesser of a quantitative comparison. (e.g. This weighs more than **that**.)
+
+* **Standard** The standard of a comparison. (e.g. ?)
+
+* **Quantity** The degree, level, quantity or amount. (e.g. It costs a **dollar**).
+
+* **Whole** (e.g. The cub is a member of the **pride**.)
+
+* **Component** Constituent part of a whole. (e.g. The **cub** is a member of the pride.)
+
+* **Material** Subset of Component but limited to material make-up. (e.g. It is made entirely out of **wood**.)
+
+* **Instrument** (e.g. He hit it with his **hand**.)
+
+* **Method** Similar to instrument but describes a technique or procedure of an action. (e.g. He fixed it with the **instructions**.)
+
+* **Circumstance** (e.g. He did it because of the **heat**.)
+
+* **Result** The actualized consequences or effects of an action. (e.g. He molded it into a **house**.)
+
+* **Purpose** The intended consequences or effects of action. (e.g. He did it to **win**.)
+
+* **Location** Subset of ... limited to space. (He stayed **here**.)
+
+* **Location + Origin** Subset of Origin limited to space. (e.g. He came from the **store**.)
+
+* **Location + Destination** Subset of destination limited to space. (e.g. He went **home**.)
+
+* **Route** (e.g. He traveled via the **road**.)
+
+* **Time** Subset of ... limited to a instance of time. (e.g. We  **early**.)
+
+* **Time + Origin** Subset of origin limited to time (e.g. We begin in the **morning**.)
+
+* **Time + Destination** Subset of destination limited to time. (e.g. He arrived a **dawn**.)
+
+* **Form** - Form, type or classification. (e.g. File it under **unicorns**.)
+
+* **Manner** (*u.a.*) Similar to method, but ... (e.g. He ran **hard**.)
+
+* **Possessor** (e.g. **He** owns the **car**.)
+
+* **Possession** (e.g. He owns the **car**.)
+
+* **Action** Subclass of Nominal limited to an an event or deed. Rarely used, since Nominal usually works.
+
+
+
+
+
 
 
 ## New Grammar
