@@ -53,17 +53,30 @@ Notice the two uses of `dio`. While technically correct, one can see how a sligh
 
 Logla Prime's case tags are derived bottom-up from [[Predicate Archetypes]], rather then a theoretical top-down approach.
 
-| Logla' | Term                |
-|--------|---------------------|
-|        | Identity            |
-|        | Origin              |
-|        | Destination         |
-|        | Patient             |
-|        | Agent               |
-|        | Agent + Patient     |
-|        | Agent + Origin      |
-|        | Agent + Destination |
-|        |                     |
+(Note: The words presently given for each term are primarily from Lojban. They will change!)
+
+| Logla'  | Term                    |
+|---------|-------------------------|
+|         | Identity                |
+|         | Origin                  |
+|         | Destination             |
+| va'u    | Patient                 |
+| ri'a    | Agent                   |
+|         | Agent + Patient         |
+|         | Agent + Origin          |
+|         | Agent + Destination     |
+|         |                         |
+| sepa'u  | Composition             |
+|         |                         |
+| sema'e  | Material Composition    |
+| sepi'o  | Instrument              |
+|         | Purpose, Goal           |
+|         | Circumstance            |
+| ja'e    | Result                  |
+| mau     | Greater                                   |
+| me'a    | Lesser                                    |
+| sedu'i  | Equal                                     |
+
 
 
 * **Nominal** Simple reference by name. If no other tag seems to fit, this is probably the tag you want. (e.g. The **cat** is calico.)
@@ -187,85 +200,68 @@ Note that if a word has a `-` before or after it is intended to be used as a pre
 
 ### Existential
 
-| Logla' | Loglan | Lojban | Meaning                                   |
-|--------|--------|--------|-------------------------------------------|
-|        |        |        | Identity                                  |
-|        |        |        | Same, Alike                               |
-|        |        |        | Nature, Essence  (e.g. childhood)         |
-|        |        |        | Spirit                                    |
+### Agent Modifiers
 
-### Casual
-
-| Logla' | Loglan | Lojban | Meaning                                   |
-|--------|--------|--------|-------------------------------------------|
-|        |        | ri'a   | Agent                                     |
-|        |        | gau    | - Intentional Agent, Doer                 | 
-|        |        |        | - Indirect Agent, Instigator              |
-|        |        |        | - Incidental Agent                        | 
-|        |        |        | Patient                                   |
-|        |        | va'u   | Recipient                                 |
-|        |        |        | - Incidental Recipient, Beneficiary       |
-|        |        |        | Agent = Patient, Reflexive Agent          |
-|        |        |        |                                           |
-|        |        | sema'e | Material Composition                      |
-|        |        | sepa'u | Part                                      |
-|        |        | sepi'o | Means, Tool , Instrument                  |
-|        |        | ki'u   | Purpose, Goal                             |
-|        |        |        | Circumstance                              |
-|        |        | ja'e   | Result                                    |
+| Logla' | Meaning                                     |
+|--------|---------------------------------------------|
+| gau    | Intentional               |
+|        | Indirect (Instigator)     |
+|        | Incidental/Unintentional  |
 
 ### Spacial Modifiers
 
-If use alone, they imply a Locative Tag.
+Spacial modifiers can be used on any *locative* case. They can also be
+used alone, in which case they imply *nominal locative*. 
 
-| Logla' | Loglan | Lojban | Meaning                                   |
-|--------|--------|--------|-------------------------------------------|
-|        |        | ga'u   | Above                                     |
-|        |        | ni'a   | Below                                     | 
-|        |        | ca'u   | Front, Bow                                |
-|        |        |        | Behind, Aft                               |
-|        |        | zu'a   | Left, Starboard                           |
-|        |        | ri'u   | Right, Portside                           |
-|        |        | ne'i   | Inside, Within                            |
-|        |        |        | Outside                                   |
-|        |        |        | Contact, Touching                         |
-|        |        |        | Near                                      |
-|        |        |        | Within Range                              |
-|        |        |        | Out of Range                              |
-|        |        | be'a   | North                                     |
-|        |        |        | West                                      |
-|        |        |        | East                                      |
-|        |        |        | South                                     |
+| Logla' | Meaning                                   |
+|--------|-------------------------------------------|
+| ga'u   | Above                                     |
+| ni'a   | Below                                     | 
+| ca'u   | Front, Bow                                |
+|        | Behind, Aft                               |
+| zu'a   | Left, Starboard                           |
+| ri'u   | Right, Portside                           |
+| ne'i   | Inside, Within                            |
+|        | Outside                                   |
+|        | In Contact, Touching                      |
+|        | Near                                      |
+|        | Within Range                              |
+|        | Out of Range                              |
+| be'a   | North                                     |
+|        | West                                      |
+|        | East                                      |
+|        | South                                     |
 
 ### Temporal Modifiers
 
-| Logla' | Loglan | Lojban     | Meaning                                   |
-|--------|--------|------------|-------------------------------------------|
-|        |        | pu         | Before                                    |
-|        |        | ba         | After                                     |
+| Logla' | Meaning                                   |
+|--------|-------------------------------------------|
+| pu     | Before                                    |
+| ba     | After                                     |
 
-### 
+### Degree Modifiers
 
-Lojban has separate modifiers for space vs time.
+Degree modifiers apply to other modifiers.
 
-|        |        |         | Touching                                  |
-|        |        | -vi,-zi | Near                                      |
-|        |        | -va,-za | Midway                                    |
-|        |        | -vu,-zu | Far                                       |
+| Logla'    | Meaning                      |
+|-----------|------------------------------|
+|           | Infinitesimal, Touching      |
+| -vi, -zi  | Small, Near                  |
+| -va, -za  | Medium, Midway               |
+| -vu, -zu  | Large, Far                   |
+|           | Vast, Unreachable            |
+|           | Least, Worst                 |
+|           | Most, Best                   |
 
-### Quantitative
 
-| Logla' | Loglan | Lojban | Meaning                                   |
-|--------|--------|--------|-------------------------------------------|
-|        |        | mau    | Greater                                   |
-|        |        | me'a   | Lesser                                    |
-|        |        | sedu'i | Equal                                     |
 
-### Other
+## Common Lujvo Roots
 
 | Logla' | Loglan | Lojban | Meaning                                   |
 |--------|--------|--------|-------------------------------------------|
 |        | pua    |        | Word, Grammatical term                    |
-|        |        |        |                                           |
+|        |        |        | Nature, Essence  (e.g. childhood)         |
+|        |        |        | Spirit                                    |
+
 
 
