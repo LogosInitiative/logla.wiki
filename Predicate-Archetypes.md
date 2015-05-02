@@ -67,3 +67,7 @@ There a four sub-types of the transference archetype, one for each possible pair
 The exchange archetype is similar to the transference archetype. It differs only by having a second object (patient) with is transferred back from the destination to the origin. The quintessential example of this is the act of purchasing a product. 
 
 This is not a complete list of archetypes. There are still a wide variety of less common possibilities.
+
+
+In addition, some tags are universal. They apply as well to any, or almost any, archetype. For example, the Result tag is useful in nearly any context. These tags are thus left out of the archetype listing as they are inconsequential to their distinction.
+
