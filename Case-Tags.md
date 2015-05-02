@@ -8,7 +8,8 @@ In addition to a word's specific archetype, all words share a common *ordinal* a
 
 Natural languages typically use prepositions as case tags and tend to lump multiple cases into the connotations of the same words. Words like the English "by" can have many different connotations dependent wholly on context.
 
-Case tags are very similar to types in programming language. ...
+Case tags are very similar to types in programming language. When a predicate is defined, it's arguments are given a *type interface*, specifying which cases are allowed in a given slot.
+
 
 ## Loglan's Optional Case Tags
 
@@ -28,7 +29,7 @@ Loglan has a set of case tags, largely patterned after natural language.
 |        | sau    |        | from     | Start, Sources, Origins, Reasons, Causes       |
 |        | veu    |        | by,via   | Events, States, Deeds, Means, Routes, Effects  |
 
-Even with such a small set, or perhaps because it is such a small set, there is significant debate as to which tags are appropriate for which arguments.
+Even with such a small set, or rather, because it is such a small set, debates still arise as to which tags are appropriate for which arguments. Logla' seeks to remedy this by providing a large and more refined set of cases. Logla avoids tag *overload*, placing similar but distinct cases under one label.
 
 ### Lojban's Modal Tags
 
