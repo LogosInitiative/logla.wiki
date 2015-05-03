@@ -1,17 +1,18 @@
 ## What are Case Tags?
 
-Case Tags are structure words that name the argument slots of predicates. By giving the argument slots these  *tags*, they can be referenced without dependence on their ordinal positions. Tag names are not unique to each predicate (such a scheme would defeat the purpose). Rather, predicates draw from a common pool of tags and assign them according to similarity of role. These roles are the cases, hence the term *case tag*.
+Case Tags are words that name the argument slots of predicates. By giving the argument slots these *tags*, they can be referenced without dependence on their ordinal positions. Tags are the vocalic forms of root words and thus can vary greatly to garner any necessary meaning. But if all tags were so unique it would largely defeat their usefulness. Rather, predicates typically draw from a common pool tags and assign them according to similarity of role. These roles are the cases, hence the term *case tag*.
 
-Taking into account all the possible combinations of tags, predicates can be grouped according to the tags they support. Each group represents an *archetypal predicate*. All predicates belong to an archetype. If you know the archetype of a word than you also know its case tags. (But not necessarily the order of those tags!)
+Predicates can be grouped according to the tags they support. Each group represents an *archetypal predicate*. All predicates belong to an archetype. If you know the archetype of a word than you also know its case tags. (But not necessarily the order of those tags!)
 
-In addition to a word's specific archetype, all words share a common *ordinal* archetype. This archetype simply assigns a number to the most significant arguments of a predicate. In Lojban these are named `fa fe fi fo fu`.
+In addition to a word's specific archetype, all words share a common pseudo-archetype, called the *ordinal archetype*. This archetype simply assigns a number to the arguments of a predicate. In Lojban these are named `fa fe fi fo fu`.
 
-Natural languages typically use prepositions as case tags and tend to lump multiple cases into the connotations of the same words. Words like the English "by" can have many different connotations dependent wholly on context.
+Natural languages typically use prepositions as case tags and tend to lump multiple cases into the connotations of the same words. Words like the English "by" can have many different meanings dependent wholly on context -- "created *by* me", "worked *by* the book", "came *by* the thousands", etc.
 
-Case tags are very similar to types in programming language. When a predicate is defined, it's arguments are given a *type interface*, specifying which cases are allowed in a given slot.
+Case tags are similar to *types* in programming languages. When a predicate is defined, it's arguments are said to have a *type interface*, specifying which cases are allowed in a given slot.
 
+## An Excursion into Prior Art
 
-## Loglan's Optional Case Tags
+### Loglan's Optional Case Tags
 
 Loglan has a set of case tags, largely patterned after natural language.
 
@@ -48,8 +49,25 @@ On the other hand, perhaps there is an opportunity here to solve the following i
 
 Notice the two uses of `dio`. While technically correct, one can see how a slight mishearing could lead one to think `mi kam-cu dio ti` -- I was coming here. If there were perhaps some additional dimension applicable to end-tags, e.g. `dia` and `diu` as meaningful variants of `dio`, then this (albeit minor) issue would be moot as would the issue of a such a limited set of case tags. That's kind of putting the cart before the horse, but it's worth consideration.
 
+## Derivation of Tags from Roots
 
-## Case Tags
+**NOTE: How this works is still to be determined. See [[Vocalic Forms]] for review of possibilities.**
+
+Unlike Loglan or Lojban, the djifoa/rafsi serve more purposes than components of lujvo/ ...
+
+Any root can be transformed into it's *vocalic form* through a simple formula, `CVC -> CV'V`. There are of course too few `'V` forms to have a one-to-one correspondence with every consonant. This turns out not to be as problematic as it might first appear because of the similarity of certain constants which tend to steer the root words themselves away from these overlaps. The follow translation table should make this clear.
+
+| Consonant  | Vocalic Transform |
+|------------|-------------------|
+| b,p,m      | 'o                |
+| t,d,n      | 'e                |
+| k,g,x,r    | 'a                |
+| f,v        | 'u                |
+| s,z,c,j,l  | 'i                |
+
+In addition, common tags, because they are common, are given an abbreviated form of just `CV`, dropping the ending `'V`. This frees up the `CV'V` to be uniquely used by any other root that fits the derivation. In the end there are actually very few overlaps, and these overlaps are acceptable *etymology*.
+
+## Common Case Tags
 
 Logla Prime's case tags are derived bottom-up from [[Predicate Archetypes]], rather then a theoretical top-down approach.
 
