@@ -51,11 +51,21 @@ Notice the two uses of `dio`. While technically correct, one can see how a sligh
 
 ## Derivation of Tags from Roots
 
-**NOTE: How this works is still to be determined. See [[Vocalic Forms]] for review of possibilities.**
+**NOTE: How this works is still to be determined. See [[Vocalic Forms]] for a review of some of the possibilities. The following presents the simplest of them.**
 
-Unlike Loglan or Lojban, the djifoa/rafsi serve more purposes than components of lujvo/ ...
+Unlike Loglan or Lojban, the djifoa/rafsi serve more purposes than simply components of lujvo/ , they also can serve as the basis of case tags. 
 
-Any root can be transformed into it's *vocalic form* through a simple formula, `CVC -> CV'V`. There are of course too few `'V` forms to have a one-to-one correspondence with every consonant. This turns out not to be as problematic as it might first appear because of the similarity of certain constants which tend to steer the root words themselves away from these overlaps. The follow translation table should make this clear.
+Any root can be transformed into it's *vocalic form* through a simple procedure of converting the last constant into a vowel and adding `'`.
+
+    CCV  ->  CV'V (CCV can be used for case endings but not predicate tags) 
+    CVC  ->  CV'V
+
+If the CVC or CVC/CCVC root proposal is adopted (see [[]]) then,
+
+    CVC  ->  CV'V or CCV (if diphthong is permissible)
+    CCVC ->  CCV'V
+
+There are of course too few `CV'V` forms to have a one-to-one correspondence with every consonant. This turns out not to be as problematic as it might first appear because of the similarity of certain constants which tend to steer the root words themselves away from these overlaps. The following translation table should make this clear.
 
 | Consonant  | Vocalic Transform |
 |------------|-------------------|
@@ -65,13 +75,15 @@ Any root can be transformed into it's *vocalic form* through a simple formula, `
 | f,v        | 'u                |
 | s,z,c,j,l  | 'i                |
 
-In addition, common tags, because they are common, are given an abbreviated form of just `CV`, dropping the ending `'V`. This frees up the `CV'V` to be uniquely used by any other root that fits the derivation. In the end there are actually very few overlaps, and these overlaps are acceptable *etymology*.
+On average, each root shares a vocalic form with about three other roots.
+
+In addition, common tags, because they are common, are given an abbreviated form of just `CV`, dropping the ending `'V`. This frees up the `CV'V` to be more uniquely associate with the other roots that fit the derivation. Because common case tags are used far more often than not, in the end, there are actually very few overlaps of any significance, and these can simply be noted as part of words *etymology*.
 
 ## Common Case Tags
 
-Logla Prime's case tags are derived bottom-up from [[Predicate Archetypes]], rather then a theoretical top-down approach.
+Logla Prime's case tags are derived bottom-up from usage rather then all forced into a theoretical top-down schema. Technically a predicate could have case tags no other predicate shares. However in practice it is much more useful if there are common tags for similar roles. These *common tags* are determined by looking for similar argument patterns between predicates and establishing [[Predicate Archetypes]].
 
-(Note: The words presently given for each term are primarily from Lojban. They will change!)
+(Note: The words presently given for each term are primarily from Lojban. That will change!)
 
 | Logla'  | Term                    |
 |---------|-------------------------|
