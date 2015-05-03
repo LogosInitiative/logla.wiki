@@ -35,5 +35,5 @@ For ease of understanding we can organize such a definition into a table.
 | using limbs    |  x7  |  y3  |
 | with gait      |  x8  |  y4  |
 
-I had always wondered how well Loglan/Lojban would fair without connotations. I thought it might be too much of a handicap. But now it can have it's own kind of connotations, one that would expand the capability of the vocabulary an order of magnitude.
+I had always wondered how well Loglan/Lojban would fair without connotations. I thought it might be too much of a handicap. But now it can have it's own kind of connotations, one that would expand the capability of the vocabulary an order of magnitude. Now *that* is pretty neat.
 
