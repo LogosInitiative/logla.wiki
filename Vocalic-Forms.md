@@ -2,7 +2,7 @@ Any root can be transformed into it's *vocalic form* through a simple formula ..
 
 How this is done exactly is still being worked out. The following lists some of the possibilities. They each have two modes -- If the roots of the language (rafsi/djifoa) remain CVC and CCV forms, on one hand, and if they become `CVC`, or `CVC` and `CCVC`, on the other.
 
-
+Common tags, because they are common, are given an abbreviated forms of just `CV`. This can free up other forms to be (more) uniquely used by any other root that fits the derivation. Since common tags are far-and-away the ones predominantly used, there are actually very few overlaps that arise. These few overlaps can be simply be noted under *etymology*.
 
 ## Contingency 1
 
@@ -52,6 +52,8 @@ This option uses diphthongs `ai ei oi au`.
 | l          | 'au            |
 
 ## Contingency 3
+
+This option only works if CuV and CiV are acceptable forms for structure words (cmavo).
 
     CCV  ->  CCV
     CVC  ->  CuV, CiV, CV'V
@@ -107,9 +109,5 @@ The table would be something like:
 | r          | ia             |
 | l          | ie             |
 
-This option might also allow abbreviated forms of CuV and CiV, but since there is almost no overlap it doesn't matter -- it's just a concision benefit.
-
-## Commonality
-
-In addition, common tags, because they are common, are given an abbreviated form of just `CV`, dropping the ending `'V`. This frees up the `CV'V` to be uniquely used by any other root that fits the derivation. In the end there are actually very few overlaps, and these overlaps are acceptable *etymology*.
+This option could also allow abbreviated forms of CuV and CiV, if allowed as cmavo, but since there is almost no overlap it doesn't matter -- it's just a concision benefit.
 
