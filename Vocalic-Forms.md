@@ -61,7 +61,7 @@ or
     CVC  ->  CuV,  CiV,  CV'V
     CCVV ->  CCuV, CCiV, CCV'V
 
-Forms `CuC` and `CiC` could translate to CuV and CiV diphthongs, however this option could make the formula more complicated:
+Forms `CuC` and `CiC` could translate to CuV and CiV diphthongs. However this option would make the formula table more complicated.
 
     CVC -> CCV if legal cluster (~48 out of 189 possible)
     CVC -> CV'V otherwise
@@ -74,11 +74,13 @@ Forms `CuC` and `CiC` could translate to CuV and CiV diphthongs, however this op
     CeC   Ce'V (for 5, but the others?)
     CoC   Co'V (for 5, but the others?)
 
+Fifteen entries still lack transformations.
+
 ## Contingency 5 (Either Root Form)
 
 Open cmavo up to CVuV and CViV forms and make use of those. This would allow for nearly one-to-one correspondence.
 
-    CVC  ->  CV'v,  CVuV,  CViV
+    CVC  -> CV'V,  CVuV,  CViV
     CCV  -> CCV
 
 or
@@ -105,6 +107,7 @@ The table would be something like:
 | r          | ia             |
 | l          | ie             |
 
+This option might also allow abbreviated forms of CuV and CiV, but since there is almost no overlap it doesn't matter -- it's just a concision benefit.
 
 ## Commonality
 
