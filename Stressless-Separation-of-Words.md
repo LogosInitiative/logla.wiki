@@ -2,18 +2,33 @@ What would it take to eliminating the need for stress to separate words? Conside
 
     CCVCVCCVCCVCV
 
-How does one separate this into words? Without indication of stress it is ambiguous. It could parse in wither of three ways:
+How does one separate this into words? Without indication of stress it is ambiguous. It could parse in any of three ways:
 
     CCV,CVC,CV CCV,CV
     CCV,CV CCV,CCV,CV
     CCV,CVC,CVC,CV CV
 
-I had mistakenly believed that Loglan/Lojban's basic word forms could always be discerned without stress. And I thought that was the genius of JCB's design. I thought stress only become a factor later in the history of the language when more complex forms were allowed, such as fe'ivla. I really missed the mark on that. In fact, in retrospect I think I realized this once before but had forgotten. So what was the point of the gismu pattern if stress is real factor at play? I would seem the only reason is to make lujvo out of gismu and still recognize the component syllables, while the stress moves to the penultimate syllable to distinguish word. Okay, it is still somewhat ingenuous, but not as much as I had first thought.
+I had mistakenly believed that Loglan/Lojban's basic word forms could always be discerned without stress, and  that was the genius of JCB's design. I assumed stress only become a factor when handling complex words such as fe'ivla. I really missed the mark on that. In fact, in retrospect I think I realized this once before but had forgotten. So what was the point of the gismu pattern if stress is the real factor at play? I would seem the only reason is to make lujvo out of gismu and still recognize the component syllables, while the stress moves to the penultimate syllable to distinguish word. Okay, it is still somewhat ingenuous, but not as much as I had first thought.
 
-The only obvious way to change this is allow only CVCCV or CCVCV forms, but not both. Since the former offers substantially more possibilities, it is the obvious choice. Is it too much to ask? Let's look at the math.
+The only *obvious* way to change this is allow only CVCCV or CCVCV forms, but not both. Since the former offers substantially more possibilities, it is clear choice. Is it too much to ask? Let's look at the math.
 
-The CVCCV form can technically have 17x5x17x17x5, or 122,825 possibilities. That is a lot, but it not correct, because in practice the final vowel is never used to distinguish two words. Moreover, to improve intelligibility the middle consonants never distinguish two words if they differ only on voice or similar sibilants. So for instance, we can be fairly certain there will not be both a `kislo` and a `kizlo`. I am not exactly sure how to formulate that, but roughly it will be around 17x5x8x17, or 14,450. Still a good number of words for a base vocabulary.
+The CVCCV form can technically have 17x5x17x17x5, or 122,825 raw possibilities. That is a lot, but it not correct, because in practice the final vowel is never used to distinguish two words. Moreover, to improve intelligibility the middle consonants never (or almost never) distinguish two root words if they differ only on voice or sibilant. So for instance, we can be fairly certain there will not be both a `kislo` and a `kizlo`. I am not exactly sure how to calculate the number precisely, but it should give roughly 17x5x8x17, or 14,450 possible root words. Still quite a good number for a base vocabulary.
 
-The CCVCV form must obey initial constant cluster rules, of which there are 48 possibilities. So the math for this is quite simple, 48x5x17, or 4,080 (again, the final vowel doesn't factor in). That is less than a third of the CVCCV form. While still a fair amount, it could be omitted without substantially undermining the available number of basic words. Rather the available number, I expect words starting with a constant cluster will be missed more for subjective reasons.
+The CCVCV form must obey initial constant cluster rules, of which there are 48 possibilities. So the math for this is quite simple, 48x5x17, or 4,080 (again, the final vowel doesn't factor in). That is less than a third of the CVCCV form. While still a fair amount, this form could be omitted without substantially undermining the available number of basic words. I suspect words starting with a constant clusters would be missed more for subjective reasons, than for the additional number root words it provides.
 
-For Loglan/Lojban this is a doable. Although it might have a more constricting effect on fe'ivla which have a more liberal morphology -- that's another aspect that would require consideration. For Logla' however the idea isn't necessarily so applicable. Logla' roots are three letters `CVC` or `CCV`. That it just under a thousand words. With such a limited number, loosing over 200 of them is much more significant. 
+So, for Loglan/Lojban, it is doable. Although it might have some constricting effects on fe'ivla, which have a more liberal morphology. That's another aspect that would require consideration. For Logla' however the idea isn't necessarily so applicable. Logla' roots are three letters `CVC` or `CCV`, with some restriction of the final constant of the `CVC` form. The numbers come in at 850 (17x5x10) and 240 (48x5) respectively. That it just over a thousand words. With such a limited number, loosing 240 of them is much more significant. Having only 850 root words is not the end of the world. It's just very tight -- tighter than we may be comfortable accepting. It would mean that the root words would have to be extremely well selected and refined. No room for anything extraneous!
+
+If I have made any miscalculations, there turns out to be another less obvious solution, that doesn't require anything inordinately radical. It require only that some additional restrictions be placed on the root forms and that the `CCV` form be replace with `CCVC`. The changes are as follows:
+
+1. No word can start with `l` or `r`. This includes the small `CV` words (cmavo).
+2. No root (rafsi/djifoa) can end in a sibilant.
+3. No root can end in an unvoiced constant.
+4. Double constants are either germinated or separated by an `I` vowel sound.
+5. The voice of voice/unvoiced pairs are controlled by the leading consonant (or vice-versa).
+6. `tc`, `dj`, `ts` and `dz` are removed from the set of permissible initial consonants.
+
+Note that #3 can be the other way around -- excluding the equivalent voiced constants. That might be better, but it is less concise to state because m, n, l and r are all still allowed.
+
+For #4, there are other methods to distinguish double consonants, such as aspiration or pharyngealization, but the two cited seem the simplest and more obvious.
+
+These new rules might seem like some pretty tight restrictions, but something rather amazing happens when we adopt them. First the combined set of `CVC` and `CCVC` forms are 600 (15*5*8) and 1,760 (44*5*8), for a total of 2,360 possible roots. That's a much more liberating set of root words with which to work! Moreover, because of the rules we, do not have to worry much about avoiding roots that are too similar. That's a built in feature. But best of all, it allows small words (cmavo) to be `CCV` form! So even though we lose `l` and `r`, and thus a whole ten `CV` words, we gain 220 new possibilities in return!
