@@ -187,9 +187,31 @@ Logla Prime's case tags are derived bottom-up from usage rather then all forced 
 
 Simple formula
 
-    rafsi/djifoa + case-tag = gismu
+    rafsi/djifoa + case-tag = "gismu"
+
+This process is called nominalization. A root cannot be used until it is nominalized. (There a few places where it might possible, but for consitancy it might better to make it altogether illegal.) The essential effect of nominalization is to reduce a predicate to a one argument nominal form.
+
+Besides relational predicates (predicts with more than one argument) the Logla vocabulary can have *free nominals*. Free nominals are non-relational predicates (having only one argument) whose case is not tied to the meaning of the root. Lets look at an example.
+
+  rut - x1 (na) is a fruit of species x2 (ju'e)
+  ric - x1 (na) is a tree of species x2 (ju'e)
+
+  rutri'i = fruit tree
+
+Notice that ri'i is the vocalic translation of ric, but ri'i is not a case of rut -- only `na` and `ju'e` are. So this word is a free nominal and cannot be used as a predicate other than to say "X is a fruit tree".
 
 Since case tags derive from root words, a speaker can be redundant by using a root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla' let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
+
+Since the small words and case tags share the same morphology, namely CV and CV'V, they must adhere to strict set of grammar rules so they are never mistaken for one another.
+
+As case-endings, the case-tags are fairly easy to recognize. They always follow a `CVC` or `CCVC` form.
+
+As predicate place tags, the case-tags must immediately follow the a clause dividing structure word. But they are optional (without them the order of clauses specify case). This can make the tags a little more difficult to immediately identify. But since any predicate only has a finite number of cases, knowing the predicate make's it much easier to identify them. (Note, `le` will probably have to change, but we leave it for now.)
+
+    mi kamcu le fe rutri'i le fa zdani mi
+    I come from the fruit tree to my home.
+
+Notice the use of `fe` and `fa`. These are the ordinal case tags, and we have used them in this example to switch the normal places of "to" and "from". Notice also that they fall right after `le`, the structure word that serves to break the sentence into clauses. (Also, notice that `mi` comes after `zdani`. This is because in Logla, unlike Lojban and Loglan, modifiers run to the right, the to the left.)
 
 
 I have been trying to work out a modified grammar that works in case tags, both in identifying the arguments of the selbri and the internal positions of the sumti. It is not proving easy.
