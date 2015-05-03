@@ -1,0 +1,112 @@
+Any root can be transformed into it's *vocalic form* through a simple formula ...
+
+How this is done exactly is still being worked out. The following lists some of the possibilities. They each have two modes -- If the roots of the language (rafsi/djifoa) remain CVC and CCV forms, on one hand, and if they become `CVC`, or `CVC` and `CCVC`, on the other.
+
+
+
+## Contingency 1
+
+The basic formula is:
+
+    CCV  ->  CCV
+    CVC  ->  CV'V
+
+or
+
+    CVC  ->  CV'V
+    CCVC ->  CCV'V
+
+There are of course too few `'V` forms to have a one-to-one correspondence with every consonant. This turns out not to be as problematic as it might first appear because of the similarity of certain constants which tend to steer the root words themselves away from these overlaps. The follow translation table should make this clear.
+
+|            |                |
+|------------|----------------|
+| b,p,m      | 'o             |
+| t,d,n      | 'e             |
+| k,g,x,r    | 'a             |
+| f,v        | 'u             |
+| s,z,c,j,l  | 'i             |
+
+
+## Contingency 2
+
+    CCV  ->  CCV
+    CVC  ->  CV'V, CV'VV
+
+or
+
+    CVC  ->  CV'V, CV'VV
+    CCVV ->  CCV'V, CCV'VV
+
+This option uses diphthongs `ai ei oi au`.
+
+|            |                |
+|------------|----------------|
+| b,p        | 'o             |
+| t,d        | 'e             |
+| k,g,x      | 'a             |
+| f,v        | 'u             |
+| s,z,c,j    | 'i             |
+| m          | 'oi            |
+| n          | 'ei            |
+| r          | 'ai            |
+| l          | 'au            |
+
+## Contingency 5 (Either Root Form)
+
+    CCV  ->  CCV
+    CVC  ->  CuV, CiV, CV'V
+
+or
+
+    CVC  ->  CuV,  CiV,  CV'V
+    CCVV ->  CCuV, CCiV, CCV'V
+
+Forms `CuC` and `CiC` could translate to CuV and CiV diphthongs, however this option could make the formula more complicated:
+
+    CVC -> CCV if legal cluster (~48 out of 189 possible)
+    CVC -> CV'V otherwise
+    CCVC -> CCV'V
+    CuC   CuV (for 5 Cs)
+    CuC   Cu'V (for the other 5 Cs)
+    CiC   CiV (for 5 Cs)
+    CiC   Ci'V (for the other 5 Cs)
+    CaC   Ca'V (for 5, but the others?)
+    CeC   Ce'V (for 5, but the others?)
+    CoC   Co'V (for 5, but the others?)
+
+## Contingency 5 (Either Root Form)
+
+Open cmavo up to CVuV and CViV forms and make use of those. This would allow for nearly one-to-one correspondence.
+
+    CVC  ->  CV'v,  CVuV,  CViV
+    CCV  -> CCV
+
+or
+
+    CVC  ->  CV'v,  CVuV,  CViV
+    CCVC ->  CCV'v, CCVuV, CCViV
+
+The table would be something like:
+
+|            |                |
+|------------|----------------|
+| b          | 'o             |
+| p          | uo             |
+| d          | 'e             |
+| t          | ue             |
+| g          | 'a             |
+| k,x        | ua             |
+| v          | 'u             |
+| f          | uu             |
+| z,j        | 'i             |
+| s,c        | ui             |
+| m          | io,iu          |
+| n          | ii             |
+| r          | ia             |
+| l          | ie             |
+
+
+## Commonality
+
+In addition, common tags, because they are common, are given an abbreviated form of just `CV`, dropping the ending `'V`. This frees up the `CV'V` to be uniquely used by any other root that fits the derivation. In the end there are actually very few overlaps, and these overlaps are acceptable *etymology*.
+
