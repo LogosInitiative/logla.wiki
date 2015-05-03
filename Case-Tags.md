@@ -83,17 +83,17 @@ Logla Prime's case tags are derived bottom-up from [[Predicate Archetypes]], rat
 
 * **Agent** The causal agent of an action. (e.g. **He** does.)
 
-* **Agent + Patient** The causal agent that is also the patient. (e.g. **He** jumps.)
-
-* **Agent + Origin** The causal agent that is also the origin. e.g. **He** gives.
-
-* **Agent + Destination** The causal agent that is also the destination. (**He** takes.)
-
 * **Patient** The medium of change. (e.g. He gives **it** to me.)
+
+* **Patient + Agent** The causal agent that is also the patient. (e.g. **He** jumps.)
 
 * **Origin** The source of the patient. (e.g. He came from the **store**.)
 
+* **Origin + Agent** The causal agent that is also the origin. e.g. **He** gives.
+
 * **Destination** The destination (e.g. He gives it to **me**.)
+
+* **Destination + Agent** The causal agent that is also the destination. (**He** takes.)
 
 * **Identity** Symmetrical identity, can be used multiple times in a single predication. (**He** is the **crook**).
 
@@ -153,11 +153,11 @@ Logla Prime's case tags are derived bottom-up from [[Predicate Archetypes]], rat
 
 
 
-
-
-
-
 ## New Grammar
+
+Simple formula
+
+    rafsi/djifoa + case-tag = gismu
 
 Since case tags derive from root words, a speaker can be redundant by using a root and it's derived tag together. For example, in Lojban `gau` is derived from `gasnu`. In Logla' let us assume the root is `gas`, then `gas gau` would be a rather redundant way to say "doer", literally "the doer of doing".
 
