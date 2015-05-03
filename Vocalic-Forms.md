@@ -51,7 +51,7 @@ This option uses diphthongs `ai ei oi au`.
 | r          | 'ai            |
 | l          | 'au            |
 
-## Contingency 5 (Either Root Form)
+## Contingency 3
 
     CCV  ->  CCV
     CVC  ->  CuV, CiV, CV'V
@@ -76,7 +76,7 @@ Forms `CuC` and `CiC` could translate to CuV and CiV diphthongs. However this op
 
 Fifteen entries still lack transformations.
 
-## Contingency 5 (Either Root Form)
+## Contingency 4
 
 Open cmavo up to CVuV and CViV forms and make use of those. This would allow for nearly one-to-one correspondence.
 
