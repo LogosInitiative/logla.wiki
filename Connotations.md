@@ -37,7 +37,7 @@ For ease of understanding we can organize such a definition into a table.
 
 I had always wondered how well Loglan/Lojban would fair without connotations. I thought it might be too much of a handicap. But now it can have it's own kind of connotations, one that would expand the capability of the vocabulary an order of magnitude. Now *that* is pretty neat.
 
-## Expressing Connotations IN New Grammar
+## Expressing Connotations in the New Grammar
 
 To apply this idea to the new grammar, first notice that the predicate of a sentence lacks a case-tag -- naturally since adding one would nominalize it and render it a non-relational "is". This provides the prefect place to attach a connotation "tag".
 
