@@ -37,3 +37,20 @@ For ease of understanding we can organize such a definition into a table.
 
 I had always wondered how well Loglan/Lojban would fair without connotations. I thought it might be too much of a handicap. But now it can have it's own kind of connotations, one that would expand the capability of the vocabulary an order of magnitude. Now *that* is pretty neat.
 
+## Expressing Connotations IN New Grammar
+
+To apply this idea to the new grammar, first notice that the predicate of a sentence lacks a case-tag -- naturally since adding one would nominalize it and render it a non-relational "is". This provides the prefect place to attach a connotation "tag".
+
+The particular words haven't been decided upon, but for an example let's define `ca` to reference the primary connotation and `le` the secondary.
+
+    mi bajca ti
+    I run to here.
+
+    mi bajle ti
+    I run on this-surface-here.
+
+Connotations can also be used in normialized forms with ordinal tags (there's no reason to use them with other tags). In that usage they are *modal*.
+
+    ta bajlefe
+    That is a running-surface.
+ 
