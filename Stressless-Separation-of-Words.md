@@ -55,6 +55,9 @@ The total number of roots allowed by this system is approximately 3,600 (excludi
 
 The big downside this this is loosing `l` to start words, because, you know, "logla"! Also, I am not to found of the `Ci` clusters, but that's not a big deal --I suspect they will be used more sparingly than most. If it wasn't for the `l` issue, this would been a done deal. We could exclude all the `*l` clusters but we would loose some 480 possible words (all the `ClVC` forms in exchange for the `lVC` forms).
 
+Interestingly it may be possible to at least allow `lVz` and `lVj` (or `lVs` and `lVc`) as the only syllables that start with `l` or end with a sibilant. Because, for example, `beklazdem` can't be mistaken for `be klaz zdem` (`klaz` is illegal) or `bek la zdem` (`la` is illegal). And the double constant rule would still apply for `beklazzdem`. Conversely, `lV` could be made legal as long as it never follows a `CVC/CCVC` form. Hmmm... that in that case it could work like `h` (`'`).
+
+
 
 ### Option 2
 
