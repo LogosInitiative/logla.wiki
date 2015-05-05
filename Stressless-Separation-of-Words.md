@@ -24,10 +24,22 @@ If I have made any miscalculations, there turns out to be another less obvious s
 2. No root (rafsi/djifoa) can end in a sibilant.
 3. No root can end in an unvoiced constant.
 4. Double constants are either germinated or separated by an `I` vowel sound.
-5. The voice of voice/unvoiced pairs are controlled by the leading consonant (or vice-versa).
+5. The voice of voice/unvoiced pairs are controlled by the second consonant.
 6. `tc`, `dj`, `ts` and `dz` are removed from the set of permissible initial consonants.
 
-Note that #3 can be the other way around -- excluding the equivalent voiced constants. That might be better, but it is less concise to state because m, n, l and r are all still allowed.
+Instead, maybe this but it has 255 less words.
+
+1. No word can start with `l` or `r`. This includes the small `CV` words (cmavo).
+2. No root (rafsi/djifoa) can end in `s` or `z`.
+3. No root can end in an unvoiced constant.
+4. Double constants are either germinated or separated by an `I` vowel sound.
+5. The voice of voice/unvoiced pairs are controlled by the second consonant.
+6. `ts` and `dz` are removed from the set of permissible initial consonants.
+7. `j*` and `c*` are removed from the set of permissible initial consonants.
+
+**NOTE: I hate loosing the `l` because, you know "logla"!**
+
+Note that #3 can be the other way around -- excluding the equivalent voiced constants. That might be better, but it is less concise to state because m, n, l and r voiced and allowed.
 
 For #4, there are other methods to distinguish double consonants, such as aspiration or pharyngealization, but the two cited seem the simplest and more obvious.
 
