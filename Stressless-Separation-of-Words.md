@@ -27,16 +27,6 @@ If I have made any miscalculations, there turns out to be another less obvious s
 5. The voice of voice/unvoiced pairs are controlled by the second consonant.
 6. `tc`, `dj`, `ts` and `dz` are removed from the set of permissible initial consonants.
 
-Instead, maybe this but it has 255 less words.
-
-1. No word can start with `l` or `r`. This includes the small `CV` words (cmavo).
-2. No root (rafsi/djifoa) can end in `s` or `z`.
-3. No root can end in an unvoiced constant.
-4. Double constants are either germinated or separated by an `I` vowel sound.
-5. The voice of voice/unvoiced pairs are controlled by the second consonant.
-6. `ts` and `dz` are removed from the set of permissible initial consonants.
-7. `j*` and `c*` are removed from the set of permissible initial consonants.
-
 **NOTE: I hate loosing the `l` because, you know "logla"!**
 
 Note that #3 can be the other way around -- excluding the equivalent voiced constants. That might be better, but it is less concise to state because m, n, l and r voiced and allowed.
@@ -44,8 +34,6 @@ Note that #3 can be the other way around -- excluding the equivalent voiced cons
 For #4, there are other methods to distinguish double consonants, such as aspiration or pharyngealization, but the two cited seem the simplest and more obvious.
 
 These new rules might seem like some pretty tight restrictions, but something rather amazing happens when we adopt them. First the combined set of `CVC` and `CCVC` forms are 600 (15*5*8) and 1,760 (44*5*8), for a total of 2,360 possible roots. That's a much more liberating set of root words with which to work! Moreover, because of the rules we, do not have to worry much about avoiding roots that are too similar. That's a built in feature. But best of all, it allows small words (cmavo) to be `CCV` form! So even though we lose `l` and `r`, and thus a whole ten `CV` words, we gain 220 new possibilities in return!
-
-
 
 ## Phonosyntatic Options
 
@@ -65,29 +53,18 @@ For #7, there are other methods to distinguish double consonants, such as aspira
 
 The total number of roots allowed by this system is approximately 3,600 (excluding permissible initial triplets).
 
+The big downside this this is loosing `l` to start words, because, you know, "logla"! Also, I am not to found of the `Ci` clusters, but that's not a big deal --I suspect they will be used more sparingly than most. If it wasn't for the `l` issue, this would been a done deal. We could exclude all the `*l` clusters but we would loose some 480 possible words (all the `ClVC` forms in exchange for the `lVC` forms).
+
+
 ### Option 2
 
-This option is similar to Option 1. The major distinction is that is allows roots to end in `j` (or `c`). But to do so all `c*` and `j*` initial consonants must be eliminated. In exchange `tc` and `dj` are again allowed.
+Instead of making various letters impermissible, just require an `I` sound between them. So, for example, messtem would have to be pronounced `/mesIstem/`.
 
-1. No word can start with `l` or `r`. This includes the small `CV` words (cmavo).
-2. No root (rafsi/djifoa) can end in `s` or `z`.
-3. No root can end in an unvoiced constant.
-4. The voice of voice/unvoiced pairs are controlled by the second consonant.
-5. `ts`, `dz`, `j*` and `c*` are removed from the set of permissible initial consonants.
-6. `Cu` and `Ci` are permissible initial consonant clusters.
-7. Double constants are either germinated or separated by an `I` vowel sound.
+The number of roots this allows is obviously far greater, potentially over 7,000. The downside is that many utterances will be elongated by these additional syllables, about 1 for every 10 syllables spoken.
 
-The total number of roots this allows is approximately 3,240, about 360 less than Option 1.
+Well, I suppose of instead of adding an additional syllable, a neighboring vowel sound could be darkened. However, this would probably require that we reduce the number of vowels to four (or even three), instead of five, because they'd become harder to distinguish.
 
-### Option 3
-
-This option is a more radical than the first two, both of which try to veer as little as possible from the original Loglan/Lojban rules.
-
-Instead of separating structure words from root words by `CV/CCV` vs `CVC/CCVC` patterns, use a single `CVC/CCVC` pattern for all words and distinguish structure words by use of one or two letters. For example words ending in `l` and/or `r`. There are plenty of structure words ending in `l` or `r` -- 80 for each without initial consonant clusters and 380 more with them.
-
-A cool feature of this is the phonetically the syllables can merge and still be distinguished, e.g. `ket tem` can be pronounced `ketem`. However, to support consonant clusters would require almost all the same rules as option 1 and 2.
-
-----
+---
 
 Where `C` is any constant except `r` or `l`.
 
