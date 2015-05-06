@@ -1,0 +1,103 @@
+# Sounds and Letters
+
+## Phonetics
+
+Logla is adaptable to any orthography that can handle is phonosyntic rules. The Latin alphabet is the most commonly used orthography in the world, and the orthography used by English, so it is the system used in this book.
+
+| Latin   | IPA         | English           | Description                      |
+|---------|-------------|-------------------|----------------------------------|
+| a       | `[ɑ]`       | f**a**ther        | open vowel                       |
+| e       | `[ɜ],[I]`   | b**e**t, b**i**t  | mid vowel                        |
+| i       | `[i],[j]`   | f**ee*t, **y**es  | mid semi-vowel                   |
+| o       | `[ɤ]`       | b**oa**t          | closed vowel                     |
+| u       | `[u],[]`    | b**oo**t, **w**in | closed semi-vowel                |
+|         |             |                   |                                  |
+| r       | `[ɻ],[r-R]` | ca**r**, **r**at  | semi-vowel                       |
+|         |             |                   |                                  |
+| '       | `[h],[x]`   |                   |                                  |
+| l       | `[l],[h]`   | **l**amb          | semi-vowel, lateral approximant  |
+|         |             |                   |                                  |
+| k       | `[k]`       | **k**iss          | unvoiced velar stop              |
+| g       | `[g]`       | **g**ame**        | voiced velar stop                |
+| t       | `[t]`       | **t**ime          | unvoiced dental/alveolar stop    |
+| d       | `[d]`       | **d**og           | voiced dental/alveolar stop      |
+| p       | `[p]`       | **p**ig           | unvoiced bilabial stop           |
+| b       | `[b]`       | **b**arn**        | voiced bilabial stop             |
+|         |             |                   |                                  |
+| x       | `[x]`       |                   | unvoiced velar fricative         |
+| c       | `[ʃ]`       | **sh**oe          | unvoiced coronal sibilant        |
+| j       | `[ʒ]`       | mea**s**ure       | voiced coronal sibilant          |
+| s       | `[s]`       | **s**nake         | unvoiced alveolar sibilant       |
+| z       | `[z]`       | **z**ebra         | voiced alveolar sibilant         |
+| f       | `[f]`       | **f**un           | unvoiced labial fricative        |
+| v       | `[v]`       | **v**an           | voiced labial fricative          |
+|         |             |                   |                                  |
+| m       | `[m]`       | **m**an           | voiced bilabial nasal            |
+| n       | `[n]`       | **n**ame          | voiced dental/alveolar nasal     |
+|         |             |                   |                                  |
+
+## Special Characters
+
+...
+
+## Vowels
+
+Logla vowels and semi-vowels are symmetrical
+
+| Light       | Dark        | Consonant    |
+|-------------|-------------|--------------|
+| a `[a]`     | l `[ɒ]`     | l `[l]/[h]`  |
+| e `[ɜ],[I]` | i `[i] [y]` | j `[j]`      |
+| o `[o̞]`     | u `[ɯ] [u]` | y `[w]`      |
+| r `[ɹ]`     | r `[]`      | r `[ɹ̠]/[r]`  |
+
+## Diphthongs
+
+**Maybe there should be no diphthongs? And treat the semi-vowel as a consonant, i.e. `aj`, `ej`, `oj` and `oy`.**
+
+There are three diphthongs
+
+| ai |
+| ei |
+| oi |
+
+The diphthong `au` is not included because it sounds too much like vocalic `l` ?
+
+## Syllabic Consonants
+
+The consonants r, l, m, and n can be syllabic. Which is to say, they can be the sole sound of a syllable. A popular modern English example would be "mmm'kay". The "mmm" is the entire first syllable. Syllabic consonants do not appear in any Logla root or compound words. They only occur in *complex words* -- names and words borrowed directly from other languages.
+
+## Consonant Blends
+
+As will be explained in the next chapter, the phonosyntatic rules prevents impermissible constant blends. But it is much more practical to see an actual list of the permissible blends. Blends can be divided into two groups. The basic pattern of the first group is `CV<sub>s</sub>` where `C` is any consonant, `V<sub>s</sub>` is any semi-vowel.
+
+    bu bi br bl
+    cu ci cr cl cm cn cp ct ck cf
+    du di dr dl
+    fu fi fr fl
+    gu gi gr gl
+    ju ji jr jl jm jn jb jd jg jv
+    ku ki kr kl
+    mu mi mr ml
+    nu ni nr nl 
+    pu pi pr pl
+    su si sr sl sm sn sp st sk sf
+    tu ti tr tl
+    vu vi vr vl
+    xu xi xr xl
+    zu zi zr zl zm zn zb zd zg zv
+
+The second group, the *sibilant blends*, have a pattern of `SC<sub>s</sub>`, where `S` is any sibilant and `C<sub>s</sub>` is any of the letters `m n p t k f b d g v`. Both letters must match in voice.
+
+
+
+-----
+
+**Next Chapter**
+
+## Word Forms
+
+All words start with a consonant or a permissible initial consonant cluster. This does not actually preclude words from perceptually starting with vowels, it is simply that a voiceless glottal stop or voiceless aspirant -- which are considered consonants -- must always be placed before it.
+
+Following the initial consonants, must be a vowel (or diphthong?).
+
