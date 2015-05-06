@@ -22,7 +22,7 @@ Logla is adaptable to any orthography that can handle is phonosyntic rules. The 
 | t       | `[t]`       | **t**ime          | unvoiced dental/alveolar stop    |
 | d       | `[d]`       | **d**og           | voiced dental/alveolar stop      |
 | p       | `[p]`       | **p**ig           | unvoiced bilabial stop           |
-| b       | `[b]`       | **b**arn**        | voiced bilabial stop             |
+| b       | `[b]`       | **b**arn          | voiced bilabial stop             |
 |         |             |                   |                                  |
 | x       | `[x]`       |                   | unvoiced velar fricative         |
 | c       | `[ʃ]`       | **sh**oe          | unvoiced coronal sibilant        |
@@ -89,15 +89,15 @@ As will be explained in the next chapter, the phonosyntatic rules prevents imper
 
 The second group, the *sibilant blends*, have a pattern of `SC<sub>s</sub>`, where `S` is any sibilant and `C<sub>s</sub>` is any of the letters `m n p t k f b d g v`. Both letters must match in voice.
 
+There are few consonant blends that only occur when syllable are joined together. These blends form a unified sound that would not otherwise indicate that there is a syllable break between them. The listener simply knows that there is.
 
+| Latin | English      |
+|-------|--------------|
+| tc    | **ch**urch   |
+| dj    | **j**udge    |
+| ts    |              | 
+| dz    |              |
+| tl    |              |
+| dl    |              |
 
------
-
-**Next Chapter**
-
-## Word Forms
-
-All words start with a consonant or a permissible initial consonant cluster. This does not actually preclude words from perceptually starting with vowels, it is simply that a voiceless glottal stop or voiceless aspirant -- which are considered consonants -- must always be placed before it.
-
-Following the initial consonants, must be a vowel (or diphthong?).
-
+If any consonant blend is difficult to say, the speaker can insert a short `I` sound between the letters.
