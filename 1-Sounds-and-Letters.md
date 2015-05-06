@@ -8,7 +8,7 @@ Logla is adaptable to any orthography that can handle is phonosyntic rules. The 
 |---------|-------------|-------------------|----------------------------------|
 | a       | `[ɑ]`       | f**a**ther        | open vowel                       |
 | e       | `[ɜ],[I]`   | b**e**t, b**i**t  | mid vowel                        |
-| i       | `[i],[j]`   | f**ee*t, **y**es  | mid semi-vowel                   |
+| i       | `[i],[j]`   | f**ee**t, **y**es | mid semi-vowel                   |
 | o       | `[ɤ]`       | b**oa**t          | closed vowel                     |
 | u       | `[u],[]`    | b**oo**t, **w**in | closed semi-vowel                |
 |         |             |                   |                                  |
@@ -18,7 +18,7 @@ Logla is adaptable to any orthography that can handle is phonosyntic rules. The 
 | l       | `[l],[h]`   | **l**amb          | semi-vowel, lateral approximant  |
 |         |             |                   |                                  |
 | k       | `[k]`       | **k**iss          | unvoiced velar stop              |
-| g       | `[g]`       | **g**ame**        | voiced velar stop                |
+| g       | `[g]`       | **g**ame          | voiced velar stop                |
 | t       | `[t]`       | **t**ime          | unvoiced dental/alveolar stop    |
 | d       | `[d]`       | **d**og           | voiced dental/alveolar stop      |
 | p       | `[p]`       | **p**ig           | unvoiced bilabial stop           |
