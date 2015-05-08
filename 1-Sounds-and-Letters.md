@@ -104,9 +104,11 @@ If any consonant blend is difficult to say, the speaker can insert a short `I` s
 
 ## Double Consonants
 
-Double constants composed of stops are *pulsated*. All other double consonants are *geminated*. Pulsation means adding a very short pause between the letters. So `kappa` sounds like `kap.pa`. Germination is the elongation of a sound. So `mamma` sounds like `/mam:a/`. Keep in mind that schwa is universally allowed after any consonant without effecting meaning, so it too could be used here. In which case, `kappa` would be pronounced `/kepIpel/` and `mamma` would be `/mamIma/`. 
+To disambiguate double constants, ...
 
-|    | Leniate  | Geminate  | Epenthesize |
+Double constants can be epenthesized, in more laymen terms, *pulsated*. All other double consonants are *geminated*. Pulsation means adding a very short pause between the letters. So `kappa` sounds like `kap.pa`. Germination is the elongation of a sound. So `mamma` sounds like `/mam:a/`. Keep in mind that schwa is universally allowed after any consonant without effecting meaning, so it too could be used here. In which case, `kappa` would be pronounced `/kepIpel/` and `mamma` would be `/mamIma/`. 
+
+|    | Lenite   | Geminate  | Epenthesis  |
 |----|----------|-----------|-------------|
 | pp |          |           | /pIp/       |
 | bb |          |           | /bIb/       |
@@ -125,6 +127,6 @@ Double constants composed of stops are *pulsated*. All other double consonants a
 
 ## Semi-vowels
 
-When a semi-vowel follows a consonant across a syllable break -- *not* within a consonant blend -- then it must be pre-aspirated. For example, `vegra` is pronounced `/veghra/`. This must be done to disambiguate `CVC CV` from `CV CCV` forms. In our example, from `ve gra`.
+When a semi-vowel follows a consonant across a syllable break (not within a consonant blend) then it must be pre-aspirated. For example, `vegra` is pronounced `/veghra/`. This must be done to disambiguate `CVC CV` from `CV CCV` forms. In our example, from `ve gra`.
 
-If the case of the lateral approximant, `l`, the consonant can become fully unvoiced. The result is that it sounds essentially the same as `/h/`. Interestingly, this means "logla" is pronounced very much like `/logha/`. More precisely it is pronounced <tt>/logh<sup>L</sup>/</tt> -- a tinge of the `l` sound should remain.
+If the case of the lateral approximant, `l`, the consonant can become unvoiced. The result is that it sounds very much like `/h/`. Interestingly, this means the word `logla` sounds very much like `/logha/`. More precisely the pronunciation is <tt>/logh<sup>L</sup>a/</tt> -- a tinge of the `l` sound remains.
