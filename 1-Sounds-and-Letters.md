@@ -101,3 +101,30 @@ There are few consonant blends that only occur when syllable are joined together
 | dl    |              |
 
 If any consonant blend is difficult to say, the speaker can insert a short `I` sound between the letters.
+
+## Double Consonants
+
+Double constants composed of stops are *pulsated*. All other double consonants are *geminated*. Pulsation means adding a very short pause between the letters. So `kappa` sounds like `kap.pa`. Germination is the elongation of a sound. So `mamma` sounds like `/mam:a/`. Keep in mind that schwa is universally allowed after any consonant without effecting meaning, so it too could be used here. In which case, `kappa` would be pronounced `/kepIpel/` and `mamma` would be `/mamIma/`. 
+
+|    | Leniate  | Geminate  | Epenthesize |
+|----|----------|-----------|-------------|
+| pp |          |           | /pIp/       |
+| bb |          |           | /bIb/       |
+| tt |          |           | /tIt/       |
+| dd |          |           | /dId/       |
+| kk | /x/      |           | /kIk/       |
+| gg | /G/      |           | /gIg/       |
+| ff |          | /f:/      | /fIf/       |
+| vv |          | /v:/      | /vIv/       |
+| ss |          | /s:/      | /sIs/       |
+| zz |          | /z:/      | /zIz/       |
+| cc |          | /c:/      | /cIc/       |
+| jj |          | /j:/      | /jIj/       |
+| mm |          | /m:/      | /mIm/       |
+| nn |          | /n:/      | /nIn/       |
+
+## Semi-vowels
+
+When a semi-vowel follows a consonant across a syllable break -- *not* within a consonant blend -- then it must be pre-aspirated. For example, `vegra` is pronounced `/veghra/`. This must be done to disambiguate `CVC CV` from `CV CCV` forms. In our example, from `ve gra`.
+
+If the case of the lateral approximant, `l`, the consonant can become fully unvoiced. The result is that it sounds essentially the same as `/h/`. Interestingly, this means "logla" is pronounced very much like `/logha/`. More precisely it is pronounced <tt>/logh<sup>L</sup>/</tt> -- a tinge of the `l` sound should remain.
