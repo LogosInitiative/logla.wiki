@@ -1,8 +1,12 @@
 # Sounds and Letters
 
-## Phonetics
+## Orthography
 
-Logla is adaptable to any orthography that can handle is phonosyntic rules. The Latin alphabet is the most commonly used orthography in the world, and the orthography used by English, so it is the system used in this book.
+Logla is adaptable to any orthography that can handle is phonosyntactic rules. The Latin alphabet is the orthography used by English, and the most commonly used system of writing in the world,, so it is the system used in this book.
+
+There are a few deviations from the usual English usage. The first is the letter `c`, which in English can vary in sound from `s` to `k`. ...
+
+## Phonemes
 
 | Latin   | IPA         | English           | Description                      |
 |---------|-------------|-------------------|----------------------------------|
@@ -53,15 +57,23 @@ Logla vowels and semi-vowels are symmetrical
 
 ## Diphthongs
 
-**Maybe there should be no diphthongs? And treat the semi-vowel as a consonant, i.e. `aj`, `ej`, `oj` and `oy`.**
+**Maybe there should be no diphthongs? And treat the semi-vowel as a consonant, i.e. `aj`, `ej`, `oj`? But then we couldn't do things like `Kaitko` unless we allowed for some end consonant clusters (`rt`, `mt,  `nt`, etc.)? On the other hand, it just makes things simpler if we don't bother with these complications.**
 
-There are three diphthongs
+There are three diphthongs,
 
+|    |
+|----|
 | ai |
 | ei |
 | oi |
 
-The diphthong `au` is not included because it sounds too much like vocalic `l` ?
+The diphthong `au` common to Loglan and Lojban is not included because it sounds too similar to the vocalic `l`.
+
+## Semi-vowels
+
+When a semi-vowel follows a consonant across a syllable break (not within a consonant blend) then it must be pre-aspirated. For example, `vegra` is pronounced `/veghra/`. This must be done to disambiguate `CVC CV` from `CV CCV` forms. In our example, from `ve gra`.
+
+If the case of the lateral approximant, `l`, the consonant can become unvoiced. The result is that it sounds very much like `/h/`. Interestingly, this means the word `logla` sounds very much like `/logha/`. Although more precisely the pronunciation is <tt>/logh<sup>L</sup>a/</tt> -- a tinge of the `l` sound remains.
 
 ## Syllabic Consonants
 
@@ -89,7 +101,7 @@ As will be explained in the next chapter, the phonosyntatic rules prevents imper
 
 The second group, the *sibilant blends*, have a pattern of `SC<sub>s</sub>`, where `S` is any sibilant and `C<sub>s</sub>` is any of the letters `m n p t k f b d g v`. Both letters must match in voice.
 
-There are few consonant blends that only occur when syllable are joined together. These blends form a unified sound that would not otherwise indicate that there is a syllable break between them. The listener simply knows that there is.
+There are few consonant blends that only occur when syllables are joined together. These blends form a unified sound that would not otherwise indicate that there is a syllable break between them. The listener simply knows that there is.
 
 | Latin | English      |
 |-------|--------------|
@@ -125,8 +137,3 @@ Double constants can be epenthesized, in more laymen terms, *pulsated*. All othe
 | mm |          | /m:/      | /mIm/       |
 | nn |          | /n:/      | /nIn/       |
 
-## Semi-vowels
-
-When a semi-vowel follows a consonant across a syllable break (not within a consonant blend) then it must be pre-aspirated. For example, `vegra` is pronounced `/veghra/`. This must be done to disambiguate `CVC CV` from `CV CCV` forms. In our example, from `ve gra`.
-
-If the case of the lateral approximant, `l`, the consonant can become unvoiced. The result is that it sounds very much like `/h/`. Interestingly, this means the word `logla` sounds very much like `/logha/`. More precisely the pronunciation is <tt>/logh<sup>L</sup>a/</tt> -- a tinge of the `l` sound remains.
