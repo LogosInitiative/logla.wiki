@@ -85,27 +85,27 @@ Logla Prime's case tags are derived bottom-up from usage rather then all forced 
 
 (Note: The words presently given for each term are primarily from Lojban. That will change!)
 
-| Logla'  | Term                    |
-|---------|-------------------------|
-|         | Identity                |
-|         | Origin                  |
-|         | Destination             |
-| va'u    | Patient                 |
-| ri'a    | Agent                   |
-|         | Agent + Patient         |
-|         | Agent + Origin          |
-|         | Agent + Destination     |
-|         |                         |
-| sepa'u  | Composition             |
-|         |                         |
-| sema'e  | Material Composition    |
-| sepi'o  | Instrument              |
-|         | Purpose, Goal           |
-|         | Circumstance            |
-| ja'e    | Result                  |
-| mau     | Greater                                   |
-| me'a    | Lesser                                    |
-| sedu'i  | Equal                                     |
+| Vowelic  | Root    | Role                    | Notes                      |
+|----------|---------|-------------------------|----------------------------|
+|          |         | Identity                |                            |
+| sa       | sat     | Origin                  | mam, prim ?                |
+|          |         | Destination             |                            |
+| ke       | ken     | Patient                 |                            |
+| fa       | far     | Agent                   |                            |
+|          |         | Agent + Patient         |                            |
+| sfa      | satfar  | Agent + Origin          |                            |
+|          |         | Agent + Destination     |                            |
+|          |         |                         |                            |
+| sepa'u   |         | Composition             |                            |
+|          |         |                         |                            |
+| sema'e   |         | Material Composition    |                            |
+| sepi'o   |         | Instrument              |                            |
+|          |         | Purpose, Goal           |                            |
+|          |         | Circumstance            |                            |
+| ja'e     |         | Result                  |                            |
+| mai      | maj     | Greater                 | or ak or kab ?             |
+| mei      | men     | Lesser                  |                            |
+| ke'e     | ek      | Equal                   |                            |
 
 
 
