@@ -35,26 +35,37 @@ The ability to speak about a language in the terms of the language itself is ess
 
 ## Numbers
 
-Unique system of counting.... 
+Unique system of counting. A number is always proceeded by a base indicator. There are six common bases.
+
+    dis jizozo     100 in base ten
+    dis kaduzo     420 in base ten
+    sis sasa       55 in base six
+    kas            base four
+    kasno          base sixteen
+
 
 |          | Base 4  | Base 6  | Base 8  | Base 10 | Base 12 | Base 16  |
 |----------|---------|---------|---------|---------|---------|----------|
-| zero     | no      | no      | no      | no      | sai     | nono     |
-| one      |         | un      |         |         | la      | no-      |
-| two      | bai     | dor     |         |         | lai     | nobai    |
-| three    | trei    | tua     |         |         | ti      | notrei   |
-| four     |         |         |         |         | do      |          |
-| five     |         |         |         |         | dai     |          |
-| six      |         |         |         |         | rei     | -bai     |
-| seven    |         |         |         |         | rai     | -trei    |
-| eight    |         |         |         |         | mi      | baino    |
-| nine     |         |         |         |         | fa      | bai-     |
-| ten      |         |         |         |         | fai     | baibai   |
-| eleven   |         |         |         |         | so      | baitrei  |
+| zero     | zo      | zo      | zo      | zo      | zo      | zozo     |
+| one      |         | ji      | ji      | ji      | ji      | no-      |
+| two      | bai     | du      | du      | du      | du      | nobai    |
+| three    | trei    | tua     | twa     | tua     | tua     | notrei   |
+| four     |         | ka      | zoi     | ka      | ka      |          |
+| five     |         | sa      | jio     | sa      | sa      |          |
+| six      |         |         | dui     | si      | zoi     | -bai     |
+| seven    |         |         | tui     | se      | jio     | -trei    |
+| eight    |         |         |         | yi      | dui     | baino    |
+| nine     |         |         |         | nu      | tui     | bai-     |
+| ten      |         |         |         |         | kai     | baibai   |
+| eleven   |         |         |         |         | sai     | baitrei  |
 | twelve   |         |         |         |         |         | treino   |
 | thirteen |         |         |         |         |         | trei-    |
 | fourteen |         |         |         |         |         | treibai  |
 | fifteen  |         |         |         |         |         | treitrei |
+
+
+
+To specify a uncommon base ...
 
 ## Other Roots
 
