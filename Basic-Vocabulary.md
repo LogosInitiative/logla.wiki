@@ -39,18 +39,18 @@ Unique system of counting....
 
 |          | Base 4  | Base 6  | Base 8  | Base 10 | Base 12 | Base 16  |
 |----------|---------|---------|---------|---------|---------|----------|
-| zero     | no      | no      | no      | no      | no      | nono     |
-| one      |         | un      |         |         |         | no-      |
-| two      | bai     | dor     |         |         |         | nobai    |
-| three    | trei    | tua     |         |         |         | notrei   |
-| four     |         |         |         |         |         |          |
-| five     |         |         |         |         |         |          |
-| six      |         |         |         |         |         | -bai     |
-| seven    |         |         |         |         |         | -trei    |
-| eight    |         |         |         |         |         | baino    |
-| nine     |         |         |         |         |         | bai-     |
-| ten      |         |         |         |         |         | baibai   |
-| eleven   |         |         |         |         |         | baitrei  |
+| zero     | no      | no      | no      | no      | sai     | nono     |
+| one      |         | un      |         |         | la      | no-      |
+| two      | bai     | dor     |         |         | lai     | nobai    |
+| three    | trei    | tua     |         |         | ti      | notrei   |
+| four     |         |         |         |         | do      |          |
+| five     |         |         |         |         | dai     |          |
+| six      |         |         |         |         | rei     | -bai     |
+| seven    |         |         |         |         | rai     | -trei    |
+| eight    |         |         |         |         | mi      | baino    |
+| nine     |         |         |         |         | fa      | bai-     |
+| ten      |         |         |         |         | fai     | baibai   |
+| eleven   |         |         |         |         | so      | baitrei  |
 | twelve   |         |         |         |         |         | treino   |
 | thirteen |         |         |         |         |         | trei-    |
 | fourteen |         |         |         |         |         | treibai  |
