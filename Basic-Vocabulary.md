@@ -13,7 +13,7 @@ http://www.pnas.org/content/110/21/8471/T1.expansion.html
 
 ## Scientific Roots
 
-Latin and Greek dominate scientific terminology across multiple languages. Rather than fight against such a large consensus, ...
+Latin and Greek dominate scientific terminology across multiple languages. Rather than fight against such a large consensus, it only makes sense to embrace as much of it as is reasonably possible.
 
     prim   x1 is first
     eq     x1 is equal to x2
@@ -22,12 +22,39 @@ Latin and Greek dominate scientific terminology across multiple languages. Rathe
     vis    x1 sees x2
     skrib  x1 writes x2
     grav   x1 is heavy
+    ov     x1 is an egg from animal x2
+    bin    x1 is a pair/two of x2
+    cav    x1 is hollow
+    cep    x1 takes x2 from x3
 
 ## Grammatical Roots
 
 The ability to speak about a language in the terms of the language itself is essentially to fully understanding it.
 
     pual   x1 is a part of speech
+
+## Numbers
+
+Unique system of counting.... 
+
+|          | Base 4  | Base 6  | Base 8  | Base 10 | Base 12 | Base 16  |
+|----------|---------|---------|---------|---------|---------|----------|
+| zero     | no      | no      | no      | no      | no      | nono     |
+| one      |         | un      |         |         |         | no-      |
+| two      | bai     | dor     |         |         |         | nobai    |
+| three    | trei    | tua     |         |         |         | notrei   |
+| four     |         |         |         |         |         |          |
+| five     |         |         |         |         |         |          |
+| six      |         |         |         |         |         | -bai     |
+| seven    |         |         |         |         |         | -trei    |
+| eight    |         |         |         |         |         | baino    |
+| nine     |         |         |         |         |         | bai-     |
+| ten      |         |         |         |         |         | baibai   |
+| eleven   |         |         |         |         |         | baitrei  |
+| twelve   |         |         |         |         |         | treino   |
+| thirteen |         |         |         |         |         | trei-    |
+| fourteen |         |         |         |         |         | treibai  |
+| fifteen  |         |         |         |         |         | treitrei |
 
 ## Other Roots
 
