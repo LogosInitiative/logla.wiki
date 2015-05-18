@@ -36,6 +36,7 @@ As described in the previous chapter, when a double consonant is formed, e.g. `k
 
 Predicates can be used together to form compound expressions, e.g. `baj klam`. Similar pronunciation rules apply to these *gestalt predicates* as well, as will be explained in the next chapter.
 
+
 ## Names
 
-Names have a much freer set of rules. ...
+Names are what are called *proper nouns* in English. Names have a much freer set of rules. In fact names can consist of just about any string of phonemes. Although discouraged, *personal names* can even be written without proper phonetic correspondence. 
