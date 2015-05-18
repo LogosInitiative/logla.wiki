@@ -4,7 +4,7 @@
 
 Logla dictionaries consist almost entirely of predicates (brivla) definitions. These definitions look something like the following example: 
 
-    kam - x1 (*kak*) goes/comes to x2 (*dirc*) from x3 (*sart*) via x4 (*vet*) using x5 (*bek*)
+* **kam** x1 (*kak*) goes/comes to x2 (*dirc*) from x3 (*sart*) via x4 (*vet*) using x5 (*bek*)
 
 The variable designation, like `x1`, designates predicate *slots* or *arguments*.
 
