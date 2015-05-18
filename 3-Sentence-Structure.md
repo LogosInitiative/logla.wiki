@@ -9,3 +9,5 @@ The remaining clauses fill out the places of the predicate.
 
 In this sentence `mam` means mother and `ca` is a *case tag* indicating that we are using `mam` as the predicate of the sentence. Since `ti` appears before the predicate and no other designation is given, it is taken to fill the first argument of `mam`, the one that is a mother. `mi` is the second argument of the predicate, mother-of-whom.
 
+    mam mi kam cu dom la
+    my mother goes to a building
