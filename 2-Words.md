@@ -1,6 +1,6 @@
-# Word Forms
+# Words
 
-## Topology 
+## Word Formation
 
 Words are formed by stringing together letters in permissible patterns. The rules that govern these patters are known as *phonosyntatic rules* or *phonotactics*, although a more fitting coinage might be *word topology*.
 
@@ -9,14 +9,14 @@ There three primary class of words: *constructives*, *predicates* and *names*. E
 All words start with a consonant. This requirement does not actually preclude words from *perceptually* starting with a vowel, it is simply that a voiceless glottal stop or voiceless aspirant, both of which are considered consonants, must always be placed before the vowel. The phonetic result is the same, or nearly the same, as if a word started with a vowel.
 
 
-## Constructives
+### Constructives
 
 Constructives are the short words used primarily to give a sentence form, relate predicates to one another, make logical connections, and serve other super-grammatical chores. They serve much the same purposes that prepositions, pronouns, articles and conjunctions serve in English.
 
 Constructives start with a consonant or permissible consonant cluster and end in a vowel or diphthong. This can be expressed by the schema `[C][C]CV[V]`, where brackets denote optional letters. Example of this form include `mi`, `sta` and `strei`.
 
 
-## Predicates
+### Predicates
 
 Predicates more closely approximate the nouns, verbs, adjectives and adverbs of natural languages. Predicates are similar in form to constructives but cannot use diphthongs and always end in a consonant. The topological schema is thus `[C][C]CVC`. In addition, because an untold number of predicates will be required, the space can be extended indefinitely using the schema `([C][C]CVVC)*[C][C]CVC`. Notice the first portion, `[C][C]CVVC`, is just like the base portion except it must use a diphthong. This the key to knowing that a term is a *long predicate*.
 
@@ -37,14 +37,14 @@ As described in the previous chapter, when a double consonant is formed, e.g. `k
 Predicates can be used together to form compound expressions, e.g. `baj klam`. Similar pronunciation rules apply to these *gestalt predicates* as well, as will be explained in the next chapter.
 
 
-## Names
+### Names
 
 Names are what are called *proper nouns* in English. Names have a much freer set of rules. In fact names can consist of just about any string of phonemes. Although discouraged, *personal names* can even be written without proper phonetic correspondence. 
 
 
-# Word Definitions
+## Word Definitions
 
-## Dictionary Entries
+### Dictionary Entries
 
 Logla dictionaries consist almost entirely of predicates (brivla) definitions. These definitions look something like the following example: 
 
@@ -54,12 +54,11 @@ The variable designation, like `x1`, designates predicate *slots* or *arguments*
 
 The words in parenthesis designate each slot by name. These names are called *case tags*. The case tags are simply a common term associated with the idea of the grammatical usage of the particular predicate argument. For instance `kak` is the word for actor or doer.
 
-
-## Basic Vocabulary
+### Basic Vocabulary
 
 Throughout this book, we will be giving numerous examples. To ease learning all the predicates used are listed here, in some cases with explanation as to why they are the word.
 
-### Ancient Words
+#### Ancient Words
 
 Study into language revealed a small set of words that have 
 
@@ -70,7 +69,7 @@ http://www.pnas.org/content/110/21/8471/T1.expansion.html
     fer  x1 is a fire burning x2 (fuel) in x3 [oxygen]
     ac   x1 is ash of x2
 
-### Scientific Terms
+#### Scientific Terms
 
 Latin and Greek dominate scientific terminology across multiple languages. Rather than fight against such a large consensus, it only makes sense to embrace as much of it as is reasonably possible.
 
@@ -86,13 +85,13 @@ Latin and Greek dominate scientific terminology across multiple languages. Rathe
     cav    x1 is hollow
     cep    x1 takes x2 from x3
 
-### Grammatical Roots
+#### Grammatical Roots
 
 The ability to speak about a language in the terms of the language itself is essentially to fully understanding it.
 
     pual   x1 is a part of speech
 
-### Numbers
+#### Numbers
 
 Unique system of counting. A number is always proceeded by a base indicator. There are six common bases.
 
@@ -126,7 +125,7 @@ Unique system of counting. A number is always proceeded by a base indicator. The
 
 To specify a uncommon base ...
 
-### Other Roots
+#### Other Roots
 
 The Loglan's ... and Lojban's gismu can be used as a source of other roots. In general `CCVCV` forms should take the first four letters as the root, assuming they meet the phonological rules. Words with `CVCCV` form, use the first available `CVC` djifoa/rafsi.
 
