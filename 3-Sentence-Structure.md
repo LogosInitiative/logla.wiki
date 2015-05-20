@@ -11,3 +11,12 @@ In this sentence `mam` means mother and `ca` is a *case tag* indicating that we 
 
     mam mi kam cu dom la
     my mother goes to a building
+
+-----
+
+    le mi mam cu kam le dom
+
+    fa le mi mam cu kam fe le dom
+
+    fa le mi mam cu kam to'a le dom fo'a le bar
+
