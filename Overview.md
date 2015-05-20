@@ -4,7 +4,7 @@ Logla Prime's relationship to Loglan and Lojban is fairly easy to break down. It
 
 2. Adoption of the [Connective Simplification Proposal](http://selpahi.weebly.com/lojban/how-to-substantially-simplify-the-lojban-connective-system-my-connective-system) by selpa'i.
 
-3. Dissolution of Tanru and Lujvo, combining them into a single construct. (Partly inspired by -gua!spi.)
+3. Dissolution of Tanru and Lujvo, combining them into a single construct, as partially explained [here](https://github.com/LogosInitiative/LogosInitiative.github.io/wiki/Unifying-Lujvo-and-Tanru). Note also, this is partly inspired by -gua!spi.
 
 4. Adopting (in effect) rafsi/djifoa as the predicates themselves.
 
