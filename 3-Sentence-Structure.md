@@ -14,6 +14,8 @@ In this sentence `mam` means mother and `ca` is a *case tag* indicating that we 
 
 -----
 
+    mam 'en mi kam dom
+
     le mi mam cu kam le dom
 
     fa le mi mam cu kam fe le dom
