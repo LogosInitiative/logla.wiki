@@ -10,7 +10,7 @@ Logla Prime's relationship to Loglan and Lojban is fairly easy to break down. It
 
 5. Some new rules for predicate words to expand possibilities and prevent ambiguity, e.g. pronunciation of double consonants.
 
-6. Adoption of common Latin/Greek roots for minimal basic vocabulary, with the rest adapted from Loglan and Lojban.
+6. Adoption of common Latin/Greek roots for minimal basic vocabulary, with the rest adapted from Loglan and Lojban current dictionaries.
 
 There may yet be a few other modifications -- the work is ongoing. But these sums up the main points thus far.
 
