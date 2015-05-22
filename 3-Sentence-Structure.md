@@ -12,18 +12,44 @@ In this sentence `mam` means mother and `ca` is a *predicate tag* indicating tha
     mam mi kam cu dom la
     my mother goes to a building
 
+How do we tell the clauses apart? The easiest to distinguish are pronouns. When given by themselves they fill a sumti place. For all others, certain structure words called *articles* must be used that serve the additional duty of deliminator. With respect to delimitation, there two kinds of articles, those that delimit predicates (bridi) and those that mark arguments (sumti).
+
+## Predicate Articles
+
+We have already introduced the most innocuous of predicate delimiters, `cu` has no other meaning that to mark a predicate clause. It is used when the speaker has no need to further qualify a predicate. In other words, the speaker knows that context alone is sufficient. However other predicate articles can be used to to mark the predicate clause and effect the meaning of the predicate.
+
+Temporal tense and aspect articles can set off a predicate clause, while qualifying the predication range in time.
+
+    pa    past
+    nau   present
+    fu    future
+
+    ?     incomplete
+    ?     complete
+
+Tense and aspect articles can be used with argument clause, but never to delimit the argument clause.
+
+Subjunctive articles
+
+    ?     must
+    ?     should
+
+Vocative articles
+
+    ?     command/order
+    ?     polite request
 
 
-How do we tell the clauses apart? The easiest to distinguish are pronouns. When given by themselves, they fill a sumti place. For all others, certain structure words must be used that serve the additional duty of deliminator. 
+## Argument Articles
 
 One of the more common are the ordinal case tags, `fi fa fe fo fu`. The tags identify the argument of bridi that the sumti fills. (**NOTE: These will probably change, as they are going to be used much more often than in Lojban, `f` might not be the best consonant. Also we should ask, is using the same consonant for all of these too susceptible to misinterpretation?**)
 
-    mam cu kam fe dom fi gerk
+    mam cu kam fa dom fe gerk
     the mother goes to the building from the dog
 
 The nice thing about using ordinal tags is the ease with which arguments can be moved around.
 
-    mam cu kam fi gerk fe dom 
+    mam cu kam fe gerk fa dom 
     the mother goes from the dog to the building
 
 It's important to remember that these are relative references to the predicates arguments. If we were to adjust the order of the arguments with a conversion article, we would likewise need to adjust the use of the ordinal tags.
@@ -31,14 +57,14 @@ It's important to remember that these are relative references to the predicates 
     gerk cu se kam fe mam fi dom 
     from the dog, the mother goes to the building
 
-Another common deliminator are case tags. These work like the ordinal tags but identify the argument of the bridi by name.
+Another article that serves as common deliminator are case tags. These work like the ordinal tags but identify the argument of the bridi by name.
 
     mam cu kam tau dom fro gerk
     the mother goes to the building from the dog
 
 Unlike the ordinal tags, case tags are absolute. Conversion articles do not effect their meaning.
 
-So far we have demonstrated to identify argument places by number or by name, except for the first argument. This is because we can allow the order the arguments occur to dictate their argument placement. So the first argument rarely needs demarcation just to specify its placement, although it can be.
+So far we have demonstrated to identify argument places by number or by name, except for the first argument. This is because we can allow the order the arguments occur to dictate their argument placement. So the first argument rarely needs demarcation just to specify its placement (although we can).
 
 The cleanest way to allow order itself to determine the argument placement for the remaining slots is by using the conversion articles, `nu`, `se`, `te`, ... (in Loglan `nu`, `fu` and `ju`; in Lojban `se`, `te`, `ve` and `xe`). 
 
