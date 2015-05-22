@@ -12,6 +12,26 @@ In this sentence `mam` means mother and `ca` is a *case tag* indicating that we 
     mam mi kam cu dom la
     my mother goes to a building
 
+
+
+How do we tell the clauses apart? Certain structure words act as deliminators. 
+
+One of the more common are the ordinal case tags, `fi fa fe fo fu`. The tags identify the argument of bridi that the sumti fills.
+
+(**NOTE: These will probably change, as they are going to be used much more often than in Lojban, `f` might not be the best consonant. Also we should ask, is using the same consonant for all of these too susceptible to misinterpretation?**)
+
+    mam cu kam fa dom fi gerk
+    the mother goes to the building from the dog
+
+Another common deliminator are case tags. These work just the like the ordinal tags but identify the argument of the bridi by name.
+
+    mam cu kam tau dom fro gerk
+    the mother goes to the building from the dog
+
+If you are familiar with Loglan or Lojban, you might be wondering where the ... `lo` or `le` got off to. In Logla, the assumption is always `lo`. Another cmavo is required to adjust this and it always comes after, the ordinal or case tag. To just go by order use `so`, but it has no meaning. It just marks the start of a new sumti. (**Should we really do this?**)
+
+Pronouns, given by themselves, fill a sumti.
+
 -----
 
     mam mi cu kam lo dom meb
