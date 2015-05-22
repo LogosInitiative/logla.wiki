@@ -1,13 +1,13 @@
 # Sentence Structure
 
-Sentences are *predications*. They consist of a sequence of clauses. Each clause designates some aspect of a concept. With few exceptions, every sentence has at least a predicate clause. This is the clause that gives the sentence its overall meaning and designates the rest of the sentence form. This form is technically known as a *signature* or *interface*.
+Logla sentences are *predications*. [define predication]
 
-The remaining clauses fill out the places of the predicate.
+Sentences are made up of a sequence of clauses. Each clause designates some aspect of a predication. With few exceptions, every sentence has at least a predicate clause. This is the clause that gives the sentence its overall meaning and dictates the expected form of the rest of the sentence. For the technically minded, this form is known as the predicate's *type signature* or *type interface*. The remaining clauses fill-out the places of the predicate.
 
-    ti mam ca mi
+    ti cu mam mi
     This is my mother.
 
-In this sentence `mam` means mother and `ca` is a *case tag* indicating that we are using `mam` as the predicate of the sentence. Since `ti` appears before the predicate and no other designation is given, it is taken to fill the first argument of `mam`, the one that is a mother. `mi` is the second argument of the predicate, mother-of-whom.
+In this sentence `mam` means mother and `ca` is a *predicate tag* indicating that we are using `mam` as the predicate of the sentence. Since `ti` appears before the predicate and no other designation is given, it is taken to fill the first argument of `mam` -- the one that is a mother. `mi` is the second argument of the predicate, mother-of-whom.
 
     mam mi kam cu dom la
     my mother goes to a building
