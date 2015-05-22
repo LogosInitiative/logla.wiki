@@ -1,8 +1,8 @@
 # Sentence Structure
 
-Logla sentences are *predications*. [define predication]
+Logla sentences are *logical predications*. Statements are made by assigning subjects to a predicate. The subjects are also predicates, but are nominalized by usage. For instance, the word `baj` means "X runs" when used as a predicate, but as a subject it means "X is a runner". Yet these two readings mean the same thing! Tense and aspect modifiers are required to make a more precise distinction.
 
-Sentences are made up of a sequence of clauses. Each clause designates some aspect of a predication. With few exceptions, every sentence has at least a predicate clause. This is the clause that gives the sentence its overall meaning and dictates the expected form of the rest of the sentence. For the technically minded, this form is known as the predicate's *type signature* or *type interface*. The remaining clauses fill-out the places of the predicate.
+Sentences are made up of a sequence of clauses. Each clause designates some part of the predication. With few exceptions, every sentence has at least a predicate clause. This is the clause that gives the sentence its overall meaning and dictates the expected form of the rest of the sentence. For the technically minded, this form is known as the predicate's *type signature* or *type interface*. The remaining clauses fill-out the places of the predicate.
 
     ti cu mam mi
     This is my mother.
