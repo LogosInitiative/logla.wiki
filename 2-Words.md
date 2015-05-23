@@ -121,9 +121,26 @@ Unique system of counting. A number is always proceeded by a base indicator. The
 | fourteen |         |         |         |         |         | treibai  |
 | fifteen  |         |         |         |         |         | treitrei |
 
-
-
 To specify a uncommon base ...
+
+#### Colors
+
+Logla considers colors as primary as numbers.
+
+    green
+    blue
+    red
+    yellow
+    magenta
+    cyan
+    orange
+    tan
+    brown
+    black
+    gray
+    white
+
+*Loglan and Lojban don't actually have words for colors, only words for attributing color. This leads to some awkward phrases that are subject to interpretation. For example `mi cu color lo grache` literally means "I am the color of something that is green." Obviously the intended meaning is clear enough, but literally speaking "something that is green" is not a color in itself.*
 
 #### Other Roots
 
