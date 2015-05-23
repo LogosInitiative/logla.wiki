@@ -66,13 +66,14 @@ Unlike the ordinal tags, case tags are absolute. Conversion articles do not effe
 
 So far we have demonstrated to identify argument places by number or by name, except for the first argument. This is because we can allow the order the arguments occur to dictate their argument placement. So the first argument rarely needs demarcation just to specify its placement (although we can).
 
-The cleanest way to allow order itself to determine the argument placement for the remaining slots is by using the conversion articles, `nu`, `se`, `te`, ... (in Loglan `nu`, `fu` and `ju`; in Lojban `se`, `te`, `ve` and `xe`). 
+The cleanest way to allow order itself to determine the argument placement for the remaining slots is by using the *null article*, `nu`. It does nothing but effectively separates the arguments. In fact, in the prior examples using case tags we can assume a default `nu` is present.
 
     mam cu kam nu dom nu gerk
     the mother goes to the building from the dog
 
-The first of these, `nu` is the *null article*. It does nothing but effectively separates the arguments. In fact, in the prior examples using case tags we can assume a default `nu` is present.
+**Unfortunately SE and freinds can't do this b/c they can be used almost anywhere. What to do?**
 
+, `se`, `te`, ... (in Loglan `nu`, `fu` and `ju`; in Lojban `se`, `te`, `ve` and `xe`). 
 The next is `se` which does the same, but it also brings the second argument of sumti predicate to the fore. For instance, we can say
 
     se kam
@@ -103,3 +104,8 @@ I'm sure at this point, if you are already familiar with Loglan or Lojban, you a
     mi cu fav le ruj
     I favor the things-*I-describe-as*-green
  
+All and Existent ...
+
+    existent (at least one)
+    all (each individual)
+    mass (all as a unit)
