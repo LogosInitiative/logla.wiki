@@ -138,9 +138,12 @@ Logla considers colors as primary as numbers.
     cyan
     yellow
 
+    purple
     orange
+
     tan/beige
     brown
+
     infrared
     ultraviolet
 
