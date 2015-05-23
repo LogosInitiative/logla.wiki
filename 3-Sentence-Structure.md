@@ -9,7 +9,7 @@ Sentences are made up of a sequence of clauses. Each clause designates some part
 
 In this sentence `mam` means mother and `ca` is a *predicate tag* indicating that we are using `mam` as the predicate of the sentence. Since `ti` appears before the predicate and no other designation is given, it is taken to fill the first argument of `mam` -- the one that is a mother. `mi` is the second argument of the predicate, mother-of-whom.
 
-    mam mi kam cu dom la
+    mam mi cu kam fa dom
     my mother goes to a building
 
 How do we tell the clauses apart? The easiest to distinguish are pronouns. When given by themselves they fill a sumti place. For all others, certain structure words called *articles* must be used that serve the additional duty of deliminator. With respect to delimitation, there two kinds of articles, those that delimit predicates (bridi) and those that mark arguments (sumti).
