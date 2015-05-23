@@ -127,20 +127,25 @@ To specify a uncommon base ...
 
 Logla considers colors as primary as numbers.
 
+    black
+    white
+    gray
+
+    red
     green
     blue
-    red
-    yellow
     magenta
     cyan
-    orange
-    tan
-    brown
-    black
-    gray
-    white
+    yellow
 
-*Loglan and Lojban don't actually have words for colors, only words for attributing color. This leads to some awkward phrases that are subject to interpretation. For example `mi cu color lo grache` literally means "I am the color of something that is green." Obviously the intended meaning is clear enough, but literally speaking "something that is green" is not a color in itself.*
+    orange
+    tan/beige
+    brown
+    infrared
+    ultraviolet
+
+*Loglan and Lojban don't actually have words for colors, only words for attributing color. This leads to some awkward phrases that are subject to interpretation. For example `mi cu skari lo crino` literally means "I am the color of the green thing(s)." Obviously the intended meaning is clear enough, but literally speaking "green thing" is not a color itself.*
+
 
 #### Other Roots
 
