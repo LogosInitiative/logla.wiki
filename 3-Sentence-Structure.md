@@ -42,12 +42,18 @@ Vocative articles
 
 ## Argument Articles
 
-One of the more common are the ordinal case tags, `fi fa fe fo fu`. The tags identify the argument of bridi that the sumti fills. (**NOTE: These will probably change, as they are going to be used much more often than in Lojban, `f` might not be the best consonant. Also we should ask, is using the same consonant for all of these too susceptible to misinterpretation?**)
+The most basic sumti article is `lo`. It's a selector operator with a meaning similar to the existent **E** of symbolic logic, *there exists an X such that*. The predication that follows then specifies the "such that". The *X* refers to the first argument of the predicate. It is in this way that we reference things in the conversational context.
+
+Lets consider the word `mam` which has the meaning "x1 is the mother of x2". To say "lo mam" means, in a very long-winded way, "in the context of our conversation there is an X such that X is a mother, or mothers, and it is this to which I refer".
+
+The article `lo` is the default mode of selection. There are other ways to delimit sumti in a sentence, and in these case `lo` can be omitted, but assumed to be present.
+
+One of these alternates is via ordinal case tags, `fi fa fe fo fu`. These tags identify the particular argument of the bridi that the sumti fills by numerical order. (**NOTE: These will probably change, as they are going to be used much more often than in Lojban, `f` might not be the best consonant. Also we should ask, is using the same consonant for all of these too susceptible to misinterpretation?**)
 
     mam cu kam fa dom fe gerk
     the mother goes to the building from the dog
 
-The nice thing about using ordinal tags is the ease with which arguments can be moved around.
+The nice thing about using ordinal tags is the ease with which arguments can be moved around. For instance we can make that exact same claim as above while swapping the order of the last two arguments.
 
     mam cu kam fe gerk fa dom 
     the mother goes from the dog to the building
@@ -56,6 +62,10 @@ It's important to remember that these are relative references to the predicates 
 
     gerk cu se kam fe mam fi dom 
     from the dog, the mother goes to the building
+
+In all of the cases there is an implicit `lo` present. It's perfectly acceptable to be explicit.
+
+    lo gerk cu se kam fe lo mam fi lo dom 
 
 Another article that serves as common deliminator are case tags. These work like the ordinal tags but identify the argument of the bridi by name.
 
@@ -68,7 +78,7 @@ So far we have demonstrated to identify argument places by number or by name, ex
 
 The cleanest way to allow order itself to determine the argument placement for the remaining slots is by using the *null article*, `nu`. It does nothing but effectively separates the arguments. In fact, in the prior examples using case tags we can assume a default `nu` is present.
 
-    mam cu kam nu dom nu gerk
+    mam cu kam lo dom lo gerk
     the mother goes to the building from the dog
 
 **Unfortunately SE and freinds can't do this b/c they can be used almost anywhere. What to do?**
