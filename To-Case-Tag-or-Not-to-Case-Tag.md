@@ -75,17 +75,27 @@ Now here is where this gets interesting. What if we want to say mother of mine? 
 
     mam ge mi cu kla to dom
 
-This doesn't work because `ge` might confused as a tag for `kla`. Not that `kla` has such a tag but another predicate might. So we need some way to calrify that the tag is at a lower level. We could use a single particle, say `be`, as in `be ge`, or more compactly `bege`. 
+This doesn't work because `ge` might confused as a tag for `kla`. Not that `kla` has such a tag but another predicate might. So we need some way to calrify that the tag is at a lower level. We could use a single particle, say `be`.
 
-    mam bege mi cu kla to dom
+    mam be ge mi cu kla to dom
 
-That would work. But it turns out that we can use a part of the morphology here that is generally off limits, namely, the semi-vowels. So instead of `bege` we can use `geia` or `geua`, maybe even `gera` and `gela`. Each can represent a lower level as required.
+That would work, but it has one downside. It is perhaps a little to easy to get confused, say it the listener misheard the `be`.
+
+As it turns out there may be a way to avoid this. We can use a part of the morphology that is generally off limits, namely, the semi-vowels. So instead of `be ge` we can use `geia` or `geua`, maybe even `gera` and `gela`. Each can represent a lower level as required.
 
     mam geia mi cu kla to dom
 
-It is doubtful that dropping more than a few levels is reasonably intelligible, so that should be sufficient, but if necessary I am sure there are ways to adjust this system to support any depth.
+It is doubtful that dropping more than a few levels is reasonably intelligible, so that should be sufficient, but if necessary I am sure there are ways to adjust this system to support any depth. The downside here is less concision. For every sub-agrument we will be repeating the `ia` or `ua`. Consider,
 
-It is important to note that `geia`, `geua`, etc. is not simply a compound of `ge` and `ia` or `ua`. Rather the case tags are derived from root words that take this form according to specific rules. For example, `tor` becomes the case tag `to'a`, but it is so common we drop the `'a` to get just `to`. When using these lower level forms we put the ending back, and replace the `'` with the semi-vowel, hence we would get `toia` or `toua`.
+    kla toia mi froia tu cu mam
+    the goer from me to you is mom
+
+As opposed to,
+
+    kla be to mi fro tu cu mam
+    the goer from me to you is mom
+
+It is important to note that `geia` and `geua` are not simply a compounds of `ge` and `ia` or `ua`. Rather the case tags are derived from root words that take this form according to specific rules. For example, `tor` becomes the case tag `to'a`, but it is so common we drop the `'a` to get just `to`. When using these lower level forms we put the ending back, and replace the `'` with the semi-vowel, hence we would get `toia` or `toua`.
 
 Perhaps surprisingly, case tags can still support swap operators by using the root from which the case tag is derived. For example, since `to` is derived from the word `tor`.
 
