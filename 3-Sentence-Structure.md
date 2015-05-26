@@ -12,7 +12,7 @@ In this sentence `mam` means mother and `ca` is a *predicate tag* indicating tha
     mam mi cu kam fa dom
     my mother goes to a building
 
-How do we tell the clauses apart? The easiest to distinguish are pronouns. When given by themselves they fill a sumti place. For all others, certain structure words called *articles* must be used that serve the additional duty of deliminator. With respect to delimitation, there two kinds of articles, those that delimit predicates (bridi) and those that mark arguments (sumti).
+How do we tell the clauses apart? The easiest to distinguish are pronouns. When given by themselves they fill a sumti place. For all others, certain structure words called *articles* are used that serve the additional duty of deliminator. The word "article" comes from the Latin *articulus* "small connecting part", diminutive of *artus* "joint". With respect to delimitation, there two kinds of articles, those that mark predicates (bridi) and those that mark arguments (sumti).
 
 ## Predicate Articles
 
