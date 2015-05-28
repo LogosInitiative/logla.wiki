@@ -1,3 +1,7 @@
+# Overview
+
+## Relationship to Loglan and Lojban
+
 Logla Prime's relationship to Loglan and Lojban is fairly easy to break down. It consists a few broad strokes that transform the prior languages into a form still familiar but far simpler.
 
 1. Adoption of the [Sentinels Proposal](https://github.com/LogosInitiative/lojban-sentinels).
