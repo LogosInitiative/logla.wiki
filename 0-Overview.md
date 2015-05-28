@@ -1,5 +1,9 @@
 # Overview
 
+**NOTE: The final name of this language has yet to be decided. Currently we refer to it a Logla Prime or just Logla.**
+
+Logla Prime is a constructed language. Unlike natural languages which have evolved over many thousands or years, a constructed language is created *tabula rasa* -- from a blank slate, as it were. But as with all things it was not born out a vacuum. Rather, it is a evolution itself from earlier constructed languages, namely Loglan and it's derivation Lojban. In many respects, Loglan, Lojban and Logla are all the same language. The differ in their choice of words for particular meanings and they have other small discrepancies, but by and large they are the same.
+
 ## Relationship to Loglan and Lojban
 
 Logla Prime's relationship to Loglan and Lojban is fairly easy to break down. It consists a few broad strokes that transform the prior languages into a form still familiar but far simpler.
