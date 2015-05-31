@@ -24,7 +24,7 @@ All words must start with a semi-vowel, consonant or permissible consonant blend
 
 No two predicates can differ only in the voice of their final consonant. For example, there can be either a `log` or a `lok`, but not both. The two are considered the same. When forming long predicates, the same rule applies to each syllable.
 
-Predicates cannot end in a sibilant (s z j c). (**Note: I would like to find a way around this, or at least in part but I am not sure there is a way to do so yet.)
+Predicates that end in a sibilant, `s z j c`, are are almost always pronounced with a `t` or `d` ... For example, `cas` would be pronounced `/kas<sup>t</sup>/` and `caz` would be prounced `/kaz<sup>d</sup>/`. This prevents ambiguity ...  The only time this is not the case is before a glottal stop, aspirant or ...
 
 The total number of single syllable predicates allowed by this system is approximately 3,600, excluding permissible but rare initial triplets.
 
