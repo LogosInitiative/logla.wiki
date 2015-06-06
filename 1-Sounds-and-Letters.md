@@ -60,31 +60,31 @@ Logla vowels and semi-vowels are symmetrical
 
 ## Vowel Blends
 
-Vowels can group together into a variety of blends. The only restriction on vowel blends is that no glottal stop form between them in pronunciation. This restriction leads to the permissible templates `(LS)*` and `(SL)*`, where `S` is a short/light vowel and `L` is long/dark vowel. The pronunciation of some of these combinations are common English diphthongs.
+Vowels can group together into a variety of blends. The only restriction on vowel blends is that no glottal stop form between them in pronunciation. This restriction leads to the permissible templates `(LS)*` and `(SL)*`, where `S` is a short/light vowel and `L` is long/dark vowel. 
 
-|        | English    |
-|--------|------------|
-| au     | sh**ou**t  |
-| eu     |            |
-| ou     | b**oa**t   |
-| ai     | p**ie**    | 
-| ei     | p**ai**d   |
-| oi     | b**oy**    |
-| ar     | b**ar**    |
-| er     | b*ear**    |
-| or     | b**oar**   |
+The first group ... The pronunciation of some of these combinations are common English diphthongs.
 
-One thing that should be painfully clear from this table, is how English pronunciations have evolved over the centuries while spellings have remained unmoved. Consequently it is very difficult to predicate how an English word is going to sound just by looking at it.
+|        | English    |   |        | English    |   |        | English    |
+|--------|------------|---|--------|------------|---|--------|------------|
+| au     | sh**ou**t  |   | ai     | p**ie**    |   | ar     | b**ar**    |
+| eu     |            |   | ei     | p**ai**d   |   | er     | b**ear**   |
+| ou     | b**oa**t   |   | oi     | b**oy**    |   | or     | b**oar**   |
 
-The diphthongs `ou` and particularly `eu` are discouraged because they are difficult distinguish.
+One thing that should be painfully clear from this table, is the degree to which English pronunciations have evolved over the centuries, while spellings have remained unchanged. Consequently it is very difficult to predicate how an English word is going to sound just by looking at it.
+
+The diphthongs `ou` and particularly `eu` are discouraged because they are difficult to distinguish.
 
 **The diphthong `au` sounds too similar to the vocalic `l`. What to do?**
+
+The two-letter set of the second group ...
 
     ia ie io ii iu ir
     ua ue uo uw uu wr
     ra re ro ri ru 
 
 When a long/dark vowel begins a syllable, it is pronounced with it's consonantal sound.
+
+Long blends ...
 
     aia  /aja/  
     eue  /ewe/
@@ -94,7 +94,7 @@ Any blend can act as a vowel in the formation of words.
 
 ## Semi-vowels
 
-When a semi-vowel follows a consonant across a syllable break (not within a consonant blend) then it must be pre-aspirated. For example, `vegra` is pronounced `/veghra/`. This must be done to disambiguate `CVC CV` from `CV CCV` forms. In our example, from `ve gra`.
+When a semi-vowel follows a consonant across a syllable break (not within a blend) then it must be pre-aspirated. For example, `veg ra` is pronounced `/veghra/`. This must be done to disambiguate `CVC CV` from `CV CCV` forms --- in this example, from `ve gra`.
 
 If the case of the lateral approximant, `l`, the consonant can become unvoiced. The result is that it sounds very much like `/h/`. Interestingly, this means the word `logla` sounds very much like `/logha/`. Although more precisely the pronunciation is <tt>/logh<sup>L</sup>a/</tt> -- a tinge of the `l` sound remains.
 
