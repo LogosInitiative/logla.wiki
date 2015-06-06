@@ -2,9 +2,9 @@
 
 ## Orthography
 
-Logla is adaptable to any orthography that can handle is phonosyntactic rules. The Latin alphabet is the orthography used by English, and the most commonly used system of writing in the world, so it is the system used in this book.
+Orthography is the system of writing a language. Logla is adaptable to any orthography that can handle is phonosyntactic rules (which is more or less all of them). The Latin alphabet is the orthography used by English, and since this is an English text, it is also the system used in this book. However, the Latin alphabet is also the most commonly used system of writing in the world, so it is the system most likely to be used in general.
 
-There are a few deviations from the usual English usage. The most obvious is the letter `c`, which in English can vary in sound from `s` to `k`. In Logla `c` is always the English `sh` sound as in "shirt".
+There are a few deviations from the usual English usage of the Latin alphabet. The most obvious is the letter `c`, which in English can vary in sound from `s` to `k`. In Logla `c` is always the English `sh` sound as in "shirt".
 
 
 ## Phonemes
@@ -139,26 +139,28 @@ If any consonant blend is difficult to say, the speaker can insert a short `I` s
 
 ## Double Consonants
 
-To disambiguate double constants, ...
+Double consonants can occur when two words appear together, the first ending in the same consonant as the second starts. If these double consonants were to be pronounced as if their were only one such sound then ambiguity is likely to result. For example, `mam mi` might be confused for `ma mi`. Logla, therefore prescribes means to disambiguate double constants.
 
-Double constants can be epenthesized, in more laymen terms, *pulsated*. All other double consonants are *geminated*. Pulsation means adding a very short pause between the letters. So `kappa` sounds like `kap.pa`. Germination is the elongation of a sound. So `mamma` sounds like `/mam:a/`. Keep in mind that schwa is universally allowed after any consonant without effecting meaning, so it too could be used here. In which case, `kappa` would be pronounced `/kepIpel/` and `mamma` would be `/mamIma/`. 
+(**Family Comparison** Loglan and Lojban do not have double consonants, at all. Loglan and Lojban words must  always end in a vowel.)
 
-|    | Lenite   | Geminate  | Epenthesis  |
-|----|----------|-----------|-------------|
-| pp |          |           | /pIp/       |
-| bb |          |           | /bIb/       |
-| tt |          |           | /tIt/       |
-| dd |          |           | /dId/       |
-| kk | /x/      |           | /kIk/       |
-| gg | /G/      |           | /gIg/       |
-| ff |          | /f:/      | /fIf/       |
-| vv |          | /v:/      | /vIv/       |
-| ss |          | /s:/      | /sIs/       |
-| zz |          | /z:/      | /zIz/       |
-| cc |          | /c:/      | /cIc/       |
-| jj |          | /j:/      | /jIj/       |
-| mm |          | /m:/      | /mIm/       |
-| nn |          | /n:/      | /nIn/       |
+There are three possible ways to distinguish double constants. The consonants can be *epenthesized*, *geminated* or *lenited*. Epenthesis entails adding a short pause or sound between the letters. With a pause, for example, `kap pa` sounds like `/kap.pa/`. Since schwa is universally allowed after any consonant without effecting meaning, it too can be used for epenthesis to disambiguate double consonants. In which case, `kap pa` would be pronounced `/kapIpa/` and `mam ma` would be `/mamIma/`. Germination is the elongation of a sound. Although it is possible to geminate stops, is generally only used for sounds that are continuous in nature -- glides, fricatives and sibilants. So for example, `mam ma` sounds like `/mam:a/`. Lenition is restricted to just a few consonants. In this case the sound of the letters actually change.
+
+|    | Lenite   | Geminate  | Epenthesis     |
+|----|----------|-----------|----------------|
+| pp |          |           | /p.p/  /pIp/   |
+| bb |          |           | /b.b/  /bIb/   |
+| tt |          |           | /t.t/  /tIt/   |
+| dd |          |           | /d.d/  /dId/   |
+| kk | /x/      |           | /k.k/  /kIk/   |
+| gg | /G/      |           | /g.g/  /gIg/   |
+| ff |          | /f:/      | /f.f/  /fIf/   |
+| vv |          | /v:/      | /v.v/  /vIv/   |
+| ss |          | /s:/      | /s.s/  /sIs/   |
+| zz |          | /z:/      | /z.z/  /zIz/   |
+| cc |          | /c:/      | /c.c/  /cIc/   |
+| jj |          | /j:/      | /j.j/  /jIj/   |
+| mm |          | /m:/      | /m.m/  /mIm/   |
+| nn |          | /n:/      | /n.n/  /nIn/   |
 
 
 ## Three Types of Words
