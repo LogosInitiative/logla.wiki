@@ -2,11 +2,14 @@
 
 ## Orthography
 
-Logla is adaptable to any orthography that can handle is phonosyntactic rules. The Latin alphabet is the orthography used by English, and the most commonly used system of writing in the world,, so it is the system used in this book.
+Logla is adaptable to any orthography that can handle is phonosyntactic rules. The Latin alphabet is the orthography used by English, and the most commonly used system of writing in the world, so it is the system used in this book.
 
-There are a few deviations from the usual English usage. The first is the letter `c`, which in English can vary in sound from `s` to `k`. ...
+There are a few deviations from the usual English usage. The most obvious is the letter `c`, which in English can vary in sound from `s` to `k`. In Logla `c` is always the English `sh` sound as in "shirt".
+
 
 ## Phonemes
+
+A phoneme is a set of sounds in a given language, all members of which are perceived by the speakers of that language as instances of "the same sound". We shall see that what constitutes the psychological sameness of two sounds for the speakers of a language depends more on how these sounds are distributed in the utterances of that language than on their acoustic similarity. However the boundaries of a phoneme are determined, it is important to remember that a phoneme is not one sound, or even an acoustic asymptote toward which speech tends, but a group of sounds which may include several which seem acoustically quite different to the foreign ear.
 
 | Latin   | IPA         | English           | Description                      |
 |---------|-------------|-------------------|----------------------------------|
