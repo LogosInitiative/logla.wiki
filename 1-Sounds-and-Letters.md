@@ -58,14 +58,18 @@ Logla vowels and semi-vowels are symmetrical
 | o `[o̞]`     | u `[ɯ] [u]` | y `[w]`      |
 | r `[ɹ]`     | r `[]`      | r `[ɹ̠]/[r]`  |
 
-## Diphthongs an Vowel Blends
+## Vowel Blends
 
-Vowels can group together into a variety of blends. Any blend can act as a vowel in the formation of words.  The only restriction on vowel blends is the no glottal stop form between them in pronunciation. This restriction leads to the permissible form `[S](LS)*` where S is a short/light vowel and L is long/dark vowel. The pronunciation of some of these combinations are common English diphthongs.
+Vowels can group together into a variety of blends. The only restriction on vowel blends is that no glottal stop form between them in pronunciation. This restriction leads to the permissible template of `[S](LS)*` where S is a short/light vowel and L is long/dark vowel. The pronunciation of some of these combinations are common English diphthongs.
 
-    au 
-    ai
-    ei
-    oi
+|        |            |
+|--------|------------|
+| au     | sh**ou**t  |
+| ai     | p**ie**    | 
+| ei     | p**ai**d   |
+| oi     | b**oy**    |
+
+One thing that should be painfully clear from this table, is how English pronunciations have evolved over the centuries while spellings have remained unmoved. Consequently it is very difficult to predicate how an English word is going to sound just by looking at it.
 
 **The diphthong `au` sounds too similar to the vocalic `l`. What to do?**
 
@@ -75,6 +79,7 @@ When a long/dark vowel begins a syllable, it is pronounced with it's consonant f
     eue  /ewe/
     iri  /iri/
 
+Any blend can act as a vowel in the formation of words.
 
 ## Semi-vowels
 
