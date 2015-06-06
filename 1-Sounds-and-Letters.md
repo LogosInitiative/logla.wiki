@@ -147,9 +147,9 @@ There are three possible ways to distinguish double constants. The consonants ca
 
 Epenthesis entails adding a short pause or a short sound between the letters. With a pause, for example, `kap pa` sounds like `/kap.pa/`. Since schwa is universally allowed after any consonant without effecting meaning, it too can be used for epenthesis to disambiguate double consonants. In which case, `kap pa` would be pronounced `/kapIpa/` and `mam ma` would be `/mamIma/`. In practice the distinction between pulsation and schwa empenthesis is all but indistinguishable since the insertion is so short in duration.
 
-Germination is the elongation of a sound. Although it is possible to geminate stops, by holding the first consonant in mid-pronunciation before continuing into the pronunciation of the second, the construction hardly differs from empenthesis. So, in generally gemination is only used for sounds that are continuous in nature, namely glides, fricatives and sibilants. So for example, `mam ma` sounds like `/mam:a/`. 
+Germination is the elongation of a sound. Although it is possible to geminate stops, by holding the first consonant in mid-pronunciation before continuing into the pronunciation of the second, the construction hardly differs from empenthesis. So generally gemination is only used for sounds that are continuous in nature, namely glides, fricatives and sibilants. For example, `mam ma` sounds like `/mam:a/`. The duration of the elongation is more or less between one-and-a-half and twice the length of the normal pronunciation.
 
-Lenition is restricted to just a few consonants. In this case the sound of the letters actually change. This is possible with `k` and `g` because they have closely associated fricative phones which Logla does support in the regular phonology.
+Lenition is restricted to just a few consonants. In this case the sound of the letters actually change. This is possible with `k` and `g` because they have closely associated fricative phones which Logla does support in the regular phonology. With this methof, `lok ka` would be pronounced `/loxa/` and `log ga` would be pronounced `/loGa/`.
 
 |    | Lenite   | Geminate  | Epenthesis     |
 |----|----------|-----------|----------------|
