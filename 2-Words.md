@@ -1,5 +1,18 @@
 # Words
 
+## Three Types of Words
+
+Unlike English, and other natural languages, Logla does not have the numerous parts of speech with grammatical labels like 'preposition', 'noun', 'verb', 'adjective', and so on. Perhaps the most surprising thing about Logla grammar is the lack of these numerous distinctions of word usage. Instead, Logla has only three parts of speech: structure words, names and predicates. 
+
+The words of any language may have a clear distinction drawn between those relatively few, but short and frequently used words that convey the grammatical structure of a sentence -- words like 'the', 'of', 'is' and the various affixes of English like '-ing', '-ed', '-es' -- and the relatively numerous, but longer and less frequently used words that convey particular referential content -- words like 'cat', 'run', 'John', and 'democracy' in English. Let us call the first kind structure words, and the second content words. Occasionally we will call the simple structure words little words because all of them are.
+
+Structure words perform a variety of duties in Logla sentence. Most important among them is the segregation of a sentence into it's component phrases. ... In addition small words often stand in loo of content words, as a means of abbreviation. In English there are called 'pronouns'. Among the remaining duties of small words are conjunction, number, tense and aspect, and so on.
+
+Content words always refer to something outside the sentence. But this extralinguistic reference may be made in two quite different ways. It may be made by naming a unique person, place or thing -- capitalized words like 'John', 'France', or 'Democracy' do this work in English ('That's John')--or by predicating some property of it--which means ascribing to it some feature--that may, in principle, be shared by many things: 'cat', 'run', 'blue' and 'democracy' with a small 'd' ('That's a cat'). Let us call the first type of content words names, and the second, predicates.
+
+Every content word is either a name or a predicate. We are using the word 'predicate' to refer to the second and largest category of Logla content words, and not the more grammatical labels 'noun', 'verb', 'adjective' or 'adverb'. Perhaps the most distinguishing feature about Logla grammar is this lack of sharp distinction between these several ways of ascribing properties to thing. The word 'predicate' suggests their common grammatical role, even in English. It is also the word favored by logicians to describe the general class of property-ascribing words.
+
+Summing up, we have three main classes of words in Logla: structure words, names, and predicates. We are about to see that each has an exclusive set of permissible word-forms. These have been devised in such a way that any word may be classified by the listener from its shape alone.
 ## Word Formation
 
 Words are formed by stringing together letters in permissible patterns. The rules that govern these patters are known as *phonosyntatic rules* or *phonotactics*, although a more fitting coinage might be *word topology*.
@@ -9,11 +22,11 @@ There three primary class of words: *constructives*, *predicates* and *names*. E
 All words start with a consonant. This requirement does not actually preclude words from *perceptually* starting with a vowel, it is simply that a voiceless glottal stop or voiceless aspirant, both of which are considered consonants, must always be placed before the vowel. The phonetic result is the same, or nearly the same, as if a word started with a vowel.
 
 
-### Constructives
+### Structure Words
 
-Constructives are the short words used primarily to give a sentence form, relate predicates to one another, make logical connections, and serve other super-grammatical chores. They serve much the same purposes that prepositions, pronouns, articles and conjunctions serve in English.
+Structure words are the short words used primarily to give a sentence form, relate predicates to one another, make logical connections, and serve other super-grammatical chores. They serve much the same purposes that prepositions, pronouns, articles and conjunctions serve in English.
 
-Constructives start with a consonant or permissible consonant cluster and end in a vowel or diphthong. This can be expressed by the schema `[C][C]CV[V]`, where brackets denote optional letters. Example of this form include `mi`, `sta` and `strei`.
+Structure words start with a consonant or permissible consonant cluster and end in a vowel or diphthong. This can be expressed by the schema `[C][C]CV[V]`, where brackets denote optional letters. Example of this form include `mi`, `sta` and `strei`.
 
 
 ### Predicates
