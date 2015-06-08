@@ -1,4 +1,13 @@
-# Morphology
+# Words
+
+## Nature of Words
+
+A morpheme is the smallest unit of speech that has meaning.
+
+Just as letters and phonemes are the same, so to in Logla words and morphemes are the same.
+
+Clearly we can see how Logla has already simplified language by make these direct correspondence.
+
 
 ## Three Types of Words
 
