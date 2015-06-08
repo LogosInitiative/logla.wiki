@@ -1,3 +1,10 @@
+# Predicates
+
+## Roots
+
+## Long Roots
+
+
 ## Gestalts
 
 In Logla predicates can be joined together to form new words called *vab gec*, gestalt words. The term *gestalt* means, "a whole that is more than the sum of its parts". And that is exactly the case with gestalt words. The meaning of any *vab gec* can deviate from the meaning of its composing words. The deviation can range from minimal to esoteric. When the meaning of a gestalt is clear from the composing words, these are called *vab gec _*, *direct gestalts*. When the meaning is closely related to the meaning of the composing words but not fully clear, these are `vab gec _` or *indirect gestalts*. When the relationship between the words is vague, these are `vab gec _`, *metaphorical gestalts*. The only sure way to know what a particular gestalt means, as with any word, is to look it up in a dictionary or ask the speaker or writer. However, gestalt formation follows a set of rules that help limit the range of interpretation. This often makes it possible to form, at least, a partial understanding of any gestalt, even if never heard before. 
