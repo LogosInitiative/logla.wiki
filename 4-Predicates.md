@@ -5,6 +5,20 @@
 ## Long Roots
 
 
+**Not sure about all this just yet.**
+
+Logla's word morphology allows for approximately 2,000 simple `CVC` and `CCVC` style root words. With two-letter diphthongs it has room for an additional 3,600 more. 5,000 is a sufficient number of root words which can easily be joined into gestalts to create millions of possible words. But what if a gestalt doesn't really capture the meaning of a new word? Perhaps the idea is completely unique, or is is important that no erroneous connotations of association be drawn. This is easy enough to imagine for technical terms, especially biological terms.
+
+There is another way to extend the available roots, by using longer vowel blends.
+
+Long vowel blends are free of interpretation and can thus be used to define wholly new words with completely unique meanings. For instance, `gog` and `gowog` need not have any relationship whatsoever. On the hand, they is nothing stopping them from having a relationship either. We suspect that over time a few common patterns will develop. The most obvious to imagine is a common one use in a number of natural languages -- diminutive and superlative.
+
+### Diminutive and Superlative
+
+    lib    book
+    lijob  pamphlet
+
+
 ## Gestalts
 
 In Logla predicates can be joined together to form new words called *vab gec*, gestalt words. The term *gestalt* means, "a whole that is more than the sum of its parts". And that is exactly the case with gestalt words. The meaning of any *vab gec* can deviate from the meaning of its composing words. The deviation can range from minimal to esoteric. When the meaning of a gestalt is clear from the composing words, these are called *vab gec _*, *direct gestalts*. When the meaning is closely related to the meaning of the composing words but not fully clear, these are `vab gec _` or *indirect gestalts*. When the relationship between the words is vague, these are `vab gec _`, *metaphorical gestalts*. The only sure way to know what a particular gestalt means, as with any word, is to look it up in a dictionary or ask the speaker or writer. However, gestalt formation follows a set of rules that help limit the range of interpretation. This often makes it possible to form, at least, a partial understanding of any gestalt, even if never heard before. 
