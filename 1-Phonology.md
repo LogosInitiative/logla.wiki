@@ -1,11 +1,14 @@
-# Sounds and Letters
+# Phonology
 
 ## Orthography
 
-Orthography is the system of writing a language. Logla is adaptable to any orthography that can handle is phonosyntactic rules (which is more or less all of them). The Latin alphabet is the orthography used by English, and since this is an English text, it is also the system used in this book. However, the Latin alphabet is also the most commonly used system of writing in the world, so it is the system most likely to be used in general.
+Human beings have two sensory means of communication. The primary method is via sound in the form of speech. We use our ears to hear the sounds and out mouth and vocal tract to produce the sounds. Our secondary means of communication which is a modern and unique to us, is through sight in the form of writing in which we use our eyes (or in the case of the blind, touch) it read words and our hands and tools to depict them.
+
+Writing and speech are, of course, closely related. We do not speak one language and write another -- although one might argue the Chinese has a dissociated system -- most languages have a close correspondence between he symbols of writing and those of speaking. Unfortunately most natural languages have many irregularities as well. Logla has no such irregularities. It's system of writing is by definition always phonetic.
+
+Orthography is the technical terms for a system of writing a language. Logla is adaptable to any orthography that can handle is phonosyntactic rules (which is more or less all of them). The Latin alphabet is the orthography used by English, and since this is an English text, it is also the system used in this book. However, the Latin alphabet is the most commonly used system of writing in the world, so it is also the orthography most likely to be used in general.
 
 There are a few deviations from the usual English usage of the Latin alphabet. The most obvious is the letter `c`, which in English can vary in sound from `s` to `k`. In Logla `c` is always the English `sh` sound as in "shirt".
-
 
 ## Phonemes
 
@@ -167,18 +170,3 @@ Lenition is restricted to just a few consonants. In this case the sound of the l
 | jj |          | /j:/      | /j.j/  /jIj/   |
 | mm |          | /m:/      | /m.m/  /mIm/   |
 | nn |          | /n:/      | /n.n/  /nIn/   |
-
-
-## Three Types of Words
-
-Unlike English, and other natural languages, Logla does not have the numerous parts of speech with grammatical labels like 'preposition', 'noun', 'verb', 'adjective', and so on. Perhaps the most surprising thing about Logla grammar is the lack of these numerous distinctions of word usage. Instead, Logla has only three parts of speech: structure words, names and predicates. 
-
-The words of any language may have a clear distinction drawn between those relatively few, but short and frequently used words that convey the grammatical structure of a sentence -- words like 'the', 'of', 'is' and the various affixes of English like '-ing', '-ed', '-es' -- and the relatively numerous, but longer and less frequently used words that convey particular referential content -- words like 'cat', 'run', 'John', and 'democracy' in English. Let us call the first kind structure words, and the second content words. Occasionally we will call the simple structure words little words because all of them are.
-
-Structure words perform a variety of duties in Logla sentence. Most important among them is the segregation of a sentence into it's component phrases. ... In addition small words often stand in loo of content words, as a means of abbreviation. In English there are called 'pronouns'. Among the remaining duties of small words are conjunction, number, tense and aspect, and so on.
-
-Content words always refer to something outside the sentence. But this extralinguistic reference may be made in two quite different ways. It may be made by naming a unique person, place or thing -- capitalized words like 'John', 'France', or 'Democracy' do this work in English ('That's John')--or by predicating some property of it--which means ascribing to it some feature--that may, in principle, be shared by many things: 'cat', 'run', 'blue' and 'democracy' with a small 'd' ('That's a cat'). Let us call the first type of content words names, and the second, predicates.
-
-Every content word is either a name or a predicate. We are using the word 'predicate' to refer to the second and largest category of Logla content words, and not the more grammatical labels 'noun', 'verb', 'adjective' or 'adverb'. Perhaps the most distinguishing feature about Logla grammar is this lack of sharp distinction between these several ways of ascribing properties to thing. The word 'predicate' suggests their common grammatical role, even in English. It is also the word favored by logicians to describe the general class of property-ascribing words.
-
-Summing up, we have three main classes of words in Logla: structure words, names, and predicates. We are about to see that each has an exclusive set of permissible word-forms. These have been devised in such a way that any word may be classified by the listener from its shape alone.
