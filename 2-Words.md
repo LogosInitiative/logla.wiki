@@ -29,8 +29,19 @@ There three primary class of words: *constructives*, *predicates* and *names*. E
 
 All words start with a consonant. This requirement does not actually preclude words from *perceptually* starting with a vowel, it is simply that a voiceless glottal stop or voiceless aspirant, both of which are considered consonants, must always be placed before the vowel. The phonetic result is the same, or nearly the same, as if a word started with a vowel.
 
+## Names
 
-### Adpositions
+Names are what English calls *proper nouns*. Names have very few restrictions on their topology. In fact names can consist of just about any string of phonemes. Although <u>strongly discouraged</u>, *personal names* can even be written without proper phonetic correspondence. The language allows this because we recognize that people can become emotionally attached the way name is written in their native language. Even so you are encourage to phonetically write your name in Logla. Some take quite a bit of delight in this, and even go so far to give themselves a wholly new Logla name.
+
+As stated names have a free hand in the use of letters in writing names. Other than personal names, they must always be written phonetically. 
+
+* No single letter can appear more than twice in a row.
+* No name can contain the syllable `lau`.
+
+When using name in speech it must always end with a clear pause. It must also start with a clear pause or the name marker `lau`. Formally one should always use `lau`, but it common speech it tends to be omitted unless the result would be non-grammatical or cause a grammatical ambiguity.
+
+
+## Structure Words
 
 Structure words are the short words used primarily to give a sentence form, relate predicates to one another, make logical connections, and serve other super-grammatical chores. They serve much the same purposes that prepositions, pronouns, articles and conjunctions serve in English.
 
@@ -56,10 +67,4 @@ As described in the previous chapter, when a double consonant is formed, e.g. `k
 **NOTE: We could make double consonants illegal within long predicates instead.**
 
 Predicates can be used together to form compound expressions, e.g. `baj klam`. Similar pronunciation rules apply to these *gestalt predicates* as well, as will be explained in the next chapter.
-
-
-### Names
-
-Names are what are called *proper nouns* in English. Names have a much freer set of rules. In fact names can consist of just about any string of phonemes. Although discouraged, *personal names* can even be written without proper phonetic correspondence. 
-
 
