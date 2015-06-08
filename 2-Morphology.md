@@ -1,4 +1,4 @@
-# Words
+# Morphology
 
 ## Three Types of Words
 
