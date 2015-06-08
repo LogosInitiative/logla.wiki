@@ -1,4 +1,10 @@
-# Phonology
+# Letters
+
+## Nature of Letters
+
+At the most particulate level, linguists speak of a language's constituent *phonemes* which make up the language's *phonology*. A phoneme is a set of sounds which are perceived by the speakers of a language to be "the same sound". We shall see that what constitutes the psychological sameness of two sounds for the speakers of a language depends more on how these sounds are distributed in the utterances of that language than on their acoustic similarity. Regardless of how the boundaries of a phoneme are determined, it is important to remember that a phoneme is not just one sound, but a group of sounds which to the foreign ear may seem acoustically different.
+
+In Logla phonemes and letters are one and the same. They have a one-to-one correspondence -- a letter has one phoneme and a phoneme has one letter. There is no overlap or ambiguity. Regardless of the method of writing, or whether the language is written at all, Logla simply calls them letters.
 
 ## Orthography
 
@@ -8,11 +14,12 @@ Writing and speech are, of course, closely related. We do not speak one language
 
 Orthography is the technical terms for a system of writing a language. Logla is adaptable to any orthography that can handle is phonosyntactic rules (which is more or less all of them). The Latin alphabet is the orthography used by English, and since this is an English text, it is also the system used in this book. However, the Latin alphabet is the most commonly used system of writing in the world, so it is also the orthography most likely to be used in general.
 
+A grapheme is the symbol used to represent spoken language as writing. Some languages, such a Chinese, do not have written symbols that correspond to the most atomic part of speech, the phoneme. Instead the writing system encodes at a higher level, such as the morpheme (a topic we will discuss in the next chapter). Still other languages group phonemes together, typically a consonant sound combined with a vowel sound.
+
 There are a few deviations from the usual English usage of the Latin alphabet. The most obvious is the letter `c`, which in English can vary in sound from `s` to `k`. In Logla `c` is always the English `sh` sound as in "shirt".
 
 ## Phonemes
 
-A phoneme is a set of sounds in a given language, all members of which are perceived by the speakers of that language as instances of "the same sound". We shall see that what constitutes the psychological sameness of two sounds for the speakers of a language depends more on how these sounds are distributed in the utterances of that language than on their acoustic similarity. However the boundaries of a phoneme are determined, it is important to remember that a phoneme is not one sound, or even an acoustic asymptote toward which speech tends, but a group of sounds which may include several which seem acoustically quite different to the foreign ear.
 
 | Latin   | IPA         | English           | Description                      |
 |---------|-------------|-------------------|----------------------------------|
