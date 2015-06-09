@@ -21,6 +21,16 @@ Every content word is either a name or a predicate. Logla uses the word 'predica
 
 Summing up, we have three main classes of words in Logla: structure words, names, and predicates. We are about to see that each has an exclusive set of permissible word-forms. These have been devised in such a way that any word may be classified by the listener from its shape alone.
 
+## Definitions
+
+Dictionary entries consist almost entirely of predicates (brivla) definitions. These definitions look something like the following example: 
+
+* **kam** x1 (*kak*) goes/comes to x2 (*dirc*) from x3 (*sart*) via x4 (*vet*) using x5 (*bek*)
+
+The variable designation, like `x1`, designates predicate *slots* or *arguments*.
+
+The words in parenthesis designate each slot by name. These names are called *case tags*. The case tags are simply a common term associated with the idea of the grammatical usage of the particular predicate argument. For instance `kak` is the word for actor or doer.
+
 ## Word Formation
 
 Words are formed by stringing together letters in permissible patterns. The rules that govern these patters are known as *phonosyntatic rules* or *phonotactics*, although a more fitting coinage might be *word topology*.
