@@ -33,26 +33,34 @@ All words start with a consonant. This requirement does not actually preclude wo
 
 Names are what English calls *proper nouns*. Names have very few restrictions on their topology. In fact names can consist of just about any string of phonemes. Although <u>strongly discouraged</u>, *personal names* can even be written without proper phonetic correspondence. The language allows this because we recognize that people can become emotionally attached the way name is written in their native language. Even so you are encourage to phonetically write your name in Logla. Some take quite a bit of delight in this, and even go so far to give themselves a wholly new Logla name.
 
+**NOT SURE ABOUT THIS**
+
 As stated names have a free hand in the use of letters in writing names. Other than personal names, they must always be written phonetically. 
 
 * No single letter can appear more than twice in a row.
-* No name can contain the syllable `lau`.
+* No name can contain the syllable `la`.
 
-When using name in speech it must always end with a clear pause. It must also start with a clear pause or the name marker `lau`. Formally one should always use `lau`, but it common speech it tends to be omitted unless the result would be non-grammatical or cause a grammatical ambiguity.
+When using name in speech it must always end with a clear pause. It must also start with a clear pause or the name marker `lau`. Formally one should always use `la`, but it common speech it tends to be omitted unless the result would be non-grammatical or cause a grammatical ambiguity. So for example, a writer, unless quoting  a casual conversation, would write.
+
+    la mari. cu kam la tam.
+
+But in every day speech it suffices to say,
+
+    .mari. cu kam .tam.
 
 
 ## Structure Words
 
 Structure words are the short words used primarily to give a sentence form, relate predicates to one another, make logical connections, and serve other super-grammatical chores. They serve much the same purposes that prepositions, pronouns, articles and conjunctions serve in English.
 
-Structure words start with a consonant or permissible consonant cluster and end in a vowel or diphthong. This can be expressed by the schema `[C][C]CV[V]`, where brackets denote optional letters. Example of this form include `mi`, `sta` and `strai`.
+Structure words start with a consonant or permissible consonant cluster and end in a vowel or vowel blend. This can be expressed by the schema `[C]CV[V*]`, where brackets denote optional letters. Example of this form include `mi`, `sta` and `strai`.
 
 As these small words serve such a variety of grammatical uses, we will introduce them as we explore the grammar in the proceeding chapters.
 
 
 ## Predicates
 
-Predicates more closely approximate the nouns, verbs, adjectives and adverbs of natural languages. Predicates are similar in form to constructives but cannot use diphthongs and always end in a consonant. The topological schema is thus `[C][C]CVC`. In addition, because an untold number of predicates will be required, the space can be extended indefinitely using the schema `([C][C]CVVC)*[C][C]CVC`. Notice the first portion, `[C][C]CVVC`, is just like the base portion except it must use a diphthong. This the key to knowing that a term is a *long predicate*.
+Predicates more closely approximate the nouns, verbs, adjectives and adverbs of natural languages. Predicates are similar in form to constructives but cannot use diphthongs and always end in a consonant. The topological schema is thus `[C]CVC`. In addition, because an untold number of predicates will be required, the space can be extended indefinitely using the schema `([C][C]CVVC)*[C][C]CVC`. Notice the first portion, `[C][C]CVVC`, is just like the base portion except it must use a diphthong. This the key to knowing that a term is a *long predicate*.
 
 All words must start with a semi-vowel, consonant or permissible consonant blend. No root can start with a vowel, but an glottal stop or aspirant can be placed before a vowel, which has much the same result.
 
