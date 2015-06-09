@@ -1,16 +1,5 @@
-# Semantics
 
-## Definitions
-
-Dictionary entries consist almost entirely of predicates (brivla) definitions. These definitions look something like the following example: 
-
-* **kam** x1 (*kak*) goes/comes to x2 (*dirc*) from x3 (*sart*) via x4 (*vet*) using x5 (*bek*)
-
-The variable designation, like `x1`, designates predicate *slots* or *arguments*.
-
-The words in parenthesis designate each slot by name. These names are called *case tags*. The case tags are simply a common term associated with the idea of the grammatical usage of the particular predicate argument. For instance `kak` is the word for actor or doer.
-
-### Basic Vocabulary
+# Basic Vocabulary
 
 Throughout this book, we will be giving numerous examples. To ease learning all the predicates used are listed here, in some cases with explanation as to why they are the word.
 
