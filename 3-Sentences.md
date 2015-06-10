@@ -1,18 +1,18 @@
-# Sentence Structure
+# Sentences
 
-Logla sentences are *logical predications*. Statements are made by assigning subjects to a predicate. The subjects are also predicates, but are *nominalized* by this usage. For instance, the word `baj` means "X runs" when used as a predicate, but as a subject it means "X is a runner". Yet these two readings mean the same thing! Tense and aspect modifiers are required to make a more precise distinction.
+Logla sentences are *predications*. Statements are made by assigning subjects to a predicate. The subjects are also predicates, but are *nominalized* by this usage. For instance, the word `baj` means "X runs" when used as a predicate, but as a subject it means "X is a runner" or "X is able to run". Yet these variant readings all mean essentially the same thing! In order to make a more nuanced distinction, tense and aspect modifiers required.
 
 Sentences are made up of a sequence of clauses. Each clause designates some part of the predication. With few exceptions, every sentence has at least a predicate clause. This is the clause that gives the sentence its overall meaning and dictates the expected form of the rest of the sentence. For the technically minded, this form is known as the predicate's *signature* or *interface*. The remaining clauses fill-out the places of the predicate.
 
     ti cu mam mi
     This is my mother.
 
-In this sentence `mam` means mother and `ca` is a *predicate marker* indicating that we are using `mam` as the predicate of the sentence. Since `ti` appears before the predicate and no other designation is given, it is taken to fill the first argument of `mam` -- the one that is a mother. `mi` is the second argument of the predicate, mother-of-whom.
+In this sentence `mam` means mother and `ca` is a *predicate marker* indicating that we are using `mam` as the predicate of the sentence. Since `ti` appears before the predicate and no other designation is given, it is taken to fill the first argument of `mam`, the one who is a mother. `mi` is the second argument of the predicate, the mother-of-whom.
 
     mam mi cu kam fa dom
     my mother goes to a building
 
-How do we tell the clauses apart? The easiest to distinguish are pronouns. When given by themselves they fill a sumti place. For all others, structure words called *articles* are used. Articles serve the role marker, but the also can serve a semantic role on the clause the are delimiting. The word "article" comes from the Latin *articulus* "small connecting part", diminutive of *artus* "joint". With respect to delimitation, there are two kinds of articles, those that mark predicates and those that mark arguments.
+How do we tell the clauses apart? The easiest to distinguish are pronouns. When given by themselves they fill a sumti place. For all others, structure words called *articles* are used. Articles serve the role of a marker, but the also can serve a semantic role on the clause the are delimiting. The word "article" comes from the Latin *articulus* "small connecting part", the diminutive of *artus* meaning "joint". With respect to delimitation, there are two kinds of articles, those that mark off predicates, such as `cu`, and those that mark off arguments.
 
 ## Predicate Articles
 
