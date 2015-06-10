@@ -63,10 +63,8 @@ You can always be on the safe side by never eliding {cu} after {je}, just like y
 
 I have shown that it's both possible and practical to eliminate both A and GIhA entirely and to fuse logical and non-logical connectives into one coherent paradigm. Here is a brief summary, using AND as the example connective.
 
-
-Simplified system:
-Any afterthought:                  X je Y
-Any non-tanru forethought:    gaje X gi Y
-Tanru forethought:                guje X gi Y
+    Any afterthought:                  X je Y
+    Any non-tanru forethought:    gaje X gi Y
+    Tanru forethought:                guje X gi Y
 
 That's it, for any matching X and Y!
