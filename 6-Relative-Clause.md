@@ -6,10 +6,20 @@ Relative clauses provide a means for inserting whole predications into other pre
 
 Restrictive relative clauses ...
 
-    ti poi mlat cu lac 
+    ti poi mlat cu slip 
+    that cat which is sleeping
 
-## Incedental Relative Clause
+
+## Incidental Relative Clause
 
 Incidental relative clauses provides additional information which is considered of interest to the listener but is not essential for identifying the referent.
 
-    gerk poi 
+A good example of how incidental clauses differ from from restrictive
+
+    kar mi noi crin
+    my car, which happens to be green
+
+    kar mi poi crin
+    my car, the green one
+
+The later restrictive clause suggest the speaker has other cars of various color, and he or she is specifically trying to draw the listeners attention to the green one.
