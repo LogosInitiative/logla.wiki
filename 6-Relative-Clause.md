@@ -2,13 +2,14 @@
 
 Relative clauses provide a means for inserting whole predications into other predications to provide a more detailed ... about a thing.
 
+There are two primary types of relative clauses: *restrictive* and *incidental*. All other types of relative clause are simply sub-types of these.
+
 ## Restrictive Relative Clause
 
 Restrictive relative clauses ...
 
     ti poi mlat cu slip 
     that cat which is sleeping
-
 
 ## Incidental Relative Clause
 
@@ -23,3 +24,9 @@ A good example of how incidental clauses differ from from restrictive
     my car, the green one
 
 The later restrictive clause suggest the speaker has other cars of various color, and he or she is specifically trying to draw the listeners attention to the green one.
+
+## Association
+
+## Possession 
+
+## Identification
