@@ -72,16 +72,17 @@ To specify a uncommon base ...
 
 Logla considers colors as primary as numbers.
 
-    black
-    white
-    gray
+    nuar     x1 is black
+    blan     x1 is white
+    gre?     x1 is grey
 
-    red
-    green
-    blue
-    magenta
-    cyan
-    yellow
+    ruj      x1 is red
+    crin     x1 is green
+    ver      x1 is green  (which?)
+             x1 is blue
+             x1 is magenta
+    cyan     x1 is cyan
+             x1 is yellow
 
     purple
     orange
@@ -89,8 +90,8 @@ Logla considers colors as primary as numbers.
     tan/beige
     brown
 
-    infrared
-    ultraviolet
+    ? ruj      x1 is infrared
+               x1 is ultraviolet
 
 *Loglan and Lojban don't actually have words for colors, only words for attributing color. This leads to some awkward phrases that are subject to interpretation. For example `mi cu skari lo crino` literally means "I am the color of the green thing(s)." Obviously the intended meaning is clear enough, but literally speaking "green thing" is not a color itself.*
 
