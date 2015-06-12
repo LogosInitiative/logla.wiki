@@ -90,8 +90,8 @@ Logla considers colors as primary as numbers.
     tan/beige
     brown
 
-    ? ruj      x1 is infrared
-               x1 is ultraviolet
+    ruj bac     x1 is infrared
+    ? bac       x1 is ultraviolet
 
 *Loglan and Lojban don't actually have words for colors, only words for attributing color. This leads to some awkward phrases that are subject to interpretation. For example `mi cu skari lo crino` literally means "I am the color of the green thing(s)." Obviously the intended meaning is clear enough, but literally speaking "green thing" is not a color itself.*
 
